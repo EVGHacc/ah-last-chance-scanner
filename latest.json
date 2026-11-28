@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-11-28T22:10:00+01:00",
-  "started_at": "2026-11-28T22:11:19.785727+01:00",
-  "completed_at": "2026-11-28T22:11:22.823339+01:00",
-  "delay_seconds": 79,
+  "scheduled_at": "2026-11-28T22:15:00+01:00",
+  "started_at": "2026-11-28T22:16:26.969055+01:00",
+  "completed_at": "2026-11-28T22:16:29.901753+01:00",
+  "delay_seconds": 86,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 161,
+      "total_items": 156,
       "meat_items": [
         {
           "product_id": 622556,
@@ -225,7 +225,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 147,
+      "total_items": 124,
       "meat_items": [
         {
           "product_id": 533084,
@@ -571,7 +571,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 142,
+      "total_items": 138,
       "meat_items": [
         {
           "product_id": 597949,
@@ -726,7 +726,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 169,
+      "total_items": 145,
       "meat_items": [
         {
           "product_id": 199712,
@@ -765,18 +765,6 @@
           "expires": "2026-11-28"
         },
         {
-          "product_id": 451171,
-          "title": "AH Kipfiletreepjes",
-          "brand": "AH",
-          "size": "320 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "5.49",
-          "price_now": "1.65",
-          "expires": "2026-11-28"
-        },
-        {
           "product_id": 379268,
           "title": "AH Excellent Lamskotelet",
           "brand": "AH Excellent",
@@ -787,6 +775,18 @@
           "price_was": "9.49",
           "price_now": "2.85",
           "expires": "2026-11-28"
+        },
+        {
+          "product_id": 451171,
+          "title": "AH Kipfiletreepjes",
+          "brand": "AH",
+          "size": "320 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.49",
+          "price_now": "1.65",
+          "expires": "2026-11-29"
         },
         {
           "product_id": 602112,
@@ -1031,18 +1031,6 @@
           "expires": "2026-11-28"
         },
         {
-          "product_id": 451171,
-          "title": "AH Kipfiletreepjes",
-          "brand": "AH",
-          "size": "320 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "5.49",
-          "price_now": "1.65",
-          "expires": "2026-11-28"
-        },
-        {
           "product_id": 379268,
           "title": "AH Excellent Lamskotelet",
           "brand": "AH Excellent",
@@ -1053,6 +1041,18 @@
           "price_was": "9.49",
           "price_now": "2.85",
           "expires": "2026-11-28"
+        },
+        {
+          "product_id": 451171,
+          "title": "AH Kipfiletreepjes",
+          "brand": "AH",
+          "size": "320 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.49",
+          "price_now": "1.65",
+          "expires": "2026-11-29"
         }
       ],
       "error": ""
