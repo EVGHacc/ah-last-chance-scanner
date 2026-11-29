@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-11-29T20:10:00+01:00",
-  "started_at": "2026-11-29T20:11:17.485028+01:00",
-  "completed_at": "2026-11-29T20:11:20.047534+01:00",
-  "delay_seconds": 77,
+  "scheduled_at": "2026-11-29T20:15:00+01:00",
+  "started_at": "2026-11-29T20:16:43.057250+01:00",
+  "completed_at": "2026-11-29T20:16:46.578982+01:00",
+  "delay_seconds": 103,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,32 +10,8 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 180,
+      "total_items": 162,
       "meat_items": [
-        {
-          "product_id": 619325,
-          "title": "AH Rundergehakt Italiaanse stijl",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 5.0,
-          "price_was": "4.99",
-          "price_now": "1.50",
-          "expires": "2026-11-29"
-        },
-        {
-          "product_id": 470442,
-          "title": "AH Excellent Mini ultimate burger",
-          "brand": "AH Excellent",
-          "size": "6 stuks",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "4.49",
-          "price_now": "1.35",
-          "expires": "2026-11-29"
-        },
         {
           "product_id": 565727,
           "title": "AH Excellent Mini scharrel kipburgers gekruid",
@@ -61,15 +37,15 @@
           "expires": "2026-11-29"
         },
         {
-          "product_id": 619322,
-          "title": "AH Varkensgehakt",
-          "brand": "AH",
-          "size": "300 g",
+          "product_id": 470442,
+          "title": "AH Excellent Mini ultimate burger",
+          "brand": "AH Excellent",
+          "size": "6 stuks",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 1.0,
-          "price_was": "2.99",
-          "price_now": "0.90",
+          "price_was": "4.49",
+          "price_now": "1.35",
           "expires": "2026-11-29"
         },
         {
@@ -97,6 +73,42 @@
           "expires": "2026-11-30"
         },
         {
+          "product_id": 206969,
+          "title": "AH Excellent Mini hamburger",
+          "brand": "AH Excellent",
+          "size": "8 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 6.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
+          "expires": "2026-11-30"
+        },
+        {
+          "product_id": 607370,
+          "title": "AH Excellent Mini varkenshaas",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 4.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
+          "expires": "2026-11-30"
+        },
+        {
+          "product_id": 446322,
+          "title": "AH Excellent Mini cordon bleu",
+          "brand": "AH Excellent",
+          "size": "6 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 3.0,
+          "price_was": "3.29",
+          "price_now": "2.47",
+          "expires": "2026-11-30"
+        },
+        {
           "product_id": 409252,
           "title": "AH Excellent Mini zalmblokjes",
           "brand": "AH Excellent",
@@ -109,15 +121,15 @@
           "expires": "2026-11-30"
         },
         {
-          "product_id": 607370,
-          "title": "AH Excellent Mini varkenshaas",
-          "brand": "AH Excellent",
-          "size": "ca. 150 g",
+          "product_id": 622558,
+          "title": "AH Gehaktballetjes Indische stijl",
+          "brand": "AH",
+          "size": "300 g",
           "category": "Vlees",
           "discount_pct": 25.0,
           "stock": 2.0,
-          "price_was": "3.99",
-          "price_now": "2.99",
+          "price_was": "4.49",
+          "price_now": "2.62",
           "expires": "2026-11-30"
         },
         {
@@ -130,6 +142,18 @@
           "stock": 2.0,
           "price_was": "9.99",
           "price_now": "7.49",
+          "expires": "2026-11-30"
+        },
+        {
+          "product_id": 425152,
+          "title": "AH Excellent Mini runder chipolataworstje",
+          "brand": "AH Excellent",
+          "size": "7 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "3.49",
+          "price_now": "2.62",
           "expires": "2026-11-30"
         },
         {
@@ -195,30 +219,6 @@
       ],
       "meat70": [
         {
-          "product_id": 619325,
-          "title": "AH Rundergehakt Italiaanse stijl",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 5.0,
-          "price_was": "4.99",
-          "price_now": "1.50",
-          "expires": "2026-11-29"
-        },
-        {
-          "product_id": 470442,
-          "title": "AH Excellent Mini ultimate burger",
-          "brand": "AH Excellent",
-          "size": "6 stuks",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "4.49",
-          "price_now": "1.35",
-          "expires": "2026-11-29"
-        },
-        {
           "product_id": 565727,
           "title": "AH Excellent Mini scharrel kipburgers gekruid",
           "brand": "AH Excellent",
@@ -243,15 +243,15 @@
           "expires": "2026-11-29"
         },
         {
-          "product_id": 619322,
-          "title": "AH Varkensgehakt",
-          "brand": "AH",
-          "size": "300 g",
+          "product_id": 470442,
+          "title": "AH Excellent Mini ultimate burger",
+          "brand": "AH Excellent",
+          "size": "6 stuks",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 1.0,
-          "price_was": "2.99",
-          "price_now": "0.90",
+          "price_was": "4.49",
+          "price_now": "1.35",
           "expires": "2026-11-29"
         }
       ],
