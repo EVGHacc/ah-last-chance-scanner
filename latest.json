@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-11-29T20:25:00+01:00",
-  "started_at": "2026-11-29T20:26:38.680134+01:00",
-  "completed_at": "2026-11-29T20:26:41.205443+01:00",
-  "delay_seconds": 98,
+  "scheduled_at": "2026-11-29T20:30:00+01:00",
+  "started_at": "2026-11-29T20:31:14.852277+01:00",
+  "completed_at": "2026-11-29T20:31:18.063862+01:00",
+  "delay_seconds": 74,
   "late": false,
   "status": "OK",
   "stores": [
@@ -631,7 +631,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 194,
+      "total_items": 195,
       "meat_items": [
         {
           "product_id": 206969,
@@ -670,6 +670,18 @@
           "expires": "2026-11-29"
         },
         {
+          "product_id": 477571,
+          "title": "AH Scharrel gebraden kipfilet caesar",
+          "brand": "AH",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.79",
+          "price_now": "1.14",
+          "expires": "2026-11-29"
+        },
+        {
           "product_id": 385506,
           "title": "AH Biologisch Gerookte kipfilet",
           "brand": "AH Biologisch",
@@ -679,18 +691,6 @@
           "stock": 1.0,
           "price_was": "4.72",
           "price_now": "1.42",
-          "expires": "2026-11-29"
-        },
-        {
-          "product_id": 477571,
-          "title": "AH Scharrel gebraden kipfilet caesar",
-          "brand": "AH",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.79",
-          "price_now": "2.27",
           "expires": "2026-11-29"
         },
         {
@@ -900,6 +900,18 @@
           "expires": "2026-11-29"
         },
         {
+          "product_id": 477571,
+          "title": "AH Scharrel gebraden kipfilet caesar",
+          "brand": "AH",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.79",
+          "price_now": "1.14",
+          "expires": "2026-11-29"
+        },
+        {
           "product_id": 385506,
           "title": "AH Biologisch Gerookte kipfilet",
           "brand": "AH Biologisch",
@@ -930,7 +942,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 148,
+      "total_items": 149,
       "meat_items": [
         {
           "product_id": 602112,
