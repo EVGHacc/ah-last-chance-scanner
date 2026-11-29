@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-11-29T18:20:00+01:00",
-  "started_at": "2026-11-29T18:21:24.143592+01:00",
-  "completed_at": "2026-11-29T18:21:27.411434+01:00",
-  "delay_seconds": 84,
+  "scheduled_at": "2026-11-29T18:25:00+01:00",
+  "started_at": "2026-11-29T18:26:16.989689+01:00",
+  "completed_at": "2026-11-29T18:26:20.240386+01:00",
+  "delay_seconds": 76,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 154,
+      "total_items": 155,
       "meat_items": [
         {
           "product_id": 619325,
@@ -177,7 +177,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 126,
+      "total_items": 125,
       "meat_items": [
         {
           "product_id": 517083,
@@ -216,6 +216,18 @@
           "expires": "2026-11-29"
         },
         {
+          "product_id": 59703,
+          "title": "AH Excellent Vis gourmetschotel",
+          "brand": "AH Excellent",
+          "size": "ca. 320 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-11-29"
+        },
+        {
           "product_id": 619338,
           "title": "AH Kip boomstammetjes",
           "brand": "AH",
@@ -237,18 +249,6 @@
           "stock": 2.0,
           "price_was": "5.99",
           "price_now": "3.59",
-          "expires": "2026-11-29"
-        },
-        {
-          "product_id": 59703,
-          "title": "AH Excellent Vis gourmetschotel",
-          "brand": "AH Excellent",
-          "size": "ca. 320 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "6.99",
-          "price_now": "4.20",
           "expires": "2026-11-29"
         },
         {
@@ -338,6 +338,18 @@
           "expires": "2026-11-29"
         },
         {
+          "product_id": 59703,
+          "title": "AH Excellent Vis gourmetschotel",
+          "brand": "AH Excellent",
+          "size": "ca. 320 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-11-29"
+        },
+        {
           "product_id": 619338,
           "title": "AH Kip boomstammetjes",
           "brand": "AH",
@@ -356,7 +368,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 172,
+      "total_items": 175,
       "meat_items": [
         {
           "product_id": 622556,
@@ -942,7 +954,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 99,
+      "total_items": 100,
       "meat_items": [
         {
           "product_id": 602112,
@@ -1029,6 +1041,18 @@
           "expires": "2026-11-30"
         },
         {
+          "product_id": 619310,
+          "title": "AH Greenfields Greenfields flat iron steak",
+          "brand": "AH Greenfields",
+          "size": "ca. 180 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "6.99",
+          "price_now": "5.24",
+          "expires": "2026-11-30"
+        },
+        {
           "product_id": 531864,
           "title": "AH Scharrel kipfilet plakjes gerookt",
           "brand": "AH",
@@ -1065,13 +1089,25 @@
           "expires": "2026-11-30"
         },
         {
+          "product_id": 379268,
+          "title": "AH Excellent Lamskotelet",
+          "brand": "AH Excellent",
+          "size": "ca. 210 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "9.49",
+          "price_now": "7.12",
+          "expires": "2026-11-30"
+        },
+        {
           "product_id": 477885,
           "title": "AH Scharrel kipflakes kebab",
           "brand": "AH",
           "size": "225 g",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 3.0,
+          "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.99",
           "expires": "2026-12-01"
