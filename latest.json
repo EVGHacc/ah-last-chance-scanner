@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-11-29T18:30:00+01:00",
-  "started_at": "2026-11-29T18:31:16.665743+01:00",
-  "completed_at": "2026-11-29T18:31:19.754362+01:00",
-  "delay_seconds": 76,
+  "scheduled_at": "2026-11-29T18:35:00+01:00",
+  "started_at": "2026-11-29T18:36:18.676422+01:00",
+  "completed_at": "2026-11-29T18:36:21.194750+01:00",
+  "delay_seconds": 78,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 152,
+      "total_items": 160,
       "meat_items": [
         {
           "product_id": 619325,
@@ -778,18 +778,6 @@
           "expires": "2026-11-30"
         },
         {
-          "product_id": 219828,
-          "title": "AH Biologisch Kipfiletblokjes",
-          "brand": "AH Biologisch",
-          "size": "ca. 250 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "7.99",
-          "price_now": "5.99",
-          "expires": "2026-11-30"
-        },
-        {
           "product_id": 569380,
           "title": "Cucina Kipshoarma",
           "brand": "Cucina",
@@ -874,6 +862,18 @@
           "expires": "2026-11-30"
         },
         {
+          "product_id": 219828,
+          "title": "AH Biologisch Kipfiletblokjes",
+          "brand": "AH Biologisch",
+          "size": "ca. 250 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "7.99",
+          "price_now": "5.99",
+          "expires": "2026-11-30"
+        },
+        {
           "product_id": 59703,
           "title": "AH Excellent Vis gourmetschotel",
           "brand": "AH Excellent",
@@ -918,7 +918,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 101,
+      "total_items": 104,
       "meat_items": [
         {
           "product_id": 602112,
