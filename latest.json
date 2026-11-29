@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-11-29T20:05:00+01:00",
-  "started_at": "2026-11-29T20:06:18.411103+01:00",
-  "completed_at": "2026-11-29T20:06:21.526193+01:00",
-  "delay_seconds": 78,
+  "scheduled_at": "2026-11-29T20:10:00+01:00",
+  "started_at": "2026-11-29T20:11:17.485028+01:00",
+  "completed_at": "2026-11-29T20:11:20.047534+01:00",
+  "delay_seconds": 77,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 174,
+      "total_items": 180,
       "meat_items": [
         {
           "product_id": 619325,
@@ -25,18 +25,6 @@
           "expires": "2026-11-29"
         },
         {
-          "product_id": 565727,
-          "title": "AH Excellent Mini scharrel kipburgers gekruid",
-          "brand": "AH Excellent",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 4.0,
-          "price_was": "2.29",
-          "price_now": "0.69",
-          "expires": "2026-11-29"
-        },
-        {
           "product_id": 470442,
           "title": "AH Excellent Mini ultimate burger",
           "brand": "AH Excellent",
@@ -46,6 +34,18 @@
           "stock": 3.0,
           "price_was": "4.49",
           "price_now": "1.35",
+          "expires": "2026-11-29"
+        },
+        {
+          "product_id": 565727,
+          "title": "AH Excellent Mini scharrel kipburgers gekruid",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "2.29",
+          "price_now": "0.69",
           "expires": "2026-11-29"
         },
         {
@@ -70,18 +70,6 @@
           "stock": 1.0,
           "price_was": "2.99",
           "price_now": "0.90",
-          "expires": "2026-11-29"
-        },
-        {
-          "product_id": 59703,
-          "title": "AH Excellent Vis gourmetschotel",
-          "brand": "AH Excellent",
-          "size": "ca. 320 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "2.10",
           "expires": "2026-11-29"
         },
         {
@@ -118,6 +106,30 @@
           "stock": 3.0,
           "price_was": "5.19",
           "price_now": "3.89",
+          "expires": "2026-11-30"
+        },
+        {
+          "product_id": 607370,
+          "title": "AH Excellent Mini varkenshaas",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
+          "expires": "2026-11-30"
+        },
+        {
+          "product_id": 619311,
+          "title": "AH Stoofvlees",
+          "brand": "AH",
+          "size": "ca. 500 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "9.99",
+          "price_now": "7.49",
           "expires": "2026-11-30"
         },
         {
@@ -195,18 +207,6 @@
           "expires": "2026-11-29"
         },
         {
-          "product_id": 565727,
-          "title": "AH Excellent Mini scharrel kipburgers gekruid",
-          "brand": "AH Excellent",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 4.0,
-          "price_was": "2.29",
-          "price_now": "0.69",
-          "expires": "2026-11-29"
-        },
-        {
           "product_id": 470442,
           "title": "AH Excellent Mini ultimate burger",
           "brand": "AH Excellent",
@@ -216,6 +216,18 @@
           "stock": 3.0,
           "price_was": "4.49",
           "price_now": "1.35",
+          "expires": "2026-11-29"
+        },
+        {
+          "product_id": 565727,
+          "title": "AH Excellent Mini scharrel kipburgers gekruid",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "2.29",
+          "price_now": "0.69",
           "expires": "2026-11-29"
         },
         {
@@ -240,18 +252,6 @@
           "stock": 1.0,
           "price_was": "2.99",
           "price_now": "0.90",
-          "expires": "2026-11-29"
-        },
-        {
-          "product_id": 59703,
-          "title": "AH Excellent Vis gourmetschotel",
-          "brand": "AH Excellent",
-          "size": "ca. 320 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "2.10",
           "expires": "2026-11-29"
         }
       ],
