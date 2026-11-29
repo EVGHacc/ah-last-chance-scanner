@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-11-29T20:00:00+01:00",
-  "started_at": "2026-11-29T20:01:17.247458+01:00",
-  "completed_at": "2026-11-29T20:01:19.876384+01:00",
-  "delay_seconds": 77,
+  "scheduled_at": "2026-11-29T20:05:00+01:00",
+  "started_at": "2026-11-29T20:06:18.411103+01:00",
+  "completed_at": "2026-11-29T20:06:21.526193+01:00",
+  "delay_seconds": 78,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 171,
+      "total_items": 174,
       "meat_items": [
         {
           "product_id": 619325,
@@ -85,13 +85,49 @@
           "expires": "2026-11-29"
         },
         {
+          "product_id": 620807,
+          "title": "AH Ovenschotel varkenshaas mozzarella",
+          "brand": "AH",
+          "size": "270 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "4.19",
+          "expires": "2026-11-30"
+        },
+        {
+          "product_id": 628368,
+          "title": "AH Excellent Mini scharrel kipshoarma",
+          "brand": "AH Excellent",
+          "size": "180 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 6.0,
+          "price_was": "2.99",
+          "price_now": "2.24",
+          "expires": "2026-11-30"
+        },
+        {
+          "product_id": 409252,
+          "title": "AH Excellent Mini zalmblokjes",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 3.0,
+          "price_was": "5.19",
+          "price_now": "3.89",
+          "expires": "2026-11-30"
+        },
+        {
           "product_id": 531874,
           "title": "AH Scharrel kipchipolata gekruid",
           "brand": "AH",
           "size": "300 g",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 3.0,
+          "stock": 2.0,
           "price_was": "4.50",
           "price_now": "3.38",
           "expires": "2026-11-30"
@@ -109,15 +145,15 @@
           "expires": "2026-11-30"
         },
         {
-          "product_id": 619338,
-          "title": "AH Kip boomstammetjes",
+          "product_id": 620795,
+          "title": "AH Ovenschotel kipdijfilet Aziatische stijl",
           "brand": "AH",
-          "size": "400 g",
+          "size": "355 g",
           "category": "Vlees",
           "discount_pct": 25.0,
           "stock": 1.0,
-          "price_was": "4.50",
-          "price_now": "3.38",
+          "price_was": "6.99",
+          "price_now": "5.24",
           "expires": "2026-11-30"
         },
         {
@@ -595,7 +631,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 198,
+      "total_items": 196,
       "meat_items": [
         {
           "product_id": 206969,
@@ -894,7 +930,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 149,
+      "total_items": 148,
       "meat_items": [
         {
           "product_id": 602112,
