@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-11-29T19:10:00+01:00",
-  "started_at": "2026-11-29T19:11:15.317732+01:00",
-  "completed_at": "2026-11-29T19:11:17.729952+01:00",
-  "delay_seconds": 75,
+  "scheduled_at": "2026-11-29T19:15:00+01:00",
+  "started_at": "2026-11-29T19:16:32.044041+01:00",
+  "completed_at": "2026-11-29T19:16:37.094460+01:00",
+  "delay_seconds": 92,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 177,
+      "total_items": 179,
       "meat_items": [
         {
           "product_id": 619325,
@@ -83,6 +83,30 @@
           "price_was": "2.99",
           "price_now": "1.79",
           "expires": "2026-11-29"
+        },
+        {
+          "product_id": 531874,
+          "title": "AH Scharrel kipchipolata gekruid",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 3.0,
+          "price_was": "4.50",
+          "price_now": "3.38",
+          "expires": "2026-11-30"
+        },
+        {
+          "product_id": 619338,
+          "title": "AH Kip boomstammetjes",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.50",
+          "price_now": "3.38",
+          "expires": "2026-11-30"
         },
         {
           "product_id": 454769,
