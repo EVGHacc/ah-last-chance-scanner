@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-11-30T19:05:00+01:00",
-  "started_at": "2026-11-30T19:06:31.810999+01:00",
-  "completed_at": "2026-11-30T19:06:35.029587+01:00",
-  "delay_seconds": 91,
+  "scheduled_at": "2026-11-30T19:10:00+01:00",
+  "started_at": "2026-11-30T19:11:15.729424+01:00",
+  "completed_at": "2026-11-30T19:11:19.131735+01:00",
+  "delay_seconds": 75,
   "late": false,
   "status": "OK",
   "stores": [
@@ -129,7 +129,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 188,
+      "total_items": 187,
       "meat_items": [
         {
           "product_id": 565727,
@@ -420,18 +420,6 @@
           "expires": "2026-12-01"
         },
         {
-          "product_id": 531868,
-          "title": "AH Scharrel kipnugget",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "2.99",
-          "price_now": "2.24",
-          "expires": "2026-12-01"
-        },
-        {
           "product_id": 451171,
           "title": "AH Kipfiletreepjes",
           "brand": "AH",
@@ -441,6 +429,18 @@
           "stock": 1.0,
           "price_was": "5.49",
           "price_now": "4.12",
+          "expires": "2026-12-01"
+        },
+        {
+          "product_id": 531868,
+          "title": "AH Scharrel kipnugget",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "2.99",
+          "price_now": "2.24",
           "expires": "2026-12-01"
         },
         {
@@ -751,7 +751,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 142,
+      "total_items": 141,
       "meat_items": [
         {
           "product_id": 385506,
@@ -796,7 +796,7 @@
           "size": "150 g",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 6.0,
+          "stock": 5.0,
           "price_was": "5.19",
           "price_now": "3.89",
           "expires": "2026-12-01"
