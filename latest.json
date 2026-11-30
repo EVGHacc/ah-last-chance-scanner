@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-11-30T21:55:00+01:00",
-  "started_at": "2026-11-30T21:56:13.105315+01:00",
-  "completed_at": "2026-11-30T21:56:17.403013+01:00",
-  "delay_seconds": 73,
+  "scheduled_at": "2026-11-30T22:00:00+01:00",
+  "started_at": "2026-11-30T22:01:26.991703+01:00",
+  "completed_at": "2026-11-30T22:01:29.987908+01:00",
+  "delay_seconds": 86,
   "late": false,
   "status": "OK",
   "stores": [
@@ -212,20 +212,8 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 209,
+      "total_items": 208,
       "meat_items": [
-        {
-          "product_id": 565727,
-          "title": "AH Excellent Mini scharrel kipburgers gekruid",
-          "brand": "AH Excellent",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 8.0,
-          "price_was": "2.29",
-          "price_now": "0.69",
-          "expires": "2026-11-30"
-        },
         {
           "product_id": 619320,
           "title": "AH Biologisch Gemengd gehakt",
@@ -239,15 +227,15 @@
           "expires": "2026-11-30"
         },
         {
-          "product_id": 187604,
-          "title": "AH Varkensschnitzel gepaneerd",
-          "brand": "AH",
-          "size": "300 g",
+          "product_id": 565727,
+          "title": "AH Excellent Mini scharrel kipburgers gekruid",
+          "brand": "AH Excellent",
+          "size": "150 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 5.0,
-          "price_was": "3.69",
-          "price_now": "1.11",
+          "stock": 4.0,
+          "price_was": "2.29",
+          "price_now": "0.69",
           "expires": "2026-11-30"
         },
         {
@@ -260,6 +248,18 @@
           "stock": 3.0,
           "price_was": "2.88",
           "price_now": "0.86",
+          "expires": "2026-11-30"
+        },
+        {
+          "product_id": 187604,
+          "title": "AH Varkensschnitzel gepaneerd",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "3.69",
+          "price_now": "1.11",
           "expires": "2026-11-30"
         },
         {
@@ -517,18 +517,6 @@
       ],
       "meat70": [
         {
-          "product_id": 565727,
-          "title": "AH Excellent Mini scharrel kipburgers gekruid",
-          "brand": "AH Excellent",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 8.0,
-          "price_was": "2.29",
-          "price_now": "0.69",
-          "expires": "2026-11-30"
-        },
-        {
           "product_id": 619320,
           "title": "AH Biologisch Gemengd gehakt",
           "brand": "AH Biologisch",
@@ -541,15 +529,15 @@
           "expires": "2026-11-30"
         },
         {
-          "product_id": 187604,
-          "title": "AH Varkensschnitzel gepaneerd",
-          "brand": "AH",
-          "size": "300 g",
+          "product_id": 565727,
+          "title": "AH Excellent Mini scharrel kipburgers gekruid",
+          "brand": "AH Excellent",
+          "size": "150 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 5.0,
-          "price_was": "3.69",
-          "price_now": "1.11",
+          "stock": 4.0,
+          "price_was": "2.29",
+          "price_now": "0.69",
           "expires": "2026-11-30"
         },
         {
@@ -562,6 +550,18 @@
           "stock": 3.0,
           "price_was": "2.88",
           "price_now": "0.86",
+          "expires": "2026-11-30"
+        },
+        {
+          "product_id": 187604,
+          "title": "AH Varkensschnitzel gepaneerd",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "3.69",
+          "price_now": "1.11",
           "expires": "2026-11-30"
         },
         {
@@ -607,7 +607,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 128,
+      "total_items": 127,
       "meat_items": [
         {
           "product_id": 531864,
@@ -917,7 +917,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 173,
+      "total_items": 172,
       "meat_items": [
         {
           "product_id": 565727,
