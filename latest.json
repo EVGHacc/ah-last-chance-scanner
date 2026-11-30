@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-11-30T20:45:00+01:00",
-  "started_at": "2026-11-30T20:46:15.124360+01:00",
-  "completed_at": "2026-11-30T20:46:19.438419+01:00",
-  "delay_seconds": 75,
+  "scheduled_at": "2026-11-30T20:50:00+01:00",
+  "started_at": "2026-11-30T20:51:14.949710+01:00",
+  "completed_at": "2026-11-30T20:51:19.392730+01:00",
+  "delay_seconds": 74,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 151,
+      "total_items": 143,
       "meat_items": [
         {
           "product_id": 206969,
@@ -82,6 +82,18 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.99",
+          "expires": "2026-12-01"
+        },
+        {
+          "product_id": 139457,
+          "title": "AH Excellent Biefstuk",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "7.49",
+          "price_now": "5.62",
           "expires": "2026-12-01"
         },
         {
@@ -966,7 +978,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 149,
+      "total_items": 150,
       "meat_items": [
         {
           "product_id": 565727,
@@ -1086,18 +1098,6 @@
           "stock": 3.0,
           "price_was": "4.49",
           "price_now": "2.69",
-          "expires": "2026-12-01"
-        },
-        {
-          "product_id": 619348,
-          "title": "AH Scharrel kipblokjes paprika",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "3.69",
-          "price_now": "2.21",
           "expires": "2026-12-01"
         },
         {
