@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-11-30T21:05:00+01:00",
-  "started_at": "2026-11-30T21:06:26.027212+01:00",
-  "completed_at": "2026-11-30T21:06:28.988950+01:00",
-  "delay_seconds": 86,
+  "scheduled_at": "2026-11-30T21:10:00+01:00",
+  "started_at": "2026-11-30T21:11:39.346636+01:00",
+  "completed_at": "2026-11-30T21:11:42.917939+01:00",
+  "delay_seconds": 99,
   "late": false,
   "status": "OK",
   "stores": [
@@ -212,7 +212,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 211,
+      "total_items": 210,
       "meat_items": [
         {
           "product_id": 565727,
@@ -813,18 +813,6 @@
           "expires": "2026-11-30"
         },
         {
-          "product_id": 556724,
-          "title": "AH Scharrel kipburger jalapeño 2 stuks",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "2.85",
-          "price_now": "0.86",
-          "expires": "2026-11-30"
-        },
-        {
           "product_id": 385506,
           "title": "AH Biologisch Gerookte kipfilet",
           "brand": "AH Biologisch",
@@ -835,6 +823,18 @@
           "price_was": "4.72",
           "price_now": "1.42",
           "expires": "2026-11-30"
+        },
+        {
+          "product_id": 556724,
+          "title": "AH Scharrel kipburger jalapeño 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "2.85",
+          "price_now": "0.86",
+          "expires": "2026-12-01"
         },
         {
           "product_id": 409252,
@@ -983,18 +983,6 @@
           "expires": "2026-11-30"
         },
         {
-          "product_id": 556724,
-          "title": "AH Scharrel kipburger jalapeño 2 stuks",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "2.85",
-          "price_now": "0.86",
-          "expires": "2026-11-30"
-        },
-        {
           "product_id": 385506,
           "title": "AH Biologisch Gerookte kipfilet",
           "brand": "AH Biologisch",
@@ -1005,6 +993,18 @@
           "price_was": "4.72",
           "price_now": "1.42",
           "expires": "2026-11-30"
+        },
+        {
+          "product_id": 556724,
+          "title": "AH Scharrel kipburger jalapeño 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "2.85",
+          "price_now": "0.86",
+          "expires": "2026-12-01"
         }
       ],
       "error": ""
@@ -1013,7 +1013,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 159,
+      "total_items": 160,
       "meat_items": [
         {
           "product_id": 565727,
