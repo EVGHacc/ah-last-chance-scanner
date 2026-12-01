@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-01T20:00:00+01:00",
-  "started_at": "2026-12-01T20:01:18.690644+01:00",
-  "completed_at": "2026-12-01T20:01:21.874324+01:00",
-  "delay_seconds": 78,
+  "scheduled_at": "2026-12-01T20:05:00+01:00",
+  "started_at": "2026-12-01T20:06:16.328393+01:00",
+  "completed_at": "2026-12-01T20:06:20.588856+01:00",
+  "delay_seconds": 76,
   "late": false,
   "status": "OK",
   "stores": [
@@ -357,7 +357,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 201,
+      "total_items": 199,
       "meat_items": [
         {
           "product_id": 607370,
@@ -432,18 +432,6 @@
           "expires": "2026-12-01"
         },
         {
-          "product_id": 364883,
-          "title": "AH Greenfields Hachee",
-          "brand": "AH Greenfields",
-          "size": "ca. 500 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "11.49",
-          "price_now": "3.45",
-          "expires": "2026-12-01"
-        },
-        {
           "product_id": 531865,
           "title": "AH Scharrel kipfiletreepjes gerookt",
           "brand": "AH",
@@ -453,6 +441,18 @@
           "stock": 1.0,
           "price_was": "5.49",
           "price_now": "1.65",
+          "expires": "2026-12-01"
+        },
+        {
+          "product_id": 364883,
+          "title": "AH Greenfields Hachee",
+          "brand": "AH Greenfields",
+          "size": "ca. 500 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "11.49",
+          "price_now": "3.45",
           "expires": "2026-12-01"
         },
         {
@@ -532,18 +532,6 @@
           "title": "AH Varkenshaas",
           "brand": "AH",
           "size": "per stuk",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "2.99",
-          "expires": "2026-12-02"
-        },
-        {
-          "product_id": 199778,
-          "title": "AH Gehaktballetjes Hollands 12 stuks",
-          "brand": "AH",
-          "size": "300 g",
           "category": "Vlees",
           "discount_pct": 25.0,
           "stock": 1.0,
@@ -662,18 +650,6 @@
           "expires": "2026-12-01"
         },
         {
-          "product_id": 364883,
-          "title": "AH Greenfields Hachee",
-          "brand": "AH Greenfields",
-          "size": "ca. 500 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "11.49",
-          "price_now": "3.45",
-          "expires": "2026-12-01"
-        },
-        {
           "product_id": 531865,
           "title": "AH Scharrel kipfiletreepjes gerookt",
           "brand": "AH",
@@ -683,6 +659,18 @@
           "stock": 1.0,
           "price_was": "5.49",
           "price_now": "1.65",
+          "expires": "2026-12-01"
+        },
+        {
+          "product_id": 364883,
+          "title": "AH Greenfields Hachee",
+          "brand": "AH Greenfields",
+          "size": "ca. 500 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "11.49",
+          "price_now": "3.45",
           "expires": "2026-12-01"
         }
       ],
