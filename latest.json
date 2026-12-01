@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-01T18:35:00+01:00",
-  "started_at": "2026-12-01T18:36:13.502775+01:00",
-  "completed_at": "2026-12-01T18:36:17.484883+01:00",
-  "delay_seconds": 73,
+  "scheduled_at": "2026-12-01T18:40:00+01:00",
+  "started_at": "2026-12-01T18:41:16.642708+01:00",
+  "completed_at": "2026-12-01T18:41:19.225960+01:00",
+  "delay_seconds": 76,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 99,
+      "total_items": 106,
       "meat_items": [
         {
           "product_id": 218105,
@@ -707,18 +707,6 @@
           "expires": "2026-12-01"
         },
         {
-          "product_id": 531835,
-          "title": "AH Scharrel kipfilet blokjes",
-          "brand": "AH",
-          "size": "600 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "7.91",
-          "price_now": "4.75",
-          "expires": "2026-12-01"
-        },
-        {
           "product_id": 533081,
           "title": "AH Kipfilethaasjes",
           "brand": "AH",
@@ -740,6 +728,18 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.39",
+          "expires": "2026-12-01"
+        },
+        {
+          "product_id": 531835,
+          "title": "AH Scharrel kipfilet blokjes",
+          "brand": "AH",
+          "size": "600 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "7.91",
+          "price_now": "4.75",
           "expires": "2026-12-01"
         },
         {
@@ -1098,7 +1098,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 105,
+      "total_items": 113,
       "meat_items": [
         {
           "product_id": 628368,
