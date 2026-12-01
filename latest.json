@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-01T19:15:00+01:00",
-  "started_at": "2026-12-01T19:16:34.831280+01:00",
-  "completed_at": "2026-12-01T19:16:37.701846+01:00",
-  "delay_seconds": 94,
+  "scheduled_at": "2026-12-01T19:20:00+01:00",
+  "started_at": "2026-12-01T19:21:27.174289+01:00",
+  "completed_at": "2026-12-01T19:21:29.896054+01:00",
+  "delay_seconds": 87,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 125,
+      "total_items": 124,
       "meat_items": [
         {
           "product_id": 218105,
@@ -1075,8 +1075,44 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 111,
+      "total_items": 110,
       "meat_items": [
+        {
+          "product_id": 206907,
+          "title": "AH Excellent Gourmschotel populair",
+          "brand": "AH Excellent",
+          "size": "750 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "8.99",
+          "price_now": "2.70",
+          "expires": "2026-12-01"
+        },
+        {
+          "product_id": 565730,
+          "title": "AH Excellent Scharrel kipgourmetschotel",
+          "brand": "AH Excellent",
+          "size": "450 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "7.49",
+          "price_now": "2.25",
+          "expires": "2026-12-01"
+        },
+        {
+          "product_id": 607370,
+          "title": "AH Excellent Mini varkenshaas",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-01"
+        },
         {
           "product_id": 551138,
           "title": "AH Biologisch Ultimate beefburger",
@@ -1102,6 +1138,18 @@
           "expires": "2026-12-01"
         },
         {
+          "product_id": 533085,
+          "title": "AH Scharrel kipburger 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "2.99",
+          "price_now": "0.90",
+          "expires": "2026-12-01"
+        },
+        {
           "product_id": 409252,
           "title": "AH Excellent Mini zalmblokjes",
           "brand": "AH Excellent",
@@ -1111,54 +1159,6 @@
           "stock": 1.0,
           "price_was": "5.19",
           "price_now": "1.56",
-          "expires": "2026-12-01"
-        },
-        {
-          "product_id": 206907,
-          "title": "AH Excellent Gourmschotel populair",
-          "brand": "AH Excellent",
-          "size": "750 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "8.99",
-          "price_now": "5.39",
-          "expires": "2026-12-01"
-        },
-        {
-          "product_id": 565730,
-          "title": "AH Excellent Scharrel kipgourmetschotel",
-          "brand": "AH Excellent",
-          "size": "450 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "7.49",
-          "price_now": "4.49",
-          "expires": "2026-12-01"
-        },
-        {
-          "product_id": 607370,
-          "title": "AH Excellent Mini varkenshaas",
-          "brand": "AH Excellent",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
-          "expires": "2026-12-01"
-        },
-        {
-          "product_id": 533085,
-          "title": "AH Scharrel kipburger 2 stuks",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "2.99",
-          "price_now": "1.79",
           "expires": "2026-12-01"
         },
         {
@@ -1236,6 +1236,42 @@
       ],
       "meat70": [
         {
+          "product_id": 206907,
+          "title": "AH Excellent Gourmschotel populair",
+          "brand": "AH Excellent",
+          "size": "750 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "8.99",
+          "price_now": "2.70",
+          "expires": "2026-12-01"
+        },
+        {
+          "product_id": 565730,
+          "title": "AH Excellent Scharrel kipgourmetschotel",
+          "brand": "AH Excellent",
+          "size": "450 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "7.49",
+          "price_now": "2.25",
+          "expires": "2026-12-01"
+        },
+        {
+          "product_id": 607370,
+          "title": "AH Excellent Mini varkenshaas",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-01"
+        },
+        {
           "product_id": 551138,
           "title": "AH Biologisch Ultimate beefburger",
           "brand": "AH Biologisch",
@@ -1260,6 +1296,18 @@
           "expires": "2026-12-01"
         },
         {
+          "product_id": 533085,
+          "title": "AH Scharrel kipburger 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "2.99",
+          "price_now": "0.90",
+          "expires": "2026-12-01"
+        },
+        {
           "product_id": 409252,
           "title": "AH Excellent Mini zalmblokjes",
           "brand": "AH Excellent",
@@ -1278,7 +1326,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 124,
+      "total_items": 125,
       "meat_items": [
         {
           "product_id": 628368,
@@ -1302,6 +1350,30 @@
           "stock": 9.0,
           "price_was": "5.19",
           "price_now": "1.56",
+          "expires": "2026-12-01"
+        },
+        {
+          "product_id": 169422,
+          "title": "AH Varkensbraadworst",
+          "brand": "AH",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "2.29",
+          "price_now": "0.69",
+          "expires": "2026-12-01"
+        },
+        {
+          "product_id": 446322,
+          "title": "AH Excellent Mini cordon bleu",
+          "brand": "AH Excellent",
+          "size": "6 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.29",
+          "price_now": "0.99",
           "expires": "2026-12-01"
         },
         {
@@ -1329,6 +1401,18 @@
           "expires": "2026-12-01"
         },
         {
+          "product_id": 218105,
+          "title": "AH Excellent Mini scharrel kipsate spies",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-01"
+        },
+        {
           "product_id": 619324,
           "title": "AH Burger smokey 2 stuks",
           "brand": "AH",
@@ -1353,6 +1437,18 @@
           "expires": "2026-12-01"
         },
         {
+          "product_id": 533085,
+          "title": "AH Scharrel kipburger 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "2.99",
+          "price_now": "0.90",
+          "expires": "2026-12-01"
+        },
+        {
           "product_id": 59703,
           "title": "AH Excellent Vis gourmetschotel",
           "brand": "AH Excellent",
@@ -1362,54 +1458,6 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "2.10",
-          "expires": "2026-12-01"
-        },
-        {
-          "product_id": 169422,
-          "title": "AH Varkensbraadworst",
-          "brand": "AH",
-          "size": "2 stuks",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 3.0,
-          "price_was": "2.29",
-          "price_now": "1.37",
-          "expires": "2026-12-01"
-        },
-        {
-          "product_id": 446322,
-          "title": "AH Excellent Mini cordon bleu",
-          "brand": "AH Excellent",
-          "size": "6 stuks",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "3.29",
-          "price_now": "1.97",
-          "expires": "2026-12-01"
-        },
-        {
-          "product_id": 218105,
-          "title": "AH Excellent Mini scharrel kipsate spies",
-          "brand": "AH Excellent",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
-          "expires": "2026-12-01"
-        },
-        {
-          "product_id": 533085,
-          "title": "AH Scharrel kipburger 2 stuks",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "2.99",
-          "price_now": "1.79",
           "expires": "2026-12-01"
         },
         {
@@ -1518,6 +1566,18 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "5.24",
+          "expires": "2026-12-02"
+        },
+        {
+          "product_id": 619306,
+          "title": "AH Scharrel kipgehakt voordeel",
+          "brand": "AH",
+          "size": "1000 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "9.99",
+          "price_now": "7.49",
           "expires": "2026-12-02"
         },
         {
@@ -1631,6 +1691,30 @@
           "expires": "2026-12-01"
         },
         {
+          "product_id": 169422,
+          "title": "AH Varkensbraadworst",
+          "brand": "AH",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "2.29",
+          "price_now": "0.69",
+          "expires": "2026-12-01"
+        },
+        {
+          "product_id": 446322,
+          "title": "AH Excellent Mini cordon bleu",
+          "brand": "AH Excellent",
+          "size": "6 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.29",
+          "price_now": "0.99",
+          "expires": "2026-12-01"
+        },
+        {
           "product_id": 619304,
           "title": "AH Swicy beenham",
           "brand": "AH",
@@ -1655,6 +1739,18 @@
           "expires": "2026-12-01"
         },
         {
+          "product_id": 218105,
+          "title": "AH Excellent Mini scharrel kipsate spies",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-01"
+        },
+        {
           "product_id": 619324,
           "title": "AH Burger smokey 2 stuks",
           "brand": "AH",
@@ -1676,6 +1772,18 @@
           "stock": 1.0,
           "price_was": "3.79",
           "price_now": "1.14",
+          "expires": "2026-12-01"
+        },
+        {
+          "product_id": 533085,
+          "title": "AH Scharrel kipburger 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "2.99",
+          "price_now": "0.90",
           "expires": "2026-12-01"
         },
         {
