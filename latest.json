@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-01T18:00:00+01:00",
-  "started_at": "2026-12-01T18:01:15.705411+01:00",
-  "completed_at": "2026-12-01T18:01:18.012213+01:00",
-  "delay_seconds": 75,
+  "scheduled_at": "2026-12-01T18:05:00+01:00",
+  "started_at": "2026-12-01T18:06:16.012192+01:00",
+  "completed_at": "2026-12-01T18:06:18.686841+01:00",
+  "delay_seconds": 76,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 102,
+      "total_items": 101,
       "meat_items": [
         {
           "product_id": 218105,
@@ -25,18 +25,6 @@
           "expires": "2026-12-01"
         },
         {
-          "product_id": 409252,
-          "title": "AH Excellent Mini zalmblokjes",
-          "brand": "AH Excellent",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 4.0,
-          "price_was": "5.19",
-          "price_now": "3.11",
-          "expires": "2026-12-01"
-        },
-        {
           "product_id": 379459,
           "title": "AH Excellent Mini scharrel kiphaasjes gemarineerd",
           "brand": "AH Excellent",
@@ -46,6 +34,18 @@
           "stock": 3.0,
           "price_was": "4.39",
           "price_now": "2.63",
+          "expires": "2026-12-01"
+        },
+        {
+          "product_id": 409252,
+          "title": "AH Excellent Mini zalmblokjes",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 3.0,
+          "price_was": "5.19",
+          "price_now": "3.11",
           "expires": "2026-12-01"
         },
         {
@@ -152,7 +152,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 177,
+      "total_items": 174,
       "meat_items": [
         {
           "product_id": 607370,
@@ -236,18 +236,6 @@
           "stock": 3.0,
           "price_was": "11.49",
           "price_now": "6.89",
-          "expires": "2026-12-01"
-        },
-        {
-          "product_id": 436754,
-          "title": "AH Biologisch Rundertartaar",
-          "brand": "AH Biologisch",
-          "size": "2 stuks",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "4.99",
-          "price_now": "2.99",
           "expires": "2026-12-01"
         },
         {
@@ -416,18 +404,6 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "5.24",
-          "expires": "2026-12-02"
-        },
-        {
-          "product_id": 169173,
-          "title": "AH Rundertartaar",
-          "brand": "AH",
-          "size": "4 stuks",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "6.49",
-          "price_now": "4.87",
           "expires": "2026-12-02"
         },
         {
