@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-02T19:10:00+01:00",
-  "started_at": "2026-12-02T19:11:28.810126+01:00",
-  "completed_at": "2026-12-02T19:11:31.948721+01:00",
-  "delay_seconds": 88,
+  "scheduled_at": "2026-12-02T19:15:00+01:00",
+  "started_at": "2026-12-02T19:16:38.954450+01:00",
+  "completed_at": "2026-12-02T19:16:41.384779+01:00",
+  "delay_seconds": 98,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 81,
+      "total_items": 85,
       "meat_items": [
         {
           "product_id": 206970,
@@ -97,6 +97,18 @@
           "expires": "2026-12-03"
         },
         {
+          "product_id": 583851,
+          "title": "AH Excellent Mini Scharrel kipfrietjes kaas",
+          "brand": "AH Excellent",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 3.0,
+          "price_was": "3.79",
+          "price_now": "2.27",
+          "expires": "2026-12-03"
+        },
+        {
           "product_id": 571286,
           "title": "AH Bavette",
           "brand": "AH",
@@ -109,6 +121,18 @@
           "expires": "2026-12-03"
         },
         {
+          "product_id": 436756,
+          "title": "AH Biologisch Hamburger 2 stuks",
+          "brand": "AH Biologisch",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.39",
+          "price_now": "3.29",
+          "expires": "2026-12-03"
+        },
+        {
           "product_id": 436760,
           "title": "AH Biologisch Varkensbraadworst",
           "brand": "AH Biologisch",
@@ -118,6 +142,30 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.99",
+          "expires": "2026-12-03"
+        },
+        {
+          "product_id": 169238,
+          "title": "AH Runderhamburger 2st",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.45",
+          "price_now": "2.59",
+          "expires": "2026-12-03"
+        },
+        {
+          "product_id": 187593,
+          "title": "AH Greenfields Beefburger jalapeno 2 stuks",
+          "brand": "AH Greenfields",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.99",
+          "price_now": "3.74",
           "expires": "2026-12-03"
         }
       ],
@@ -575,6 +623,18 @@
       "total_items": 94,
       "meat_items": [
         {
+          "product_id": 118764,
+          "title": "AH Biologisch Rundersoepballetjes",
+          "brand": "AH Biologisch",
+          "size": "ca. 250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "4.49",
+          "price_now": "1.35",
+          "expires": "2026-12-02"
+        },
+        {
           "product_id": 385506,
           "title": "AH Biologisch Gerookte kipfilet",
           "brand": "AH Biologisch",
@@ -611,18 +671,6 @@
           "expires": "2026-12-02"
         },
         {
-          "product_id": 118764,
-          "title": "AH Biologisch Rundersoepballetjes",
-          "brand": "AH Biologisch",
-          "size": "ca. 250 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "4.49",
-          "price_now": "2.69",
-          "expires": "2026-12-02"
-        },
-        {
           "product_id": 580671,
           "title": "AH Slagersrookworst Gelders",
           "brand": "AH",
@@ -648,6 +696,18 @@
         }
       ],
       "meat70": [
+        {
+          "product_id": 118764,
+          "title": "AH Biologisch Rundersoepballetjes",
+          "brand": "AH Biologisch",
+          "size": "ca. 250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "4.49",
+          "price_now": "1.35",
+          "expires": "2026-12-02"
+        },
         {
           "product_id": 385506,
           "title": "AH Biologisch Gerookte kipfilet",
@@ -784,7 +844,7 @@
           "size": "200 g",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 3.0,
+          "stock": 2.0,
           "price_was": "3.79",
           "price_now": "2.84",
           "expires": "2026-12-03"
@@ -894,7 +954,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 76,
+      "total_items": 77,
       "meat_items": [
         {
           "product_id": 602108,
