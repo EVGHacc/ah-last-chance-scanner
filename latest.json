@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-02T17:45:00+01:00",
-  "started_at": "2026-12-02T17:46:17.596423+01:00",
-  "completed_at": "2026-12-02T17:46:19.700538+01:00",
-  "delay_seconds": 77,
+  "scheduled_at": "2026-12-02T17:50:00+01:00",
+  "started_at": "2026-12-02T17:51:31.326608+01:00",
+  "completed_at": "2026-12-02T17:51:34.099471+01:00",
+  "delay_seconds": 91,
   "late": false,
   "status": "OK",
   "stores": [
@@ -92,7 +92,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 165,
+      "total_items": 164,
       "meat_items": [
         {
           "product_id": 206970,
@@ -299,18 +299,6 @@
           "expires": "2026-12-03"
         },
         {
-          "product_id": 4002,
-          "title": "AH Greenfields Magere runderlappen",
-          "brand": "AH Greenfields",
-          "size": "ca. 720 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 3.0,
-          "price_was": "15.99",
-          "price_now": "11.99",
-          "expires": "2026-12-03"
-        },
-        {
           "product_id": 446322,
           "title": "AH Excellent Mini cordon bleu",
           "brand": "AH Excellent",
@@ -320,6 +308,18 @@
           "stock": 2.0,
           "price_was": "3.29",
           "price_now": "2.47",
+          "expires": "2026-12-03"
+        },
+        {
+          "product_id": 4002,
+          "title": "AH Greenfields Magere runderlappen",
+          "brand": "AH Greenfields",
+          "size": "ca. 720 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "15.99",
+          "price_now": "11.99",
           "expires": "2026-12-03"
         },
         {
@@ -378,7 +378,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 99,
+      "total_items": 98,
       "meat_items": [
         {
           "product_id": 118764,
@@ -650,7 +650,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 74,
+      "total_items": 72,
       "meat_items": [
         {
           "product_id": 206970,
