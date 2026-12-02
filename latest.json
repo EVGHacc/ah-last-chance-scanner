@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-02T18:15:00+01:00",
-  "started_at": "2026-12-02T18:16:14.494119+01:00",
-  "completed_at": "2026-12-02T18:16:17.264036+01:00",
-  "delay_seconds": 74,
+  "scheduled_at": "2026-12-02T18:20:00+01:00",
+  "started_at": "2026-12-02T18:21:12.611589+01:00",
+  "completed_at": "2026-12-02T18:21:16.034056+01:00",
+  "delay_seconds": 72,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 64,
+      "total_items": 63,
       "meat_items": [
         {
           "product_id": 206970,
@@ -156,18 +156,6 @@
           "expires": "2026-12-02"
         },
         {
-          "product_id": 474380,
-          "title": "AH Gehaktbal met ui en jus",
-          "brand": "AH",
-          "size": "262 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "4.49",
-          "price_now": "1.35",
-          "expires": "2026-12-02"
-        },
-        {
           "product_id": 602108,
           "title": "AH Excellent Mini gehaktschnitzel",
           "brand": "AH Excellent",
@@ -177,6 +165,18 @@
           "stock": 1.0,
           "price_was": "2.49",
           "price_now": "0.75",
+          "expires": "2026-12-02"
+        },
+        {
+          "product_id": 474380,
+          "title": "AH Gehaktbal met ui en jus",
+          "brand": "AH",
+          "size": "262 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.49",
+          "price_now": "1.35",
           "expires": "2026-12-02"
         },
         {
@@ -422,18 +422,6 @@
           "expires": "2026-12-02"
         },
         {
-          "product_id": 474380,
-          "title": "AH Gehaktbal met ui en jus",
-          "brand": "AH",
-          "size": "262 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "4.49",
-          "price_now": "1.35",
-          "expires": "2026-12-02"
-        },
-        {
           "product_id": 602108,
           "title": "AH Excellent Mini gehaktschnitzel",
           "brand": "AH Excellent",
@@ -443,6 +431,18 @@
           "stock": 1.0,
           "price_was": "2.49",
           "price_now": "0.75",
+          "expires": "2026-12-02"
+        },
+        {
+          "product_id": 474380,
+          "title": "AH Gehaktbal met ui en jus",
+          "brand": "AH",
+          "size": "262 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.49",
+          "price_now": "1.35",
           "expires": "2026-12-02"
         }
       ],
@@ -555,10 +555,10 @@
           "brand": "AH Excellent",
           "size": "8 stuks",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 3.0,
           "price_was": "2.99",
-          "price_now": "1.79",
+          "price_now": "0.90",
           "expires": "2026-12-02"
         },
         {
@@ -718,7 +718,20 @@
           "expires": "2026-12-05"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 206970,
+          "title": "AH Excellent Mini slavink",
+          "brand": "AH Excellent",
+          "size": "8 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "2.99",
+          "price_now": "0.90",
+          "expires": "2026-12-02"
+        }
+      ],
       "error": ""
     },
     {
@@ -727,6 +740,42 @@
       "fetched": true,
       "total_items": 71,
       "meat_items": [
+        {
+          "product_id": 602108,
+          "title": "AH Excellent Mini gehaktschnitzel",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "2.49",
+          "price_now": "0.75",
+          "expires": "2026-12-02"
+        },
+        {
+          "product_id": 619330,
+          "title": "AH Gegrilde halve kip sweet chili",
+          "brand": "AH",
+          "size": "ca. 780 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "10.44",
+          "price_now": "3.13",
+          "expires": "2026-12-02"
+        },
+        {
+          "product_id": 619309,
+          "title": "AH Excellent Runder bavette steak",
+          "brand": "AH Excellent",
+          "size": "ca. 200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "9.99",
+          "price_now": "3.00",
+          "expires": "2026-12-02"
+        },
         {
           "product_id": 206970,
           "title": "AH Excellent Mini slavink",
@@ -737,18 +786,6 @@
           "stock": 6.0,
           "price_was": "2.99",
           "price_now": "1.79",
-          "expires": "2026-12-02"
-        },
-        {
-          "product_id": 602108,
-          "title": "AH Excellent Mini gehaktschnitzel",
-          "brand": "AH Excellent",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 4.0,
-          "price_was": "2.49",
-          "price_now": "1.49",
           "expires": "2026-12-02"
         },
         {
@@ -773,30 +810,6 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.39",
-          "expires": "2026-12-02"
-        },
-        {
-          "product_id": 619330,
-          "title": "AH Gegrilde halve kip sweet chili",
-          "brand": "AH",
-          "size": "ca. 780 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "10.44",
-          "price_now": "6.26",
-          "expires": "2026-12-02"
-        },
-        {
-          "product_id": 619309,
-          "title": "AH Excellent Runder bavette steak",
-          "brand": "AH Excellent",
-          "size": "ca. 200 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "9.99",
-          "price_now": "5.99",
           "expires": "2026-12-02"
         },
         {
@@ -860,7 +873,44 @@
           "expires": "2026-12-05"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 602108,
+          "title": "AH Excellent Mini gehaktschnitzel",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "2.49",
+          "price_now": "0.75",
+          "expires": "2026-12-02"
+        },
+        {
+          "product_id": 619330,
+          "title": "AH Gegrilde halve kip sweet chili",
+          "brand": "AH",
+          "size": "ca. 780 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "10.44",
+          "price_now": "3.13",
+          "expires": "2026-12-02"
+        },
+        {
+          "product_id": 619309,
+          "title": "AH Excellent Runder bavette steak",
+          "brand": "AH Excellent",
+          "size": "ca. 200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "9.99",
+          "price_now": "3.00",
+          "expires": "2026-12-02"
+        }
+      ],
       "error": ""
     }
   ],
