@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-02T19:05:00+01:00",
-  "started_at": "2026-12-02T19:06:32.567691+01:00",
-  "completed_at": "2026-12-02T19:06:36.881673+01:00",
-  "delay_seconds": 92,
+  "scheduled_at": "2026-12-02T19:10:00+01:00",
+  "started_at": "2026-12-02T19:11:28.810126+01:00",
+  "completed_at": "2026-12-02T19:11:31.948721+01:00",
+  "delay_seconds": 88,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 79,
+      "total_items": 81,
       "meat_items": [
         {
           "product_id": 206970,
@@ -73,6 +73,18 @@
           "expires": "2026-12-02"
         },
         {
+          "product_id": 425152,
+          "title": "AH Excellent Mini runder chipolataworstje",
+          "brand": "AH Excellent",
+          "size": "7 stuks",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 9.0,
+          "price_was": "3.49",
+          "price_now": "2.09",
+          "expires": "2026-12-03"
+        },
+        {
           "product_id": 477571,
           "title": "AH Scharrel gebraden kipfilet caesar",
           "brand": "AH",
@@ -94,6 +106,18 @@
           "stock": 1.0,
           "price_was": "29.99",
           "price_now": "22.49",
+          "expires": "2026-12-03"
+        },
+        {
+          "product_id": 436760,
+          "title": "AH Biologisch Varkensbraadworst",
+          "brand": "AH Biologisch",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
           "expires": "2026-12-03"
         }
       ],
@@ -870,7 +894,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 69,
+      "total_items": 76,
       "meat_items": [
         {
           "product_id": 602108,
@@ -955,6 +979,18 @@
           "price_was": "2.69",
           "price_now": "1.61",
           "expires": "2026-12-02"
+        },
+        {
+          "product_id": 602130,
+          "title": "AH Excellent Mini garnalen thaise stijl",
+          "brand": "AH Excellent",
+          "size": "120 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 3.0,
+          "price_was": "3.69",
+          "price_now": "2.77",
+          "expires": "2026-12-03"
         },
         {
           "product_id": 477571,
