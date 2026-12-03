@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-03T20:20:00+01:00",
-  "started_at": "2026-12-03T20:21:16.945973+01:00",
-  "completed_at": "2026-12-03T20:21:21.301321+01:00",
-  "delay_seconds": 76,
+  "scheduled_at": "2026-12-03T20:25:00+01:00",
+  "started_at": "2026-12-03T20:26:12.455282+01:00",
+  "completed_at": "2026-12-03T20:26:16.644491+01:00",
+  "delay_seconds": 72,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 128,
+      "total_items": 127,
       "meat_items": [
         {
           "product_id": 425152,
@@ -261,7 +261,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 206,
+      "total_items": 203,
       "meat_items": [
         {
           "product_id": 379459,
@@ -883,7 +883,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 146,
+      "total_items": 145,
       "meat_items": [
         {
           "product_id": 446322,
@@ -1242,7 +1242,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 166,
+      "total_items": 164,
       "meat_items": [
         {
           "product_id": 379459,
@@ -1251,7 +1251,7 @@
           "size": "200 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 30.0,
+          "stock": 16.0,
           "price_was": "4.39",
           "price_now": "1.32",
           "expires": "2026-12-03"
@@ -1266,18 +1266,6 @@
           "stock": 8.0,
           "price_was": "3.79",
           "price_now": "1.14",
-          "expires": "2026-12-03"
-        },
-        {
-          "product_id": 425152,
-          "title": "AH Excellent Mini runder chipolataworstje",
-          "brand": "AH Excellent",
-          "size": "7 stuks",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 6.0,
-          "price_was": "3.49",
-          "price_now": "1.05",
           "expires": "2026-12-03"
         },
         {
@@ -1326,6 +1314,18 @@
           "stock": 2.0,
           "price_was": "7.04",
           "price_now": "2.11",
+          "expires": "2026-12-03"
+        },
+        {
+          "product_id": 425152,
+          "title": "AH Excellent Mini runder chipolataworstje",
+          "brand": "AH Excellent",
+          "size": "7 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.49",
+          "price_now": "1.05",
           "expires": "2026-12-03"
         },
         {
@@ -1517,7 +1517,7 @@
           "size": "200 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 30.0,
+          "stock": 16.0,
           "price_was": "4.39",
           "price_now": "1.32",
           "expires": "2026-12-03"
@@ -1532,18 +1532,6 @@
           "stock": 8.0,
           "price_was": "3.79",
           "price_now": "1.14",
-          "expires": "2026-12-03"
-        },
-        {
-          "product_id": 425152,
-          "title": "AH Excellent Mini runder chipolataworstje",
-          "brand": "AH Excellent",
-          "size": "7 stuks",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 6.0,
-          "price_was": "3.49",
-          "price_now": "1.05",
           "expires": "2026-12-03"
         },
         {
@@ -1592,6 +1580,18 @@
           "stock": 2.0,
           "price_was": "7.04",
           "price_now": "2.11",
+          "expires": "2026-12-03"
+        },
+        {
+          "product_id": 425152,
+          "title": "AH Excellent Mini runder chipolataworstje",
+          "brand": "AH Excellent",
+          "size": "7 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.49",
+          "price_now": "1.05",
           "expires": "2026-12-03"
         }
       ],
