@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-03T17:35:00+01:00",
-  "started_at": "2026-12-03T17:36:12.924276+01:00",
-  "completed_at": "2026-12-03T17:36:17.121284+01:00",
-  "delay_seconds": 72,
+  "scheduled_at": "2026-12-03T17:40:00+01:00",
+  "started_at": "2026-12-03T17:41:14.857376+01:00",
+  "completed_at": "2026-12-03T17:41:18.277606+01:00",
+  "delay_seconds": 74,
   "late": false,
   "status": "OK",
   "stores": [
@@ -31,7 +31,7 @@
           "size": "7 stuks",
           "category": "Vlees",
           "discount_pct": 40.0,
-          "stock": 6.0,
+          "stock": 4.0,
           "price_was": "3.49",
           "price_now": "2.09",
           "expires": "2026-12-03"
@@ -789,18 +789,6 @@
           "expires": "2026-12-04"
         },
         {
-          "product_id": 403015,
-          "title": "AH Excellent Mini varken chipolataworstje",
-          "brand": "AH Excellent",
-          "size": "8 stuks",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 6.0,
-          "price_was": "2.79",
-          "price_now": "2.09",
-          "expires": "2026-12-04"
-        },
-        {
           "product_id": 602028,
           "title": "AH Excellent Mini hertenbiefstuk",
           "brand": "AH Excellent",
@@ -810,6 +798,18 @@
           "stock": 4.0,
           "price_was": "6.99",
           "price_now": "5.24",
+          "expires": "2026-12-04"
+        },
+        {
+          "product_id": 403015,
+          "title": "AH Excellent Mini varken chipolataworstje",
+          "brand": "AH Excellent",
+          "size": "8 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 4.0,
+          "price_was": "2.79",
+          "price_now": "2.09",
           "expires": "2026-12-04"
         },
         {
@@ -953,7 +953,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 97,
+      "total_items": 100,
       "meat_items": [
         {
           "product_id": 477571,
@@ -1061,6 +1061,30 @@
           "stock": 3.0,
           "price_was": "5.99",
           "price_now": "4.49",
+          "expires": "2026-12-04"
+        },
+        {
+          "product_id": 582033,
+          "title": "AH Scharrel kip gyros",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "5.79",
+          "price_now": "3.59",
+          "expires": "2026-12-04"
+        },
+        {
+          "product_id": 620806,
+          "title": "AH Ovenschotel varkenshaas brie",
+          "brand": "AH",
+          "size": "290 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "5.24",
           "expires": "2026-12-04"
         },
         {
