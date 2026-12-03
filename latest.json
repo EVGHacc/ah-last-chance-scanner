@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-03T18:25:00+01:00",
-  "started_at": "2026-12-03T18:26:11.587400+01:00",
-  "completed_at": "2026-12-03T18:26:15.340644+01:00",
-  "delay_seconds": 71,
+  "scheduled_at": "2026-12-03T18:30:00+01:00",
+  "started_at": "2026-12-03T18:31:15.853188+01:00",
+  "completed_at": "2026-12-03T18:31:17.890412+01:00",
+  "delay_seconds": 75,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 79,
+      "total_items": 84,
       "meat_items": [
         {
           "product_id": 425152,
@@ -85,6 +85,54 @@
           "expires": "2026-12-03"
         },
         {
+          "product_id": 206954,
+          "title": "AH Excellent Gourmschotel feestelijk",
+          "brand": "AH Excellent",
+          "size": "660 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 3.0,
+          "price_was": "12.99",
+          "price_now": "9.74",
+          "expires": "2026-12-04"
+        },
+        {
+          "product_id": 607369,
+          "title": "AH Excellent Mini biefstuk black angus gemarineerd",
+          "brand": "AH Excellent",
+          "size": "ca. 120 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "4.49",
+          "price_now": "3.37",
+          "expires": "2026-12-04"
+        },
+        {
+          "product_id": 602028,
+          "title": "AH Excellent Mini hertenbiefstuk",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "5.24",
+          "expires": "2026-12-04"
+        },
+        {
+          "product_id": 602112,
+          "title": "AH Excellent Mini kogelbiefstuk",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.99",
+          "price_now": "3.75",
+          "expires": "2026-12-04"
+        },
+        {
           "product_id": 561331,
           "title": "AH Gemengd gehakt",
           "brand": "AH",
@@ -94,6 +142,18 @@
           "stock": 1.0,
           "price_was": "3.59",
           "price_now": "2.69",
+          "expires": "2026-12-04"
+        },
+        {
+          "product_id": 169172,
+          "title": "AH Rundertartaar",
+          "brand": "AH",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
           "expires": "2026-12-04"
         },
         {
@@ -165,7 +225,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 192,
+      "total_items": 188,
       "meat_items": [
         {
           "product_id": 379459,
@@ -835,8 +895,20 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 118,
+      "total_items": 117,
       "meat_items": [
+        {
+          "product_id": 425152,
+          "title": "AH Excellent Mini runder chipolataworstje",
+          "brand": "AH Excellent",
+          "size": "7 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "3.49",
+          "price_now": "1.05",
+          "expires": "2026-12-03"
+        },
         {
           "product_id": 608012,
           "title": "Unox Kiprookworst",
@@ -859,18 +931,6 @@
           "stock": 6.0,
           "price_was": "3.29",
           "price_now": "1.97",
-          "expires": "2026-12-03"
-        },
-        {
-          "product_id": 425152,
-          "title": "AH Excellent Mini runder chipolataworstje",
-          "brand": "AH Excellent",
-          "size": "7 stuks",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 4.0,
-          "price_was": "3.49",
-          "price_now": "2.09",
           "expires": "2026-12-03"
         },
         {
@@ -1104,6 +1164,18 @@
       ],
       "meat70": [
         {
+          "product_id": 425152,
+          "title": "AH Excellent Mini runder chipolataworstje",
+          "brand": "AH Excellent",
+          "size": "7 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "3.49",
+          "price_now": "1.05",
+          "expires": "2026-12-03"
+        },
+        {
           "product_id": 608012,
           "title": "Unox Kiprookworst",
           "brand": "Unox",
@@ -1122,7 +1194,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 128,
+      "total_items": 127,
       "meat_items": [
         {
           "product_id": 571286,
@@ -1410,6 +1482,18 @@
           "stock": 1.0,
           "price_was": "10.49",
           "price_now": "7.87",
+          "expires": "2026-12-04"
+        },
+        {
+          "product_id": 517083,
+          "title": "AH Biologisch Scharrel kipgehakt",
+          "brand": "AH Biologisch",
+          "size": "250 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "5.99",
+          "price_now": "4.49",
           "expires": "2026-12-04"
         },
         {
