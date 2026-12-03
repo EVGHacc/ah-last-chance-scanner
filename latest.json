@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-03T17:30:00+01:00",
-  "started_at": "2026-12-03T17:31:31.704704+01:00",
-  "completed_at": "2026-12-03T17:31:33.891733+01:00",
-  "delay_seconds": 91,
+  "scheduled_at": "2026-12-03T17:35:00+01:00",
+  "started_at": "2026-12-03T17:36:12.924276+01:00",
+  "completed_at": "2026-12-03T17:36:17.121284+01:00",
+  "delay_seconds": 72,
   "late": false,
   "status": "OK",
   "stores": [
@@ -117,7 +117,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 195,
+      "total_items": 194,
       "meat_items": [
         {
           "product_id": 477571,
@@ -1050,6 +1050,18 @@
           "price_was": "2.88",
           "price_now": "1.73",
           "expires": "2026-12-03"
+        },
+        {
+          "product_id": 217231,
+          "title": "AH Franse scharrelkip dijfilet",
+          "brand": "AH",
+          "size": "ca. 360 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 3.0,
+          "price_was": "5.99",
+          "price_now": "4.49",
+          "expires": "2026-12-04"
         },
         {
           "product_id": 531893,
