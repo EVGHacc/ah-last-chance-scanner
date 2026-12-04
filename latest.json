@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-04T19:25:00+01:00",
-  "started_at": "2026-12-04T19:26:21.268406+01:00",
-  "completed_at": "2026-12-04T19:26:23.763162+01:00",
-  "delay_seconds": 81,
+  "scheduled_at": "2026-12-04T19:30:00+01:00",
+  "started_at": "2026-12-04T19:31:37.187002+01:00",
+  "completed_at": "2026-12-04T19:31:39.736312+01:00",
+  "delay_seconds": 97,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 61,
+      "total_items": 60,
       "meat_items": [
         {
           "product_id": 602112,
@@ -34,18 +34,6 @@
           "stock": 1.0,
           "price_was": "4.49",
           "price_now": "1.35",
-          "expires": "2026-12-04"
-        },
-        {
-          "product_id": 379268,
-          "title": "AH Excellent Lamskotelet",
-          "brand": "AH Excellent",
-          "size": "ca. 210 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "9.49",
-          "price_now": "2.85",
           "expires": "2026-12-04"
         },
         {
@@ -84,18 +72,6 @@
           "stock": 1.0,
           "price_was": "4.49",
           "price_now": "1.35",
-          "expires": "2026-12-04"
-        },
-        {
-          "product_id": 379268,
-          "title": "AH Excellent Lamskotelet",
-          "brand": "AH Excellent",
-          "size": "ca. 210 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "9.49",
-          "price_now": "2.85",
           "expires": "2026-12-04"
         }
       ],
@@ -156,6 +132,18 @@
           "expires": "2026-12-04"
         },
         {
+          "product_id": 487396,
+          "title": "AH Diamanthaas",
+          "brand": "AH",
+          "size": "ca. 250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "7.49",
+          "price_now": "2.25",
+          "expires": "2026-12-04"
+        },
+        {
           "product_id": 199713,
           "title": "AH Slavink",
           "brand": "AH",
@@ -189,18 +177,6 @@
           "stock": 1.0,
           "price_was": "3.69",
           "price_now": "1.11",
-          "expires": "2026-12-04"
-        },
-        {
-          "product_id": 487396,
-          "title": "AH Diamanthaas",
-          "brand": "AH",
-          "size": "ca. 250 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "7.49",
-          "price_now": "4.49",
           "expires": "2026-12-04"
         },
         {
@@ -270,6 +246,18 @@
           "title": "AH Ovenschotel pulled pork",
           "brand": "AH",
           "size": "ca. 480 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "7.49",
+          "price_now": "2.25",
+          "expires": "2026-12-04"
+        },
+        {
+          "product_id": 487396,
+          "title": "AH Diamanthaas",
+          "brand": "AH",
+          "size": "ca. 250 g",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 1.0,
@@ -487,7 +475,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 133,
+      "total_items": 131,
       "meat_items": [
         {
           "product_id": 487396,
@@ -702,7 +690,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 73,
+      "total_items": 69,
       "meat_items": [
         {
           "product_id": 620806,
