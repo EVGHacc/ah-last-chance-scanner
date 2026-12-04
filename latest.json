@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-04T20:55:00+01:00",
-  "started_at": "2026-12-04T20:56:35.144859+01:00",
-  "completed_at": "2026-12-04T20:56:37.998657+01:00",
-  "delay_seconds": 95,
+  "scheduled_at": "2026-12-04T21:00:00+01:00",
+  "started_at": "2026-12-04T21:01:16.755287+01:00",
+  "completed_at": "2026-12-04T21:01:20.593999+01:00",
+  "delay_seconds": 76,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 131,
+      "total_items": 136,
       "meat_items": [
         {
           "product_id": 602112,
@@ -23,6 +23,18 @@
           "price_was": "4.99",
           "price_now": "1.50",
           "expires": "2026-12-04"
+        },
+        {
+          "product_id": 187586,
+          "title": "AH Chipolata worstjes 8 stuks",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "5.19",
+          "price_now": "3.11",
+          "expires": "2026-12-05"
         },
         {
           "product_id": 59703,
@@ -46,6 +58,18 @@
           "stock": 4.0,
           "price_was": "1.99",
           "price_now": "1.49",
+          "expires": "2026-12-05"
+        },
+        {
+          "product_id": 364883,
+          "title": "AH Greenfields Hachee",
+          "brand": "AH Greenfields",
+          "size": "ca. 500 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 3.0,
+          "price_was": "11.49",
+          "price_now": "8.62",
           "expires": "2026-12-05"
         },
         {
@@ -73,6 +97,18 @@
           "expires": "2026-12-05"
         },
         {
+          "product_id": 118056,
+          "title": "AH Excellent Filetrollade",
+          "brand": "AH Excellent",
+          "size": "ca. 770 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "9.99",
+          "price_now": "5.99",
+          "expires": "2026-12-05"
+        },
+        {
           "product_id": 619346,
           "title": "AH Kipchorizo worstjes",
           "brand": "AH",
@@ -82,6 +118,18 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.99",
+          "expires": "2026-12-05"
+        },
+        {
+          "product_id": 495638,
+          "title": "AH Italiaans gekruid braadworstje",
+          "brand": "AH",
+          "size": "6 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.49",
+          "price_now": "2.62",
           "expires": "2026-12-05"
         },
         {
@@ -582,7 +630,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 118,
+      "total_items": 119,
       "meat_items": [
         {
           "product_id": 620806,
