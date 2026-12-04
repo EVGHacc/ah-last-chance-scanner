@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-04T19:35:00+01:00",
-  "started_at": "2026-12-04T19:36:13.566411+01:00",
-  "completed_at": "2026-12-04T19:36:17.255551+01:00",
-  "delay_seconds": 73,
+  "scheduled_at": "2026-12-04T19:40:00+01:00",
+  "started_at": "2026-12-04T19:41:18.342438+01:00",
+  "completed_at": "2026-12-04T19:41:21.167362+01:00",
+  "delay_seconds": 78,
   "late": false,
   "status": "OK",
   "stores": [
@@ -308,7 +308,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 111,
+      "total_items": 110,
       "meat_items": [
         {
           "product_id": 561331,
@@ -666,7 +666,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 69,
+      "total_items": 72,
       "meat_items": [
         {
           "product_id": 620806,
@@ -691,6 +691,30 @@
           "price_was": "3.99",
           "price_now": "1.20",
           "expires": "2026-12-04"
+        },
+        {
+          "product_id": 582033,
+          "title": "AH Scharrel kip gyros",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "5.79",
+          "price_now": "3.59",
+          "expires": "2026-12-05"
+        },
+        {
+          "product_id": 619336,
+          "title": "AH Scharrel sticky chicken sweet en spicy",
+          "brand": "AH",
+          "size": "ca. 370 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.29",
+          "price_now": "2.47",
+          "expires": "2026-12-05"
         },
         {
           "product_id": 531893,
