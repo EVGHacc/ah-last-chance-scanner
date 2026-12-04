@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-04T20:45:00+01:00",
-  "started_at": "2026-12-04T20:46:24.160903+01:00",
-  "completed_at": "2026-12-04T20:46:28.371535+01:00",
-  "delay_seconds": 84,
+  "scheduled_at": "2026-12-04T20:50:00+01:00",
+  "started_at": "2026-12-04T20:51:37.542548+01:00",
+  "completed_at": "2026-12-04T20:51:40.596167+01:00",
+  "delay_seconds": 97,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 118,
+      "total_items": 126,
       "meat_items": [
         {
           "product_id": 602112,
@@ -23,6 +23,30 @@
           "price_was": "4.99",
           "price_now": "1.50",
           "expires": "2026-12-04"
+        },
+        {
+          "product_id": 59703,
+          "title": "AH Excellent Vis gourmetschotel",
+          "brand": "AH Excellent",
+          "size": "ca. 320 g",
+          "category": "Vlees",
+          "discount_pct": 35.0,
+          "stock": 3.0,
+          "price_was": "6.99",
+          "price_now": "4.54",
+          "expires": "2026-12-05"
+        },
+        {
+          "product_id": 619346,
+          "title": "AH Kipchorizo worstjes",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
+          "expires": "2026-12-05"
         },
         {
           "product_id": 608012,
@@ -498,7 +522,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 120,
+      "total_items": 119,
       "meat_items": [
         {
           "product_id": 620806,
