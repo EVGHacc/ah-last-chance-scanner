@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-04T22:05:00+01:00",
-  "started_at": "2026-12-04T22:06:20.224409+01:00",
-  "completed_at": "2026-12-04T22:06:22.951089+01:00",
-  "delay_seconds": 80,
+  "scheduled_at": "2026-12-04T22:10:00+01:00",
+  "started_at": "2026-12-04T22:11:45.252476+01:00",
+  "completed_at": "2026-12-04T22:11:48.556309+01:00",
+  "delay_seconds": 105,
   "late": false,
   "status": "OK",
   "stores": [
@@ -189,7 +189,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 159,
+      "total_items": 145,
       "meat_items": [
         {
           "product_id": 403015,
@@ -378,7 +378,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 135,
+      "total_items": 133,
       "meat_items": [
         {
           "product_id": 487396,
@@ -569,32 +569,8 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 121,
+      "total_items": 111,
       "meat_items": [
-        {
-          "product_id": 620806,
-          "title": "AH Ovenschotel varkenshaas brie",
-          "brand": "AH",
-          "size": "290 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "2.10",
-          "expires": "2026-12-04"
-        },
-        {
-          "product_id": 206969,
-          "title": "AH Excellent Mini hamburger",
-          "brand": "AH Excellent",
-          "size": "8 stuks",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-04"
-        },
         {
           "product_id": 565730,
           "title": "AH Excellent Scharrel kipgourmetschotel",
@@ -764,32 +740,7 @@
           "expires": "2026-12-06"
         }
       ],
-      "meat70": [
-        {
-          "product_id": 620806,
-          "title": "AH Ovenschotel varkenshaas brie",
-          "brand": "AH",
-          "size": "290 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "2.10",
-          "expires": "2026-12-04"
-        },
-        {
-          "product_id": 206969,
-          "title": "AH Excellent Mini hamburger",
-          "brand": "AH Excellent",
-          "size": "8 stuks",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-04"
-        }
-      ],
+      "meat70": [],
       "error": ""
     }
   ],
