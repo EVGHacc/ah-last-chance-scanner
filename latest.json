@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-04T21:45:00+01:00",
-  "started_at": "2026-12-04T21:46:16.229347+01:00",
-  "completed_at": "2026-12-04T21:46:20.044762+01:00",
-  "delay_seconds": 76,
+  "scheduled_at": "2026-12-04T21:50:00+01:00",
+  "started_at": "2026-12-04T21:51:36.069882+01:00",
+  "completed_at": "2026-12-04T21:51:39.087085+01:00",
+  "delay_seconds": 96,
   "late": false,
   "status": "OK",
   "stores": [
@@ -569,7 +569,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 136,
+      "total_items": 138,
       "meat_items": [
         {
           "product_id": 620806,
@@ -594,6 +594,42 @@
           "price_was": "3.99",
           "price_now": "1.20",
           "expires": "2026-12-04"
+        },
+        {
+          "product_id": 565730,
+          "title": "AH Excellent Scharrel kipgourmetschotel",
+          "brand": "AH Excellent",
+          "size": "450 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "7.49",
+          "price_now": "4.49",
+          "expires": "2026-12-05"
+        },
+        {
+          "product_id": 531832,
+          "title": "AH Scharrel kipdijfilet reepjes",
+          "brand": "AH",
+          "size": "350 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 27.0,
+          "price_was": "4.99",
+          "price_now": "2.99",
+          "expires": "2026-12-05"
+        },
+        {
+          "product_id": 206954,
+          "title": "AH Excellent Gourmschotel feestelijk",
+          "brand": "AH Excellent",
+          "size": "660 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 4.0,
+          "price_was": "12.99",
+          "price_now": "9.74",
+          "expires": "2026-12-05"
         },
         {
           "product_id": 436755,
