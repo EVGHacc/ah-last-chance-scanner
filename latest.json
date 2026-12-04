@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-04T18:15:00+01:00",
-  "started_at": "2026-12-04T18:16:14.920643+01:00",
-  "completed_at": "2026-12-04T18:16:17.163584+01:00",
-  "delay_seconds": 74,
+  "scheduled_at": "2026-12-04T18:20:00+01:00",
+  "started_at": "2026-12-04T18:21:33.612637+01:00",
+  "completed_at": "2026-12-04T18:21:37.184314+01:00",
+  "delay_seconds": 93,
   "late": false,
   "status": "OK",
   "stores": [
@@ -12,6 +12,18 @@
       "fetched": true,
       "total_items": 63,
       "meat_items": [
+        {
+          "product_id": 379268,
+          "title": "AH Excellent Lamskotelet",
+          "brand": "AH Excellent",
+          "size": "ca. 210 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "9.49",
+          "price_now": "2.85",
+          "expires": "2026-12-04"
+        },
         {
           "product_id": 602112,
           "title": "AH Excellent Mini kogelbiefstuk",
@@ -37,18 +49,6 @@
           "expires": "2026-12-04"
         },
         {
-          "product_id": 379268,
-          "title": "AH Excellent Lamskotelet",
-          "brand": "AH Excellent",
-          "size": "ca. 210 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "9.49",
-          "price_now": "5.69",
-          "expires": "2026-12-04"
-        },
-        {
           "product_id": 608012,
           "title": "Unox Kiprookworst",
           "brand": "Unox",
@@ -61,14 +61,27 @@
           "expires": "2026-12-10"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 379268,
+          "title": "AH Excellent Lamskotelet",
+          "brand": "AH Excellent",
+          "size": "ca. 210 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "9.49",
+          "price_now": "2.85",
+          "expires": "2026-12-04"
+        }
+      ],
       "error": ""
     },
     {
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 132,
+      "total_items": 131,
       "meat_items": [
         {
           "product_id": 619321,
@@ -131,18 +144,6 @@
           "expires": "2026-12-04"
         },
         {
-          "product_id": 219828,
-          "title": "AH Biologisch Kipfiletblokjes",
-          "brand": "AH Biologisch",
-          "size": "ca. 250 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "7.99",
-          "price_now": "4.79",
-          "expires": "2026-12-04"
-        },
-        {
           "product_id": 487396,
           "title": "AH Diamanthaas",
           "brand": "AH",
@@ -167,13 +168,25 @@
           "expires": "2026-12-04"
         },
         {
+          "product_id": 219828,
+          "title": "AH Biologisch Kipfiletblokjes",
+          "brand": "AH Biologisch",
+          "size": "ca. 250 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "7.99",
+          "price_now": "4.79",
+          "expires": "2026-12-04"
+        },
+        {
           "product_id": 531832,
           "title": "AH Scharrel kipdijfilet reepjes",
           "brand": "AH",
           "size": "350 g",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 6.0,
+          "stock": 5.0,
           "price_was": "4.99",
           "price_now": "2.99",
           "expires": "2026-12-05"
@@ -235,7 +248,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 108,
+      "total_items": 112,
       "meat_items": [
         {
           "product_id": 561331,
@@ -580,7 +593,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 68,
+      "total_items": 67,
       "meat_items": [
         {
           "product_id": 620806,
