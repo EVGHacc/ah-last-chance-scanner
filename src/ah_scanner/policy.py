@@ -2,8 +2,8 @@
 
 - Een wijziging in ``.github/workflows/`` vereist een wijziging in ``tests/test_workflow_*.py``.
 - Een wijziging in ``src/ah_scanner/`` of ``worker/src/`` vereist een testwijziging.
-- Statische review: alleen de toegestane workflows, geen ``schedule:`` (de Worker plant),
-  en geen push naar ``main`` vanuit workflows.
+- Statische review: alleen de toegestane workflows, geen ``schedule:`` (de Worker plant) behalve in
+  ``watchdog.yml`` (die moet ook werken als de Worker stil valt), en geen push naar ``main``.
 """
 
 from __future__ import annotations
@@ -21,8 +21,10 @@ ALLOWED_WORKFLOWS = frozenset(
         "export.yml",
         "report.yml",
         "scan.yml",
+        "watchdog.yml",
     }
 )
+SCHEDULE_ALLOWED = frozenset({"watchdog.yml"})
 CODE_PREFIXES = ("src/ah_scanner/", "worker/src/")
 TEST_PREFIXES = ("tests/unit/", "worker/test/", "tests/test_workflow_")
 WORKFLOW_PREFIX = ".github/workflows/"
@@ -51,7 +53,7 @@ def static_review(root: Path) -> list[str]:
         issues.append(f"ontbrekende workflow: {missing}")
     for name in sorted(names & ALLOWED_WORKFLOWS):
         text = (workflows / name).read_text(encoding="utf-8")
-        if "schedule:" in text:
+        if "schedule:" in text and name not in SCHEDULE_ALLOWED:
             issues.append(f"{name}: geen schedule toegestaan (de Worker plant)")
         if "HEAD:main" in text:
             issues.append(f"{name}: workflows mogen niet naar main pushen")

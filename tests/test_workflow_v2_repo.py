@@ -10,16 +10,19 @@ ALLOWED = {
     "export.yml",
     "report.yml",
     "scan.yml",
+    "watchdog.yml",
 }
+SCHEDULED = {"watchdog.yml"}
 
 
 class RepoWorkflowContractTests(unittest.TestCase):
     def test_only_v2_workflows_exist(self):
         self.assertEqual({p.name for p in WORKFLOWS.glob("*.yml")}, ALLOWED)
 
-    def test_no_workflow_schedules_itself_the_worker_does(self):
+    def test_only_the_watchdog_schedules_itself_the_worker_does_the_rest(self):
         for path in WORKFLOWS.glob("*.yml"):
-            self.assertNotIn("schedule:", path.read_text(encoding="utf-8"), path.name)
+            has_schedule = "schedule:" in path.read_text(encoding="utf-8")
+            self.assertEqual(has_schedule, path.name in SCHEDULED, path.name)
 
     def test_no_workflow_pushes_to_main(self):
         for path in WORKFLOWS.glob("*.yml"):

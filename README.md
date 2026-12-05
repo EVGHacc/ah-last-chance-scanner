@@ -105,6 +105,10 @@ die **geschikt zijn voor vier personen** (gewicht per pak maal voorraad >= 500 g
   zijn gemarkeerd. Er is geen verklaring in het rapport, alleen gemeten patronen.
 - Aanbiedingen zonder gewicht in de data (bijvoorbeeld "per stuk") tellen niet mee voor vier personen.
 
+## Watchdog (scans ontbreken)
+
+De workflow `watchdog.yml` draait los van de Cloudflare Worker, met een eigen GitHub-`schedule` (`5 16,17 * * *`; alleen om 18:05 Amsterdam doet hij iets, in zomer- en wintertijd). Hij vergelijkt de scanmomenten van vandaag die al ruim 10 minuten voorbij zijn met `scans/<dag>.jsonl` op branch `data`. Ontbreken er meer dan 2, dan komt er een alarmmail (en de run wordt rood, exitcode 6) met de controlepunten: Worker-token `GITHUB_TOKEN`, Worker `ah-scan-trigger`, runs van `scan.yml`. Handmatig starten (`workflow_dispatch`) controleert altijd direct. Dit is de enige workflow met een `schedule`; het beleid (`policy.py`) staat dat alleen voor `watchdog.yml` toe.
+
 ## Secrets en configuratie
 
 | Waar | Naam | Doel |
