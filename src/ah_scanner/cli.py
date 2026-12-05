@@ -10,9 +10,10 @@ from collections.abc import Callable
 from datetime import datetime
 from pathlib import Path
 
-from ah_scanner import analyze, auth, client, enrich, export, notify, slots, storage
+from ah_scanner import analyze, auth, client, enrich, export, notify, slots, storage, watchdog
 
 EXIT_OK, EXIT_REAUTH, EXIT_TRANSIENT, EXIT_SCAN_INVALID, EXIT_NOTIFY_FAILED = 0, 2, 3, 4, 5
+EXIT_STALLED = 6  # watchdog: scans ontbreken
 
 
 def _crypto_unavailable() -> bool:
@@ -146,6 +147,47 @@ def report(data_root: Path, out: Path, mail: bool, send: notify.MailFn | None = 
     return EXIT_OK if ok else EXIT_NOTIFY_FAILED
 
 
+def watchdog_check(
+    data_root: Path,
+    mail: bool,
+    force: bool,
+    now: Callable[[], datetime] = lambda: datetime.now(slots.TZ),
+    send: notify.MailFn | None = None,
+) -> int:
+    """Controleer of de scans van vandaag binnenkomen; mail en geef een foutcode bij een alarm."""
+    moment = now()
+    if not watchdog.should_run(moment, force):
+        print("WATCHDOG skipped reason=outside-check-hour")
+        return EXIT_OK
+    verdict = watchdog.check(data_root, moment)
+    print(
+        f"WATCHDOG day={verdict.day} expected={verdict.expected} present={verdict.present} "
+        f"missing={len(verdict.missing)} stalled={verdict.stalled}"
+    )
+    if not verdict.stalled:
+        return EXIT_OK
+    if mail:
+        sender, to = os.getenv("AH_MAIL_FROM", ""), os.getenv("AH_MAIL_TO", "")
+        api_key = os.getenv("RESEND_API_KEY", "")
+        if send is None:
+            if not (api_key and sender and to):
+                print("WATCHDOG_MAIL failed reason=missing-config")
+                return EXIT_NOTIFY_FAILED
+            send = notify.resend_send(api_key)
+        ok = send(
+            {
+                "from": sender,
+                "to": [to],
+                "subject": watchdog.subject(verdict),
+                "text": watchdog.body(verdict),
+            }
+        )
+        print(f"WATCHDOG_MAIL {'sent' if ok else 'failed'}")
+        if not ok:
+            return EXIT_NOTIFY_FAILED
+    return EXIT_STALLED  # de workflow wordt rood, zodat ook GitHub zelf meldt
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="ah_scanner")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -160,6 +202,10 @@ def main(argv: list[str] | None = None) -> int:
     report_cmd.add_argument("--data-root", type=Path, default=Path("."))
     report_cmd.add_argument("--out", type=Path, required=True)
     report_cmd.add_argument("--mail", action="store_true", help="mail het rapport via Resend")
+    watch_cmd = sub.add_parser("watchdog", help="Controleer op ontbrekende scans (18:00)")
+    watch_cmd.add_argument("--data-root", type=Path, required=True)
+    watch_cmd.add_argument("--mail", action="store_true", help="mail bij een alarm via Resend")
+    watch_cmd.add_argument("--force", action="store_true", help="ook buiten het controle-uur")
     scan_cmd = sub.add_parser("scan", help="Voer één scan uit en schrijf naar --data-root")
     scan_cmd.add_argument("--scheduled-at", required=True)
     scan_cmd.add_argument("--state", type=Path, required=True)
@@ -174,6 +220,8 @@ def main(argv: list[str] | None = None) -> int:
             f"item_rows={stats['item_rows']} skipped={stats['skipped']}"
         )
         return EXIT_OK
+    if args.command == "watchdog":
+        return watchdog_check(args.data_root, args.mail, args.force)
     if args.command == "scan":
         return scan(args.scheduled_at, args.state, args.data_root)
     return auth_check(args.state, args.write_state)
