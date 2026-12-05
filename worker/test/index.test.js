@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import worker, { dispatch } from "../src/index.js";
+import worker, { dispatch, errorDetail } from "../src/index.js";
 
 const env = {
   GITHUB_REPO: "o/r",
@@ -219,4 +219,49 @@ test("rapport-cron: mislukte dispatch gooit een fout en lekt geen token", async 
     console.log = log;
   }
   assert.ok(logs.every((l) => !l.includes("secret-token")));
+});
+
+// --- Reden van GitHub bij een fout (alleen veilige, korte tekst; nooit het token) ---
+
+const failing = (status, body, needs) => async () => ({
+  status,
+  text: async () => body,
+  headers: { get: (name) => (name === "x-accepted-github-permissions" ? needs : null) },
+});
+
+test("dispatch geeft de reden van GitHub mee bij een 403", async () => {
+  const f = failing(
+    403,
+    JSON.stringify({ message: "Resource not accessible by personal access token" }),
+    "actions=write",
+  );
+  const result = await dispatch(env, "x", f, noWait);
+  assert.equal(result.ok, false);
+  assert.equal(result.status, 403);
+  assert.equal(
+    result.detail,
+    "Resource not accessible by personal access token; nodig: actions=write",
+  );
+});
+
+test("errorDetail is leeg bij onleesbare body en kapt en schoont lange tekst op", async () => {
+  assert.equal(await errorDetail({ status: 403, text: async () => "geen json" }), "");
+  assert.equal(await errorDetail({ status: 403 }), "");
+  const long = JSON.stringify({ message: `a\n\n  b <script>${"x".repeat(300)}` });
+  const detail = await errorDetail({ status: 403, text: async () => long });
+  assert.ok(detail.length <= 100);
+  assert.ok(!/[<>\n]/.test(detail));
+});
+
+test("een fout in de rapportage bevat de reden maar nooit het token", async () => {
+  const body = JSON.stringify({ message: "Bad credentials secret-token" });
+  const f = failing(401, body, "");
+  const result = await dispatch(env, "x", f, noWait);
+  assert.equal(result.status, 401);
+  assert.equal(result.detail, "Bad credentials ***");
+  assert.ok(!JSON.stringify(result).includes("secret-token"));
+});
+
+test("zonder leesbare reden blijft het resultaat ongewijzigd (geen detail-veld)", async () => {
+  assert.deepEqual(await dispatch(env, "x", respond(403), noWait), { ok: false, status: 403 });
 });

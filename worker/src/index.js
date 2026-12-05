@@ -24,6 +24,7 @@ export async function dispatchWorkflow(env, workflowFile, inputs, fetchFn = fetc
   if (inputs) payload.inputs = inputs;
   const body = JSON.stringify(payload);
   let lastStatus = 0;
+  let lastDetail = "";
   for (const delay of RETRY_DELAYS_MS) {
     if (delay) await wait(delay);
     try {
@@ -40,12 +41,38 @@ export async function dispatchWorkflow(env, workflowFile, inputs, fetchFn = fetc
       });
       lastStatus = response.status;
       if (response.status === 204) return { ok: true, status: 204 };
+      lastDetail = redact(await errorDetail(response), env.GITHUB_TOKEN);
       if (response.status !== 429 && response.status < 500) break;
     } catch {
       lastStatus = 0;
+      lastDetail = "";
     }
   }
-  return { ok: false, status: lastStatus };
+  return lastDetail ? { ok: false, status: lastStatus, detail: lastDetail } : { ok: false, status: lastStatus };
+}
+
+/** Haal het token uit een tekst (voor het geval GitHub het ooit terugstuurt). */
+function redact(text, token) {
+  return token ? text.split(token).join("***") : text;
+}
+
+/**
+ * Korte, veilige reden van GitHub bij een fout (alleen de "message" en de vereiste rechten uit
+ * de header); nooit de volledige body en nooit het token. Leeg als er niets te lezen is.
+ */
+export async function errorDetail(response) {
+  let message = "";
+  try {
+    const text = typeof response.text === "function" ? await response.text() : "";
+    message = String(JSON.parse(text).message ?? "");
+  } catch {
+    message = "";
+  }
+  const headers = response.headers;
+  const needs = typeof headers?.get === "function" ? headers.get("x-accepted-github-permissions") : "";
+  const clean = (value) => String(value ?? "").replace(/[^A-Za-z0-9 _.,:;=()/'-]/g, " ").replace(/\s+/g, " ").trim();
+  const parts = [clean(message).slice(0, 100), needs ? `nodig: ${clean(needs).slice(0, 60)}` : ""];
+  return parts.filter(Boolean).join("; ");
 }
 
 /** Start de scan-workflow voor een scanmoment. */
@@ -57,8 +84,12 @@ async function report(result, what, fields) {
   log(result.ok ? "info" : "error", result.ok ? `${what} dispatched` : `${what} dispatch failed`, {
     ...fields,
     status: result.status,
+    ...(result.detail ? { detail: result.detail } : {}),
   });
-  if (!result.ok) throw new Error(`${what} dispatch failed (HTTP ${result.status})`);
+  if (!result.ok) {
+    const why = result.detail ? `: ${result.detail}` : "";
+    throw new Error(`${what} dispatch failed (HTTP ${result.status}${why})`);
+  }
 }
 
 export default {
