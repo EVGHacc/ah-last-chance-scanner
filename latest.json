@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-06T19:15:00+01:00",
-  "started_at": "2026-12-06T19:16:14.254488+01:00",
-  "completed_at": "2026-12-06T19:16:17.804471+01:00",
-  "delay_seconds": 74,
+  "scheduled_at": "2026-12-06T19:20:00+01:00",
+  "started_at": "2026-12-06T19:21:28.793916+01:00",
+  "completed_at": "2026-12-06T19:21:31.183392+01:00",
+  "delay_seconds": 88,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 147,
+      "total_items": 151,
       "meat_items": [
         {
           "product_id": 517083,
@@ -452,7 +452,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 138,
+      "total_items": 137,
       "meat_items": [
         {
           "product_id": 165535,
@@ -846,7 +846,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 82,
+      "total_items": 84,
       "meat_items": [
         {
           "product_id": 619323,
@@ -909,6 +909,18 @@
           "expires": "2026-12-07"
         },
         {
+          "product_id": 619348,
+          "title": "AH Scharrel kipblokjes paprika",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "3.69",
+          "price_now": "2.77",
+          "expires": "2026-12-07"
+        },
+        {
           "product_id": 619317,
           "title": "Brandt & Levie Braadworst venkel & rode wijn",
           "brand": "Brandt & Levie",
@@ -930,6 +942,18 @@
           "stock": 2.0,
           "price_was": "3.99",
           "price_now": "2.99",
+          "expires": "2026-12-07"
+        },
+        {
+          "product_id": 531857,
+          "title": "AH Scharrel kippenlevertjes",
+          "brand": "AH",
+          "size": "ca. 400 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "2.69",
+          "price_now": "2.02",
           "expires": "2026-12-07"
         },
         {
