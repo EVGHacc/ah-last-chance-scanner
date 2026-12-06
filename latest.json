@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-06T19:20:00+01:00",
-  "started_at": "2026-12-06T19:21:28.793916+01:00",
-  "completed_at": "2026-12-06T19:21:31.183392+01:00",
-  "delay_seconds": 88,
+  "scheduled_at": "2026-12-06T19:25:00+01:00",
+  "started_at": "2026-12-06T19:26:10.296829+01:00",
+  "completed_at": "2026-12-06T19:26:14.255196+01:00",
+  "delay_seconds": 70,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 151,
+      "total_items": 153,
       "meat_items": [
         {
           "product_id": 517083,
@@ -225,7 +225,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 129,
+      "total_items": 128,
       "meat_items": [
         {
           "product_id": 165535,
@@ -703,7 +703,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 118,
+      "total_items": 117,
       "meat_items": [
         {
           "product_id": 619325,
@@ -866,10 +866,10 @@
           "brand": "AH",
           "size": "320 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "5.49",
-          "price_now": "3.29",
+          "price_now": "1.65",
           "expires": "2026-12-06"
         },
         {
@@ -878,10 +878,10 @@
           "brand": "AH",
           "size": "200 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "3.69",
-          "price_now": "2.21",
+          "price_now": "1.11",
           "expires": "2026-12-06"
         },
         {
@@ -890,10 +890,10 @@
           "brand": "AH",
           "size": "ca. 155 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "3.69",
-          "price_now": "2.21",
+          "price_now": "1.11",
           "expires": "2026-12-06"
         },
         {
@@ -1016,6 +1016,42 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "1.20",
+          "expires": "2026-12-06"
+        },
+        {
+          "product_id": 451171,
+          "title": "AH Kipfiletreepjes",
+          "brand": "AH",
+          "size": "320 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.49",
+          "price_now": "1.65",
+          "expires": "2026-12-06"
+        },
+        {
+          "product_id": 193020,
+          "title": "AH Runderbraadworst",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.69",
+          "price_now": "1.11",
+          "expires": "2026-12-06"
+        },
+        {
+          "product_id": 531864,
+          "title": "AH Scharrel kipfilet plakjes gerookt",
+          "brand": "AH",
+          "size": "ca. 155 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.69",
+          "price_now": "1.11",
           "expires": "2026-12-06"
         }
       ],
