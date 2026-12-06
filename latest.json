@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-06T18:25:00+01:00",
-  "started_at": "2026-12-06T18:26:28.651617+01:00",
-  "completed_at": "2026-12-06T18:26:30.925966+01:00",
-  "delay_seconds": 88,
+  "scheduled_at": "2026-12-06T18:30:00+01:00",
+  "started_at": "2026-12-06T18:31:21.630006+01:00",
+  "completed_at": "2026-12-06T18:31:23.573683+01:00",
+  "delay_seconds": 81,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 119,
+      "total_items": 120,
       "meat_items": [
         {
           "product_id": 517083,
@@ -262,18 +262,6 @@
           "expires": "2026-12-06"
         },
         {
-          "product_id": 620805,
-          "title": "AH Ovenschotel sticky bites sweet garlic",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "6.99",
-          "price_now": "2.10",
-          "expires": "2026-12-06"
-        },
-        {
           "product_id": 561195,
           "title": "AH Gemengd gehakt",
           "brand": "AH",
@@ -283,6 +271,18 @@
           "stock": 2.0,
           "price_was": "2.19",
           "price_now": "0.66",
+          "expires": "2026-12-06"
+        },
+        {
+          "product_id": 620805,
+          "title": "AH Ovenschotel sticky bites sweet garlic",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
           "expires": "2026-12-06"
         },
         {
@@ -408,18 +408,6 @@
           "expires": "2026-12-06"
         },
         {
-          "product_id": 620805,
-          "title": "AH Ovenschotel sticky bites sweet garlic",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "6.99",
-          "price_now": "2.10",
-          "expires": "2026-12-06"
-        },
-        {
           "product_id": 561195,
           "title": "AH Gemengd gehakt",
           "brand": "AH",
@@ -430,6 +418,18 @@
           "price_was": "2.19",
           "price_now": "0.66",
           "expires": "2026-12-06"
+        },
+        {
+          "product_id": 620805,
+          "title": "AH Ovenschotel sticky bites sweet garlic",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-06"
         }
       ],
       "error": ""
@@ -438,7 +438,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 125,
+      "total_items": 122,
       "meat_items": [
         {
           "product_id": 619325,
@@ -465,18 +465,6 @@
           "expires": "2026-12-06"
         },
         {
-          "product_id": 531852,
-          "title": "AH Scharrel kipbraadworst 4 stuks",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
-          "expires": "2026-12-06"
-        },
-        {
           "product_id": 565730,
           "title": "AH Excellent Scharrel kipgourmetschotel",
           "brand": "AH Excellent",
@@ -486,6 +474,18 @@
           "stock": 1.0,
           "price_was": "7.49",
           "price_now": "4.49",
+          "expires": "2026-12-07"
+        },
+        {
+          "product_id": 531852,
+          "title": "AH Scharrel kipbraadworst 4 stuks",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "2.39",
           "expires": "2026-12-07"
         },
         {
@@ -568,7 +568,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 65,
+      "total_items": 69,
       "meat_items": [
         {
           "product_id": 619323,
