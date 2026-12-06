@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-06T18:10:00+01:00",
-  "started_at": "2026-12-06T18:11:14.033003+01:00",
-  "completed_at": "2026-12-06T18:11:16.080965+01:00",
-  "delay_seconds": 74,
+  "scheduled_at": "2026-12-06T18:15:00+01:00",
+  "started_at": "2026-12-06T18:16:16.563339+01:00",
+  "completed_at": "2026-12-06T18:16:19.320187+01:00",
+  "delay_seconds": 76,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 119,
+      "total_items": 118,
       "meat_items": [
         {
           "product_id": 517083,
@@ -68,7 +68,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 136,
+      "total_items": 134,
       "meat_items": [
         {
           "product_id": 165535,
@@ -211,7 +211,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 136,
+      "total_items": 135,
       "meat_items": [
         {
           "product_id": 165535,
@@ -232,7 +232,7 @@
           "size": "350 g",
           "category": "Vlees",
           "discount_pct": 40.0,
-          "stock": 6.0,
+          "stock": 5.0,
           "price_was": "4.99",
           "price_now": "2.39",
           "expires": "2026-12-06"
@@ -508,7 +508,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 62,
+      "total_items": 63,
       "meat_items": [
         {
           "product_id": 619323,
@@ -557,6 +557,18 @@
           "price_was": "3.69",
           "price_now": "2.21",
           "expires": "2026-12-06"
+        },
+        {
+          "product_id": 474380,
+          "title": "AH Gehaktbal met ui en jus",
+          "brand": "AH",
+          "size": "262 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "4.49",
+          "price_now": "3.37",
+          "expires": "2026-12-07"
         },
         {
           "product_id": 103377,
