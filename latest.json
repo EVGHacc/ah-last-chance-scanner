@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-06T18:15:00+01:00",
-  "started_at": "2026-12-06T18:16:16.563339+01:00",
-  "completed_at": "2026-12-06T18:16:19.320187+01:00",
-  "delay_seconds": 76,
+  "scheduled_at": "2026-12-06T18:20:00+01:00",
+  "started_at": "2026-12-06T18:21:22.730835+01:00",
+  "completed_at": "2026-12-06T18:21:25.586140+01:00",
+  "delay_seconds": 82,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 118,
+      "total_items": 119,
       "meat_items": [
         {
           "product_id": 517083,
@@ -226,6 +226,54 @@
           "expires": "2026-12-06"
         },
         {
+          "product_id": 619347,
+          "title": "AH Scharrel kipbraadworsten 2 stuks",
+          "brand": "AH",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "1.99",
+          "price_now": "0.60",
+          "expires": "2026-12-06"
+        },
+        {
+          "product_id": 600463,
+          "title": "AH Biologisch Kipfiletreepjes",
+          "brand": "AH Biologisch",
+          "size": "250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "7.99",
+          "price_now": "2.40",
+          "expires": "2026-12-06"
+        },
+        {
+          "product_id": 620805,
+          "title": "AH Ovenschotel sticky bites sweet garlic",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-06"
+        },
+        {
+          "product_id": 561195,
+          "title": "AH Gemengd gehakt",
+          "brand": "AH",
+          "size": "175 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "2.19",
+          "price_now": "0.66",
+          "expires": "2026-12-06"
+        },
+        {
           "product_id": 531832,
           "title": "AH Scharrel kipdijfilet reepjes",
           "brand": "AH",
@@ -235,54 +283,6 @@
           "stock": 5.0,
           "price_was": "4.99",
           "price_now": "2.39",
-          "expires": "2026-12-06"
-        },
-        {
-          "product_id": 619347,
-          "title": "AH Scharrel kipbraadworsten 2 stuks",
-          "brand": "AH",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 3.0,
-          "price_was": "1.99",
-          "price_now": "1.19",
-          "expires": "2026-12-06"
-        },
-        {
-          "product_id": 600463,
-          "title": "AH Biologisch Kipfiletreepjes",
-          "brand": "AH Biologisch",
-          "size": "250 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "7.99",
-          "price_now": "4.79",
-          "expires": "2026-12-06"
-        },
-        {
-          "product_id": 620805,
-          "title": "AH Ovenschotel sticky bites sweet garlic",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "6.99",
-          "price_now": "4.19",
-          "expires": "2026-12-06"
-        },
-        {
-          "product_id": 561195,
-          "title": "AH Gemengd gehakt",
-          "brand": "AH",
-          "size": "175 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "2.19",
-          "price_now": "1.31",
           "expires": "2026-12-06"
         },
         {
@@ -369,6 +369,54 @@
           "stock": 6.0,
           "price_was": "2.88",
           "price_now": "0.86",
+          "expires": "2026-12-06"
+        },
+        {
+          "product_id": 619347,
+          "title": "AH Scharrel kipbraadworsten 2 stuks",
+          "brand": "AH",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "1.99",
+          "price_now": "0.60",
+          "expires": "2026-12-06"
+        },
+        {
+          "product_id": 600463,
+          "title": "AH Biologisch Kipfiletreepjes",
+          "brand": "AH Biologisch",
+          "size": "250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "7.99",
+          "price_now": "2.40",
+          "expires": "2026-12-06"
+        },
+        {
+          "product_id": 620805,
+          "title": "AH Ovenschotel sticky bites sweet garlic",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-06"
+        },
+        {
+          "product_id": 561195,
+          "title": "AH Gemengd gehakt",
+          "brand": "AH",
+          "size": "175 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "2.19",
+          "price_now": "0.66",
           "expires": "2026-12-06"
         }
       ],
@@ -508,7 +556,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 63,
+      "total_items": 65,
       "meat_items": [
         {
           "product_id": 619323,
@@ -557,6 +605,30 @@
           "price_was": "3.69",
           "price_now": "2.21",
           "expires": "2026-12-06"
+        },
+        {
+          "product_id": 169422,
+          "title": "AH Varkensbraadworst",
+          "brand": "AH",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 4.0,
+          "price_was": "2.29",
+          "price_now": "1.72",
+          "expires": "2026-12-07"
+        },
+        {
+          "product_id": 619317,
+          "title": "Brandt & Levie Braadworst venkel & rode wijn",
+          "brand": "Brandt & Levie",
+          "size": "170 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "5.69",
+          "price_now": "3.74",
+          "expires": "2026-12-07"
         },
         {
           "product_id": 474380,
