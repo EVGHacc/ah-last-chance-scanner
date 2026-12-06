@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-06T19:10:00+01:00",
-  "started_at": "2026-12-06T19:11:13.304083+01:00",
-  "completed_at": "2026-12-06T19:11:16.091694+01:00",
-  "delay_seconds": 73,
+  "scheduled_at": "2026-12-06T19:15:00+01:00",
+  "started_at": "2026-12-06T19:16:14.254488+01:00",
+  "completed_at": "2026-12-06T19:16:17.804471+01:00",
+  "delay_seconds": 74,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 145,
+      "total_items": 147,
       "meat_items": [
         {
           "product_id": 517083,
@@ -34,6 +34,30 @@
           "stock": 9.0,
           "price_was": "4.99",
           "price_now": "2.99",
+          "expires": "2026-12-07"
+        },
+        {
+          "product_id": 531851,
+          "title": "AH Scharrel kip shoarma",
+          "brand": "AH",
+          "size": "650 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 4.0,
+          "price_was": "7.79",
+          "price_now": "5.09",
+          "expires": "2026-12-07"
+        },
+        {
+          "product_id": 531887,
+          "title": "AH Kalkoenfilet schnitzel",
+          "brand": "AH",
+          "size": "ca. 240 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 3.0,
+          "price_was": "4.99",
+          "price_now": "3.18",
           "expires": "2026-12-07"
         },
         {
@@ -822,7 +846,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 79,
+      "total_items": 82,
       "meat_items": [
         {
           "product_id": 619323,
@@ -897,6 +921,30 @@
           "expires": "2026-12-07"
         },
         {
+          "product_id": 531883,
+          "title": "AH Scharrel kipkluifjes",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
+          "expires": "2026-12-07"
+        },
+        {
+          "product_id": 531851,
+          "title": "AH Scharrel kip shoarma",
+          "brand": "AH",
+          "size": "650 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "7.79",
+          "price_now": "5.09",
+          "expires": "2026-12-07"
+        },
+        {
           "product_id": 219828,
           "title": "AH Biologisch Kipfiletblokjes",
           "brand": "AH Biologisch",
@@ -906,6 +954,18 @@
           "stock": 1.0,
           "price_was": "7.99",
           "price_now": "5.99",
+          "expires": "2026-12-07"
+        },
+        {
+          "product_id": 533084,
+          "title": "AH Scharrel kip shoarma",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "5.79",
+          "price_now": "3.59",
           "expires": "2026-12-07"
         },
         {
