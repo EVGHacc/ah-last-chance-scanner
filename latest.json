@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-06T18:30:00+01:00",
-  "started_at": "2026-12-06T18:31:21.630006+01:00",
-  "completed_at": "2026-12-06T18:31:23.573683+01:00",
-  "delay_seconds": 81,
+  "scheduled_at": "2026-12-06T18:35:00+01:00",
+  "started_at": "2026-12-06T18:36:29.479624+01:00",
+  "completed_at": "2026-12-06T18:36:32.869847+01:00",
+  "delay_seconds": 89,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 120,
+      "total_items": 127,
       "meat_items": [
         {
           "product_id": 517083,
@@ -438,7 +438,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 122,
+      "total_items": 121,
       "meat_items": [
         {
           "product_id": 619325,
@@ -446,10 +446,10 @@
           "brand": "AH",
           "size": "300 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 2.0,
           "price_was": "4.99",
-          "price_now": "2.99",
+          "price_now": "1.50",
           "expires": "2026-12-06"
         },
         {
@@ -561,14 +561,27 @@
           "expires": "2026-12-09"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 619325,
+          "title": "AH Rundergehakt Italiaanse stijl",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "4.99",
+          "price_now": "1.50",
+          "expires": "2026-12-06"
+        }
+      ],
       "error": ""
     },
     {
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 69,
+      "total_items": 70,
       "meat_items": [
         {
           "product_id": 619323,
