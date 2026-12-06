@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-06T18:35:00+01:00",
-  "started_at": "2026-12-06T18:36:29.479624+01:00",
-  "completed_at": "2026-12-06T18:36:32.869847+01:00",
-  "delay_seconds": 89,
+  "scheduled_at": "2026-12-06T18:40:00+01:00",
+  "started_at": "2026-12-06T18:41:21.568626+01:00",
+  "completed_at": "2026-12-06T18:41:23.632605+01:00",
+  "delay_seconds": 81,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 127,
+      "total_items": 133,
       "meat_items": [
         {
           "product_id": 517083,
@@ -68,7 +68,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 132,
+      "total_items": 131,
       "meat_items": [
         {
           "product_id": 165535,
@@ -438,7 +438,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 121,
+      "total_items": 119,
       "meat_items": [
         {
           "product_id": 619325,
@@ -581,7 +581,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 70,
+      "total_items": 74,
       "meat_items": [
         {
           "product_id": 619323,
@@ -589,10 +589,10 @@
           "brand": "AH",
           "size": "200 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "3.99",
-          "price_now": "2.39",
+          "price_now": "1.20",
           "expires": "2026-12-06"
         },
         {
@@ -692,7 +692,20 @@
           "expires": "2026-12-08"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 619323,
+          "title": "AH Burger spicy 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-06"
+        }
+      ],
       "error": ""
     }
   ],
