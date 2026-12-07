@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-07T18:15:00+01:00",
-  "started_at": "2026-12-07T18:16:39.293798+01:00",
-  "completed_at": "2026-12-07T18:16:42.179540+01:00",
-  "delay_seconds": 99,
+  "scheduled_at": "2026-12-07T18:20:00+01:00",
+  "started_at": "2026-12-07T18:21:10.777527+01:00",
+  "completed_at": "2026-12-07T18:21:12.855770+01:00",
+  "delay_seconds": 70,
   "late": false,
   "status": "OK",
   "stores": [
@@ -102,7 +102,7 @@
           "size": "6 stuks",
           "category": "Vlees",
           "discount_pct": 40.0,
-          "stock": 9.0,
+          "stock": 8.0,
           "price_was": "3.29",
           "price_now": "1.97",
           "expires": "2026-12-07"
@@ -153,18 +153,6 @@
           "stock": 2.0,
           "price_was": "3.99",
           "price_now": "2.39",
-          "expires": "2026-12-07"
-        },
-        {
-          "product_id": 602112,
-          "title": "AH Excellent Mini kogelbiefstuk",
-          "brand": "AH Excellent",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "4.99",
-          "price_now": "3.00",
           "expires": "2026-12-07"
         },
         {
@@ -225,6 +213,18 @@
           "stock": 8.0,
           "price_was": "1.99",
           "price_now": "1.19",
+          "expires": "2026-12-08"
+        },
+        {
+          "product_id": 602112,
+          "title": "AH Excellent Mini kogelbiefstuk",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 7.0,
+          "price_was": "4.99",
+          "price_now": "3.00",
           "expires": "2026-12-08"
         },
         {
@@ -452,7 +452,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 81,
+      "total_items": 79,
       "meat_items": [
         {
           "product_id": 446322,
@@ -603,7 +603,7 @@
           "size": "600 g",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 3.0,
+          "stock": 2.0,
           "price_was": "7.91",
           "price_now": "5.93",
           "expires": "2026-12-08"
