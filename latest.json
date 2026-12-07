@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-07T19:10:00+01:00",
-  "started_at": "2026-12-07T19:11:13.433549+01:00",
-  "completed_at": "2026-12-07T19:11:15.915302+01:00",
-  "delay_seconds": 73,
+  "scheduled_at": "2026-12-07T19:15:00+01:00",
+  "started_at": "2026-12-07T19:16:12.798871+01:00",
+  "completed_at": "2026-12-07T19:16:15.595735+01:00",
+  "delay_seconds": 72,
   "late": false,
   "status": "OK",
   "stores": [
@@ -105,7 +105,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 166,
+      "total_items": 165,
       "meat_items": [
         {
           "product_id": 446322,
@@ -144,10 +144,34 @@
           "expires": "2026-12-07"
         },
         {
+          "product_id": 436760,
+          "title": "AH Biologisch Varkensbraadworst",
+          "brand": "AH Biologisch",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-07"
+        },
+        {
           "product_id": 620856,
           "title": "AH Biologisch Kipburger gepaneerd",
           "brand": "AH Biologisch",
           "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.49",
+          "price_now": "1.35",
+          "expires": "2026-12-07"
+        },
+        {
+          "product_id": 187610,
+          "title": "AH Boomstammetjes ham en kaas",
+          "brand": "AH",
+          "size": "4 stuks",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 1.0,
@@ -165,30 +189,6 @@
           "stock": 2.0,
           "price_was": "3.55",
           "price_now": "2.13",
-          "expires": "2026-12-07"
-        },
-        {
-          "product_id": 436760,
-          "title": "AH Biologisch Varkensbraadworst",
-          "brand": "AH Biologisch",
-          "size": "2 stuks",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
-          "expires": "2026-12-07"
-        },
-        {
-          "product_id": 187610,
-          "title": "AH Boomstammetjes ham en kaas",
-          "brand": "AH",
-          "size": "4 stuks",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "4.49",
-          "price_now": "2.69",
           "expires": "2026-12-07"
         },
         {
@@ -458,10 +458,34 @@
           "expires": "2026-12-07"
         },
         {
+          "product_id": 436760,
+          "title": "AH Biologisch Varkensbraadworst",
+          "brand": "AH Biologisch",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-07"
+        },
+        {
           "product_id": 620856,
           "title": "AH Biologisch Kipburger gepaneerd",
           "brand": "AH Biologisch",
           "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.49",
+          "price_now": "1.35",
+          "expires": "2026-12-07"
+        },
+        {
+          "product_id": 187610,
+          "title": "AH Boomstammetjes ham en kaas",
+          "brand": "AH",
+          "size": "4 stuks",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 1.0,
@@ -500,7 +524,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 73,
+      "total_items": 72,
       "meat_items": [
         {
           "product_id": 446322,
@@ -797,7 +821,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 66,
+      "total_items": 69,
       "meat_items": [
         {
           "product_id": 219828,
