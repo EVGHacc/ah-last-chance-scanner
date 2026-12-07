@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-07T18:55:00+01:00",
-  "started_at": "2026-12-07T18:56:23.600043+01:00",
-  "completed_at": "2026-12-07T18:56:27.204285+01:00",
-  "delay_seconds": 83,
+  "scheduled_at": "2026-12-07T19:00:00+01:00",
+  "started_at": "2026-12-07T19:01:28.820827+01:00",
+  "completed_at": "2026-12-07T19:01:32.831610+01:00",
+  "delay_seconds": 88,
   "late": false,
   "status": "OK",
   "stores": [
@@ -500,7 +500,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 76,
+      "total_items": 73,
       "meat_items": [
         {
           "product_id": 446322,
@@ -536,18 +536,6 @@
           "stock": 1.0,
           "price_was": "2.99",
           "price_now": "0.90",
-          "expires": "2026-12-07"
-        },
-        {
-          "product_id": 364883,
-          "title": "AH Greenfields Hachee",
-          "brand": "AH Greenfields",
-          "size": "ca. 500 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "11.49",
-          "price_now": "3.45",
           "expires": "2026-12-07"
         },
         {
@@ -598,18 +586,6 @@
           "stock": 1.0,
           "price_was": "2.99",
           "price_now": "0.90",
-          "expires": "2026-12-07"
-        },
-        {
-          "product_id": 364883,
-          "title": "AH Greenfields Hachee",
-          "brand": "AH Greenfields",
-          "size": "ca. 500 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "11.49",
-          "price_now": "3.45",
           "expires": "2026-12-07"
         }
       ],
@@ -824,6 +800,18 @@
       "total_items": 66,
       "meat_items": [
         {
+          "product_id": 219828,
+          "title": "AH Biologisch Kipfiletblokjes",
+          "brand": "AH Biologisch",
+          "size": "ca. 250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "7.99",
+          "price_now": "2.40",
+          "expires": "2026-12-07"
+        },
+        {
           "product_id": 531890,
           "title": "AH Kalkoenfilet blokjes",
           "brand": "AH",
@@ -857,18 +845,6 @@
           "stock": 1.0,
           "price_was": "7.79",
           "price_now": "4.67",
-          "expires": "2026-12-07"
-        },
-        {
-          "product_id": 219828,
-          "title": "AH Biologisch Kipfiletblokjes",
-          "brand": "AH Biologisch",
-          "size": "ca. 250 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "7.99",
-          "price_now": "4.79",
           "expires": "2026-12-07"
         },
         {
@@ -956,7 +932,20 @@
           "expires": "2026-12-08"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 219828,
+          "title": "AH Biologisch Kipfiletblokjes",
+          "brand": "AH Biologisch",
+          "size": "ca. 250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "7.99",
+          "price_now": "2.40",
+          "expires": "2026-12-07"
+        }
+      ],
       "error": ""
     }
   ],
