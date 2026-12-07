@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-07T19:20:00+01:00",
-  "started_at": "2026-12-07T19:21:13.547344+01:00",
-  "completed_at": "2026-12-07T19:21:15.853662+01:00",
-  "delay_seconds": 73,
+  "scheduled_at": "2026-12-07T19:25:00+01:00",
+  "started_at": "2026-12-07T19:26:14.734021+01:00",
+  "completed_at": "2026-12-07T19:26:17.042152+01:00",
+  "delay_seconds": 74,
   "late": false,
   "status": "OK",
   "stores": [
@@ -906,7 +906,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 72,
+      "total_items": 73,
       "meat_items": [
         {
           "product_id": 531890,
@@ -967,6 +967,18 @@
           "price_was": "5.79",
           "price_now": "1.74",
           "expires": "2026-12-07"
+        },
+        {
+          "product_id": 238950,
+          "title": "AH Rundersoepvlees",
+          "brand": "AH",
+          "size": "ca. 315 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "7.99",
+          "price_now": "5.99",
+          "expires": "2026-12-08"
         },
         {
           "product_id": 589121,
