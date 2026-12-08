@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-08T17:45:00+01:00",
-  "started_at": "2026-12-08T17:46:13.034086+01:00",
-  "completed_at": "2026-12-08T17:46:15.368746+01:00",
-  "delay_seconds": 73,
+  "scheduled_at": "2026-12-08T17:50:00+01:00",
+  "started_at": "2026-12-08T17:51:12.887179+01:00",
+  "completed_at": "2026-12-08T17:51:16.741739+01:00",
+  "delay_seconds": 72,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 78,
+      "total_items": 74,
       "meat_items": [
         {
           "product_id": 199389,
@@ -639,7 +639,7 @@
           "size": "per stuk",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 3.0,
+          "stock": 2.0,
           "price_was": "3.99",
           "price_now": "2.99",
           "expires": "2026-12-09"
@@ -823,30 +823,6 @@
           "expires": "2026-12-08"
         },
         {
-          "product_id": 619306,
-          "title": "AH Scharrel kipgehakt voordeel",
-          "brand": "AH",
-          "size": "1000 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "9.99",
-          "price_now": "7.49",
-          "expires": "2026-12-09"
-        },
-        {
-          "product_id": 561331,
-          "title": "AH Gemengd gehakt",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "3.59",
-          "price_now": "2.69",
-          "expires": "2026-12-09"
-        },
-        {
           "product_id": 187610,
           "title": "AH Boomstammetjes ham en kaas",
           "brand": "AH",
@@ -868,6 +844,30 @@
           "stock": 1.0,
           "price_was": "4.39",
           "price_now": "3.29",
+          "expires": "2026-12-09"
+        },
+        {
+          "product_id": 619306,
+          "title": "AH Scharrel kipgehakt voordeel",
+          "brand": "AH",
+          "size": "1000 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "9.99",
+          "price_now": "7.49",
+          "expires": "2026-12-09"
+        },
+        {
+          "product_id": 561331,
+          "title": "AH Gemengd gehakt",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.59",
+          "price_now": "2.69",
           "expires": "2026-12-09"
         },
         {
