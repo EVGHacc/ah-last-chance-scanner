@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-08T18:00:00+01:00",
-  "started_at": "2026-12-08T18:01:10.834479+01:00",
-  "completed_at": "2026-12-08T18:01:15.036595+01:00",
-  "delay_seconds": 70,
+  "scheduled_at": "2026-12-08T18:05:00+01:00",
+  "started_at": "2026-12-08T18:06:13.646888+01:00",
+  "completed_at": "2026-12-08T18:06:17.191143+01:00",
+  "delay_seconds": 73,
   "late": false,
   "status": "OK",
   "stores": [
@@ -204,18 +204,6 @@
           "expires": "2026-12-08"
         },
         {
-          "product_id": 477885,
-          "title": "AH Scharrel kipflakes kebab",
-          "brand": "AH",
-          "size": "225 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
-          "expires": "2026-12-08"
-        },
-        {
           "product_id": 210607,
           "title": "AH Shoarma",
           "brand": "AH",
@@ -285,6 +273,18 @@
           "stock": 3.0,
           "price_was": "2.99",
           "price_now": "1.79",
+          "expires": "2026-12-09"
+        },
+        {
+          "product_id": 477885,
+          "title": "AH Scharrel kipflakes kebab",
+          "brand": "AH",
+          "size": "225 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 2.0,
+          "price_was": "3.99",
+          "price_now": "2.39",
           "expires": "2026-12-09"
         },
         {
@@ -522,7 +522,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 119,
+      "total_items": 118,
       "meat_items": [
         {
           "product_id": 620800,
