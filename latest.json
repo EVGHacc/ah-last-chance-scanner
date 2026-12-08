@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-08T18:10:00+01:00",
-  "started_at": "2026-12-08T18:11:27.535189+01:00",
-  "completed_at": "2026-12-08T18:11:31.274233+01:00",
-  "delay_seconds": 87,
+  "scheduled_at": "2026-12-08T18:15:00+01:00",
+  "started_at": "2026-12-08T18:16:14.178372+01:00",
+  "completed_at": "2026-12-08T18:16:17.642966+01:00",
+  "delay_seconds": 74,
   "late": false,
   "status": "OK",
   "stores": [
@@ -120,6 +120,54 @@
       "total_items": 164,
       "meat_items": [
         {
+          "product_id": 607370,
+          "title": "AH Excellent Mini varkenshaas",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 9.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-08"
+        },
+        {
+          "product_id": 379459,
+          "title": "AH Excellent Mini scharrel kiphaasjes gemarineerd",
+          "brand": "AH Excellent",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 6.0,
+          "price_was": "4.39",
+          "price_now": "1.32",
+          "expires": "2026-12-08"
+        },
+        {
+          "product_id": 602112,
+          "title": "AH Excellent Mini kogelbiefstuk",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "4.99",
+          "price_now": "1.50",
+          "expires": "2026-12-08"
+        },
+        {
+          "product_id": 619347,
+          "title": "AH Scharrel kipbraadworsten 2 stuks",
+          "brand": "AH",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "1.99",
+          "price_now": "0.60",
+          "expires": "2026-12-08"
+        },
+        {
           "product_id": 132248,
           "title": "AH Gerookte knakworsten",
           "brand": "AH",
@@ -129,54 +177,6 @@
           "stock": 4.0,
           "price_was": "3.89",
           "price_now": "1.17",
-          "expires": "2026-12-08"
-        },
-        {
-          "product_id": 607370,
-          "title": "AH Excellent Mini varkenshaas",
-          "brand": "AH Excellent",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 9.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
-          "expires": "2026-12-08"
-        },
-        {
-          "product_id": 379459,
-          "title": "AH Excellent Mini scharrel kiphaasjes gemarineerd",
-          "brand": "AH Excellent",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 6.0,
-          "price_was": "4.39",
-          "price_now": "2.63",
-          "expires": "2026-12-08"
-        },
-        {
-          "product_id": 602112,
-          "title": "AH Excellent Mini kogelbiefstuk",
-          "brand": "AH Excellent",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 4.0,
-          "price_was": "4.99",
-          "price_now": "3.00",
-          "expires": "2026-12-08"
-        },
-        {
-          "product_id": 619347,
-          "title": "AH Scharrel kipbraadworsten 2 stuks",
-          "brand": "AH",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 4.0,
-          "price_was": "1.99",
-          "price_now": "1.19",
           "expires": "2026-12-08"
         },
         {
@@ -386,6 +386,54 @@
       ],
       "meat70": [
         {
+          "product_id": 607370,
+          "title": "AH Excellent Mini varkenshaas",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 9.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-08"
+        },
+        {
+          "product_id": 379459,
+          "title": "AH Excellent Mini scharrel kiphaasjes gemarineerd",
+          "brand": "AH Excellent",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 6.0,
+          "price_was": "4.39",
+          "price_now": "1.32",
+          "expires": "2026-12-08"
+        },
+        {
+          "product_id": 602112,
+          "title": "AH Excellent Mini kogelbiefstuk",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "4.99",
+          "price_now": "1.50",
+          "expires": "2026-12-08"
+        },
+        {
+          "product_id": 619347,
+          "title": "AH Scharrel kipbraadworsten 2 stuks",
+          "brand": "AH",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "1.99",
+          "price_now": "0.60",
+          "expires": "2026-12-08"
+        },
+        {
           "product_id": 132248,
           "title": "AH Gerookte knakworsten",
           "brand": "AH",
@@ -404,7 +452,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 95,
+      "total_items": 91,
       "meat_items": [
         {
           "product_id": 619325,
@@ -412,10 +460,10 @@
           "brand": "AH",
           "size": "300 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 9.0,
           "price_was": "4.99",
-          "price_now": "2.99",
+          "price_now": "1.50",
           "expires": "2026-12-08"
         },
         {
@@ -424,10 +472,22 @@
           "brand": "AH",
           "size": "300 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 6.0,
           "price_was": "4.99",
-          "price_now": "2.99",
+          "price_now": "1.50",
+          "expires": "2026-12-08"
+        },
+        {
+          "product_id": 619324,
+          "title": "AH Burger smokey 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
           "expires": "2026-12-08"
         },
         {
@@ -479,30 +539,6 @@
           "expires": "2026-12-08"
         },
         {
-          "product_id": 619324,
-          "title": "AH Burger smokey 2 stuks",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
-          "expires": "2026-12-08"
-        },
-        {
-          "product_id": 531887,
-          "title": "AH Kalkoenfilet schnitzel",
-          "brand": "AH",
-          "size": "ca. 240 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "4.99",
-          "price_now": "2.99",
-          "expires": "2026-12-08"
-        },
-        {
           "product_id": 608012,
           "title": "Unox Kiprookworst",
           "brand": "Unox",
@@ -515,7 +551,44 @@
           "expires": "2026-12-10"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 619325,
+          "title": "AH Rundergehakt Italiaanse stijl",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 9.0,
+          "price_was": "4.99",
+          "price_now": "1.50",
+          "expires": "2026-12-08"
+        },
+        {
+          "product_id": 622556,
+          "title": "AH Rundergehakt Mexicaanse stijl",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 6.0,
+          "price_was": "4.99",
+          "price_now": "1.50",
+          "expires": "2026-12-08"
+        },
+        {
+          "product_id": 619324,
+          "title": "AH Burger smokey 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-08"
+        }
+      ],
       "error": ""
     },
     {
@@ -724,7 +797,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 103,
+      "total_items": 100,
       "meat_items": [
         {
           "product_id": 622558,
