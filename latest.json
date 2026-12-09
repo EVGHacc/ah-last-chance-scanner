@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-09T20:15:00+01:00",
-  "started_at": "2026-12-09T20:16:38.184016+01:00",
-  "completed_at": "2026-12-09T20:16:40.992892+01:00",
-  "delay_seconds": 98,
+  "scheduled_at": "2026-12-09T20:20:00+01:00",
+  "started_at": "2026-12-09T20:21:15.036310+01:00",
+  "completed_at": "2026-12-09T20:21:18.372744+01:00",
+  "delay_seconds": 75,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 109,
+      "total_items": 110,
       "meat_items": [
         {
           "product_id": 602108,
@@ -34,6 +34,30 @@
           "stock": 5.0,
           "price_was": "2.19",
           "price_now": "0.66",
+          "expires": "2026-12-10"
+        },
+        {
+          "product_id": 561331,
+          "title": "AH Gemengd gehakt",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 6.0,
+          "price_was": "3.59",
+          "price_now": "2.69",
+          "expires": "2026-12-10"
+        },
+        {
+          "product_id": 619323,
+          "title": "AH Burger spicy 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
           "expires": "2026-12-10"
         }
       ],
@@ -439,7 +463,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 169,
+      "total_items": 171,
       "meat_items": [
         {
           "product_id": 531864,
@@ -618,7 +642,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 103,
+      "total_items": 102,
       "meat_items": [
         {
           "product_id": 619328,
