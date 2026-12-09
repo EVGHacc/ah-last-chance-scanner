@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-09T20:20:00+01:00",
-  "started_at": "2026-12-09T20:21:15.036310+01:00",
-  "completed_at": "2026-12-09T20:21:18.372744+01:00",
-  "delay_seconds": 75,
+  "scheduled_at": "2026-12-09T20:25:00+01:00",
+  "started_at": "2026-12-09T20:26:14.477465+01:00",
+  "completed_at": "2026-12-09T20:26:17.519973+01:00",
+  "delay_seconds": 74,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 110,
+      "total_items": 115,
       "meat_items": [
         {
           "product_id": 602108,
@@ -37,6 +37,18 @@
           "expires": "2026-12-10"
         },
         {
+          "product_id": 619340,
+          "title": "AH Scharrel kip cordon bleu voordeel",
+          "brand": "AH",
+          "size": "750 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 2.0,
+          "price_was": "9.69",
+          "price_now": "5.81",
+          "expires": "2026-12-10"
+        },
+        {
           "product_id": 561331,
           "title": "AH Gemengd gehakt",
           "brand": "AH",
@@ -46,6 +58,30 @@
           "stock": 6.0,
           "price_was": "3.59",
           "price_now": "2.69",
+          "expires": "2026-12-10"
+        },
+        {
+          "product_id": 619322,
+          "title": "AH Varkensgehakt",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 5.0,
+          "price_was": "2.99",
+          "price_now": "2.24",
+          "expires": "2026-12-10"
+        },
+        {
+          "product_id": 620807,
+          "title": "AH Ovenschotel varkenshaas mozzarella",
+          "brand": "AH",
+          "size": "270 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "5.24",
           "expires": "2026-12-10"
         },
         {
