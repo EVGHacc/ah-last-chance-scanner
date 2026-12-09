@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-09T17:55:00+01:00",
-  "started_at": "2026-12-09T17:56:20.862185+01:00",
-  "completed_at": "2026-12-09T17:56:23.289070+01:00",
-  "delay_seconds": 80,
+  "scheduled_at": "2026-12-09T18:00:00+01:00",
+  "started_at": "2026-12-09T18:01:15.045665+01:00",
+  "completed_at": "2026-12-09T18:01:19.127605+01:00",
+  "delay_seconds": 75,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 57,
+      "total_items": 55,
       "meat_items": [
         {
           "product_id": 4046,
@@ -413,7 +413,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 157,
+      "total_items": 155,
       "meat_items": [
         {
           "product_id": 470442,
@@ -488,18 +488,6 @@
           "expires": "2026-12-10"
         },
         {
-          "product_id": 622558,
-          "title": "AH Gehaktballetjes Indische stijl",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "4.49",
-          "price_now": "3.37",
-          "expires": "2026-12-10"
-        },
-        {
           "product_id": 510278,
           "title": "AH Excellent Mini pangasiusreepjes",
           "brand": "AH Excellent",
@@ -533,6 +521,18 @@
           "stock": 2.0,
           "price_was": "8.49",
           "price_now": "4.14",
+          "expires": "2026-12-10"
+        },
+        {
+          "product_id": 622558,
+          "title": "AH Gehaktballetjes Indische stijl",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.49",
+          "price_now": "3.37",
           "expires": "2026-12-10"
         },
         {
