@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-09T20:25:00+01:00",
-  "started_at": "2026-12-09T20:26:14.477465+01:00",
-  "completed_at": "2026-12-09T20:26:17.519973+01:00",
-  "delay_seconds": 74,
+  "scheduled_at": "2026-12-09T20:30:00+01:00",
+  "started_at": "2026-12-09T20:31:42.069143+01:00",
+  "completed_at": "2026-12-09T20:31:45.401848+01:00",
+  "delay_seconds": 102,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 115,
+      "total_items": 121,
       "meat_items": [
         {
           "product_id": 602108,
@@ -34,6 +34,18 @@
           "stock": 5.0,
           "price_was": "2.19",
           "price_now": "0.66",
+          "expires": "2026-12-10"
+        },
+        {
+          "product_id": 510278,
+          "title": "AH Excellent Mini pangasiusreepjes",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 6.0,
+          "price_was": "2.99",
+          "price_now": "1.79",
           "expires": "2026-12-10"
         },
         {
@@ -129,7 +141,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 170,
+      "total_items": 169,
       "meat_items": [
         {
           "product_id": 602108,
@@ -156,18 +168,6 @@
           "expires": "2026-12-09"
         },
         {
-          "product_id": 619320,
-          "title": "AH Biologisch Gemengd gehakt",
-          "brand": "AH Biologisch",
-          "size": "250 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-09"
-        },
-        {
           "product_id": 470442,
           "title": "AH Excellent Mini ultimate burger",
           "brand": "AH Excellent",
@@ -180,10 +180,10 @@
           "expires": "2026-12-09"
         },
         {
-          "product_id": 436760,
-          "title": "AH Biologisch Varkensbraadworst",
+          "product_id": 619320,
+          "title": "AH Biologisch Gemengd gehakt",
           "brand": "AH Biologisch",
-          "size": "2 stuks",
+          "size": "250 g",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 1.0,
@@ -216,18 +216,6 @@
           "expires": "2026-12-10"
         },
         {
-          "product_id": 619334,
-          "title": "AH Scharrel kipfiletschnitzel Hongaars",
-          "brand": "AH",
-          "size": "ca. 300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 3.0,
-          "price_was": "5.49",
-          "price_now": "3.29",
-          "expires": "2026-12-10"
-        },
-        {
           "product_id": 130251,
           "title": "AH Hamblokjes",
           "brand": "AH",
@@ -237,6 +225,18 @@
           "stock": 3.0,
           "price_was": "3.99",
           "price_now": "2.39",
+          "expires": "2026-12-10"
+        },
+        {
+          "product_id": 619334,
+          "title": "AH Scharrel kipfiletschnitzel Hongaars",
+          "brand": "AH",
+          "size": "ca. 300 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 2.0,
+          "price_was": "5.49",
+          "price_now": "3.29",
           "expires": "2026-12-10"
         },
         {
@@ -338,18 +338,6 @@
           "expires": "2026-12-09"
         },
         {
-          "product_id": 619320,
-          "title": "AH Biologisch Gemengd gehakt",
-          "brand": "AH Biologisch",
-          "size": "250 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-09"
-        },
-        {
           "product_id": 470442,
           "title": "AH Excellent Mini ultimate burger",
           "brand": "AH Excellent",
@@ -362,10 +350,10 @@
           "expires": "2026-12-09"
         },
         {
-          "product_id": 436760,
-          "title": "AH Biologisch Varkensbraadworst",
+          "product_id": 619320,
+          "title": "AH Biologisch Gemengd gehakt",
           "brand": "AH Biologisch",
-          "size": "2 stuks",
+          "size": "250 g",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 1.0,
@@ -499,7 +487,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 171,
+      "total_items": 170,
       "meat_items": [
         {
           "product_id": 531864,
@@ -678,7 +666,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 102,
+      "total_items": 103,
       "meat_items": [
         {
           "product_id": 619328,
