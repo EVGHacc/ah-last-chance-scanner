@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-09T19:00:00+01:00",
-  "started_at": "2026-12-09T19:01:20.834006+01:00",
-  "completed_at": "2026-12-09T19:01:23.230111+01:00",
-  "delay_seconds": 80,
+  "scheduled_at": "2026-12-09T19:05:00+01:00",
+  "started_at": "2026-12-09T19:06:16.731746+01:00",
+  "completed_at": "2026-12-09T19:06:18.690859+01:00",
+  "delay_seconds": 76,
   "late": false,
   "status": "OK",
   "stores": [
@@ -440,7 +440,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 81,
+      "total_items": 83,
       "meat_items": [
         {
           "product_id": 446322,
@@ -567,10 +567,10 @@
           "brand": "AH",
           "size": "ca. 155 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 2.0,
           "price_was": "3.69",
-          "price_now": "2.21",
+          "price_now": "1.11",
           "expires": "2026-12-09"
         },
         {
@@ -730,6 +730,18 @@
           "price_was": "4.49",
           "price_now": "1.35",
           "expires": "2026-12-09"
+        },
+        {
+          "product_id": 531864,
+          "title": "AH Scharrel kipfilet plakjes gerookt",
+          "brand": "AH",
+          "size": "ca. 155 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.69",
+          "price_now": "1.11",
+          "expires": "2026-12-09"
         }
       ],
       "error": ""
@@ -738,7 +750,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 41,
+      "total_items": 46,
       "meat_items": [
         {
           "product_id": 531883,
@@ -746,10 +758,10 @@
           "brand": "AH",
           "size": "500 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "3.99",
-          "price_now": "2.39",
+          "price_now": "1.20",
           "expires": "2026-12-09"
         },
         {
@@ -765,6 +777,18 @@
           "expires": "2026-12-10"
         },
         {
+          "product_id": 510278,
+          "title": "AH Excellent Mini pangasiusreepjes",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "2.99",
+          "price_now": "2.24",
+          "expires": "2026-12-10"
+        },
+        {
           "product_id": 531857,
           "title": "AH Scharrel kippenlevertjes",
           "brand": "AH",
@@ -777,7 +801,20 @@
           "expires": "2026-12-10"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 531883,
+          "title": "AH Scharrel kipkluifjes",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-09"
+        }
+      ],
       "error": ""
     }
   ],
