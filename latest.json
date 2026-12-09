@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-09T18:15:00+01:00",
-  "started_at": "2026-12-09T18:16:34.638106+01:00",
-  "completed_at": "2026-12-09T18:16:37.268179+01:00",
-  "delay_seconds": 94,
+  "scheduled_at": "2026-12-09T18:20:00+01:00",
+  "started_at": "2026-12-09T18:21:13.969308+01:00",
+  "completed_at": "2026-12-09T18:21:16.771636+01:00",
+  "delay_seconds": 73,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,8 +10,20 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 51,
+      "total_items": 50,
       "meat_items": [
+        {
+          "product_id": 602108,
+          "title": "AH Excellent Mini gehaktschnitzel",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "2.49",
+          "price_now": "0.75",
+          "expires": "2026-12-09"
+        },
         {
           "product_id": 4046,
           "title": "AH Filetlap 2 stuks",
@@ -22,18 +34,6 @@
           "stock": 1.0,
           "price_was": "3.49",
           "price_now": "2.09",
-          "expires": "2026-12-09"
-        },
-        {
-          "product_id": 602108,
-          "title": "AH Excellent Mini gehaktschnitzel",
-          "brand": "AH Excellent",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "2.49",
-          "price_now": "1.49",
           "expires": "2026-12-09"
         },
         {
@@ -50,6 +50,18 @@
         }
       ],
       "meat70": [
+        {
+          "product_id": 602108,
+          "title": "AH Excellent Mini gehaktschnitzel",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "2.49",
+          "price_now": "0.75",
+          "expires": "2026-12-09"
+        },
         {
           "product_id": 608012,
           "title": "Unox Kiprookworst",
@@ -392,7 +404,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 84,
+      "total_items": 82,
       "meat_items": [
         {
           "product_id": 446322,
@@ -495,10 +507,10 @@
           "brand": "AH Excellent",
           "size": "6 stuks",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 2.0,
           "price_was": "4.49",
-          "price_now": "2.69",
+          "price_now": "1.35",
           "expires": "2026-12-09"
         },
         {
@@ -658,7 +670,20 @@
           "expires": "2026-12-11"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 470442,
+          "title": "AH Excellent Mini ultimate burger",
+          "brand": "AH Excellent",
+          "size": "6 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "4.49",
+          "price_now": "1.35",
+          "expires": "2026-12-09"
+        }
+      ],
       "error": ""
     },
     {
