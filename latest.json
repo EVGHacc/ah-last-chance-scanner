@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-09T20:00:00+01:00",
-  "started_at": "2026-12-09T20:01:27.796782+01:00",
-  "completed_at": "2026-12-09T20:01:30.633951+01:00",
-  "delay_seconds": 87,
+  "scheduled_at": "2026-12-09T20:05:00+01:00",
+  "started_at": "2026-12-09T20:06:23.615595+01:00",
+  "completed_at": "2026-12-09T20:06:27.140861+01:00",
+  "delay_seconds": 83,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 107,
+      "total_items": 109,
       "meat_items": [
         {
           "product_id": 4046,
@@ -356,7 +356,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 136,
+      "total_items": 134,
       "meat_items": [
         {
           "product_id": 446322,
@@ -365,21 +365,9 @@
           "size": "6 stuks",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 6.0,
+          "stock": 3.0,
           "price_was": "3.29",
           "price_now": "0.99",
-          "expires": "2026-12-09"
-        },
-        {
-          "product_id": 533081,
-          "title": "AH Kipfilethaasjes",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 4.0,
-          "price_was": "5.49",
-          "price_now": "1.20",
           "expires": "2026-12-09"
         },
         {
@@ -392,6 +380,18 @@
           "stock": 2.0,
           "price_was": "4.49",
           "price_now": "1.35",
+          "expires": "2026-12-09"
+        },
+        {
+          "product_id": 533081,
+          "title": "AH Kipfilethaasjes",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.49",
+          "price_now": "1.20",
           "expires": "2026-12-09"
         },
         {
@@ -427,21 +427,9 @@
           "size": "6 stuks",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 6.0,
+          "stock": 3.0,
           "price_was": "3.29",
           "price_now": "0.99",
-          "expires": "2026-12-09"
-        },
-        {
-          "product_id": 533081,
-          "title": "AH Kipfilethaasjes",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 4.0,
-          "price_was": "5.49",
-          "price_now": "1.20",
           "expires": "2026-12-09"
         },
         {
@@ -454,6 +442,18 @@
           "stock": 2.0,
           "price_was": "4.49",
           "price_now": "1.35",
+          "expires": "2026-12-09"
+        },
+        {
+          "product_id": 533081,
+          "title": "AH Kipfilethaasjes",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.49",
+          "price_now": "1.20",
           "expires": "2026-12-09"
         }
       ],
@@ -642,7 +642,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 106,
+      "total_items": 105,
       "meat_items": [
         {
           "product_id": 619328,
