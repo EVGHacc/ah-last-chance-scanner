@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-09T17:50:00+01:00",
-  "started_at": "2026-12-09T17:51:18.770503+01:00",
-  "completed_at": "2026-12-09T17:51:22.975469+01:00",
-  "delay_seconds": 78,
+  "scheduled_at": "2026-12-09T17:55:00+01:00",
+  "started_at": "2026-12-09T17:56:20.862185+01:00",
+  "completed_at": "2026-12-09T17:56:23.289070+01:00",
+  "delay_seconds": 80,
   "late": false,
   "status": "OK",
   "stores": [
@@ -69,7 +69,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 154,
+      "total_items": 153,
       "meat_items": [
         {
           "product_id": 602108,
@@ -117,18 +117,6 @@
           "stock": 4.0,
           "price_was": "4.49",
           "price_now": "2.69",
-          "expires": "2026-12-09"
-        },
-        {
-          "product_id": 425152,
-          "title": "AH Excellent Mini runder chipolataworstje",
-          "brand": "AH Excellent",
-          "size": "7 stuks",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 3.0,
-          "price_was": "3.49",
-          "price_now": "2.09",
           "expires": "2026-12-09"
         },
         {
@@ -189,6 +177,18 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "4.19",
+          "expires": "2026-12-09"
+        },
+        {
+          "product_id": 425152,
+          "title": "AH Excellent Mini runder chipolataworstje",
+          "brand": "AH Excellent",
+          "size": "7 stuks",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "3.49",
+          "price_now": "2.09",
           "expires": "2026-12-09"
         },
         {
@@ -413,7 +413,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 158,
+      "total_items": 157,
       "meat_items": [
         {
           "product_id": 470442,
@@ -458,7 +458,7 @@
           "size": "300 g",
           "category": "Vlees",
           "discount_pct": 40.0,
-          "stock": 7.0,
+          "stock": 6.0,
           "price_was": "4.99",
           "price_now": "2.99",
           "expires": "2026-12-10"
