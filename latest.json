@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-10T18:25:00+01:00",
-  "started_at": "2026-12-10T18:26:14.348073+01:00",
-  "completed_at": "2026-12-10T18:26:18.862937+01:00",
-  "delay_seconds": 74,
+  "scheduled_at": "2026-12-10T18:30:00+01:00",
+  "started_at": "2026-12-10T18:31:21.829901+01:00",
+  "completed_at": "2026-12-10T18:31:25.474209+01:00",
+  "delay_seconds": 81,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 67,
+      "total_items": 66,
       "meat_items": [
         {
           "product_id": 608012,
@@ -165,7 +165,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 163,
+      "total_items": 160,
       "meat_items": [
         {
           "product_id": 598620,
@@ -213,18 +213,6 @@
           "stock": 5.0,
           "price_was": "3.69",
           "price_now": "1.79",
-          "expires": "2026-12-10"
-        },
-        {
-          "product_id": 436749,
-          "title": "AH Biologisch Rundertartaar",
-          "brand": "AH Biologisch",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "6.49",
-          "price_now": "3.89",
           "expires": "2026-12-10"
         },
         {
@@ -348,18 +336,6 @@
           "expires": "2026-12-11"
         },
         {
-          "product_id": 165536,
-          "title": "AH Scharrel hele kip",
-          "brand": "AH",
-          "size": "ca. 1375 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "11.34",
-          "price_now": "8.51",
-          "expires": "2026-12-11"
-        },
-        {
           "product_id": 187605,
           "title": "AH Schnitzel Hongaarse stijl 2 stuks",
           "brand": "AH",
@@ -369,18 +345,6 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.99",
-          "expires": "2026-12-11"
-        },
-        {
-          "product_id": 531855,
-          "title": "AH Scharrel kippenbouten",
-          "brand": "AH",
-          "size": "ca. 1500 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "8.99",
-          "price_now": "6.74",
           "expires": "2026-12-11"
         },
         {
@@ -464,7 +428,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 103,
+      "total_items": 105,
       "meat_items": [
         {
           "product_id": 510278,
@@ -615,10 +579,10 @@
           "brand": "AH",
           "size": "200 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "3.99",
-          "price_now": "2.39",
+          "price_now": "1.20",
           "expires": "2026-12-10"
         },
         {
@@ -763,6 +727,18 @@
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 2.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-10"
+        },
+        {
+          "product_id": 619323,
+          "title": "AH Burger spicy 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
           "price_was": "3.99",
           "price_now": "1.20",
           "expires": "2026-12-10"
