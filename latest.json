@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-10T19:30:00+01:00",
-  "started_at": "2026-12-10T19:31:14.862846+01:00",
-  "completed_at": "2026-12-10T19:31:17.240600+01:00",
-  "delay_seconds": 74,
+  "scheduled_at": "2026-12-10T19:35:00+01:00",
+  "started_at": "2026-12-10T19:36:21.802663+01:00",
+  "completed_at": "2026-12-10T19:36:24.926321+01:00",
+  "delay_seconds": 81,
   "late": false,
   "status": "OK",
   "stores": [
@@ -82,6 +82,18 @@
           "stock": 2.0,
           "price_was": "6.99",
           "price_now": "5.24",
+          "expires": "2026-12-11"
+        },
+        {
+          "product_id": 165536,
+          "title": "AH Scharrel hele kip",
+          "brand": "AH",
+          "size": "ca. 1375 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "11.34",
+          "price_now": "8.51",
           "expires": "2026-12-11"
         },
         {
@@ -511,7 +523,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 96,
+      "total_items": 95,
       "meat_items": [
         {
           "product_id": 510278,
@@ -714,8 +726,44 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 111,
+      "total_items": 108,
       "meat_items": [
+        {
+          "product_id": 619333,
+          "title": "AH Scharrel kipfiletschnitzel Wieners stijl",
+          "brand": "AH",
+          "size": "ca. 300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.49",
+          "price_now": "1.65",
+          "expires": "2026-12-10"
+        },
+        {
+          "product_id": 619334,
+          "title": "AH Scharrel kipfiletschnitzel Hongaars",
+          "brand": "AH",
+          "size": "ca. 300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.49",
+          "price_now": "1.65",
+          "expires": "2026-12-10"
+        },
+        {
+          "product_id": 619321,
+          "title": "AH Gemengd gehakt",
+          "brand": "AH",
+          "size": "1 kg",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "7.99",
+          "price_now": "2.40",
+          "expires": "2026-12-10"
+        },
         {
           "product_id": 619323,
           "title": "AH Burger spicy 2 stuks",
@@ -750,54 +798,6 @@
           "stock": 1.0,
           "price_was": "2.99",
           "price_now": "0.90",
-          "expires": "2026-12-10"
-        },
-        {
-          "product_id": 487396,
-          "title": "AH Diamanthaas",
-          "brand": "AH",
-          "size": "ca. 250 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "7.49",
-          "price_now": "2.25",
-          "expires": "2026-12-10"
-        },
-        {
-          "product_id": 619333,
-          "title": "AH Scharrel kipfiletschnitzel Wieners stijl",
-          "brand": "AH",
-          "size": "ca. 300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "5.49",
-          "price_now": "3.29",
-          "expires": "2026-12-10"
-        },
-        {
-          "product_id": 619334,
-          "title": "AH Scharrel kipfiletschnitzel Hongaars",
-          "brand": "AH",
-          "size": "ca. 300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "5.49",
-          "price_now": "3.29",
-          "expires": "2026-12-10"
-        },
-        {
-          "product_id": 619321,
-          "title": "AH Gemengd gehakt",
-          "brand": "AH",
-          "size": "1 kg",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "7.99",
-          "price_now": "4.79",
           "expires": "2026-12-10"
         },
         {
@@ -887,6 +887,42 @@
       ],
       "meat70": [
         {
+          "product_id": 619333,
+          "title": "AH Scharrel kipfiletschnitzel Wieners stijl",
+          "brand": "AH",
+          "size": "ca. 300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.49",
+          "price_now": "1.65",
+          "expires": "2026-12-10"
+        },
+        {
+          "product_id": 619334,
+          "title": "AH Scharrel kipfiletschnitzel Hongaars",
+          "brand": "AH",
+          "size": "ca. 300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.49",
+          "price_now": "1.65",
+          "expires": "2026-12-10"
+        },
+        {
+          "product_id": 619321,
+          "title": "AH Gemengd gehakt",
+          "brand": "AH",
+          "size": "1 kg",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "7.99",
+          "price_now": "2.40",
+          "expires": "2026-12-10"
+        },
+        {
           "product_id": 619323,
           "title": "AH Burger spicy 2 stuks",
           "brand": "AH",
@@ -920,18 +956,6 @@
           "stock": 1.0,
           "price_was": "2.99",
           "price_now": "0.90",
-          "expires": "2026-12-10"
-        },
-        {
-          "product_id": 487396,
-          "title": "AH Diamanthaas",
-          "brand": "AH",
-          "size": "ca. 250 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "7.49",
-          "price_now": "2.25",
           "expires": "2026-12-10"
         }
       ],
