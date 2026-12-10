@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-10T20:55:00+01:00",
-  "started_at": "2026-12-10T20:56:25.624810+01:00",
-  "completed_at": "2026-12-10T20:56:29.668231+01:00",
-  "delay_seconds": 85,
+  "scheduled_at": "2026-12-10T21:00:00+01:00",
+  "started_at": "2026-12-10T21:01:23.637872+01:00",
+  "completed_at": "2026-12-10T21:01:27.678834+01:00",
+  "delay_seconds": 83,
   "late": false,
   "status": "OK",
   "stores": [
@@ -439,7 +439,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 132,
+      "total_items": 131,
       "meat_items": [
         {
           "product_id": 510278,
@@ -633,18 +633,6 @@
       "total_items": 140,
       "meat_items": [
         {
-          "product_id": 619333,
-          "title": "AH Scharrel kipfiletschnitzel Wieners stijl",
-          "brand": "AH",
-          "size": "ca. 300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "5.49",
-          "price_now": "1.65",
-          "expires": "2026-12-10"
-        },
-        {
           "product_id": 619334,
           "title": "AH Scharrel kipfiletschnitzel Hongaars",
           "brand": "AH",
@@ -703,6 +691,18 @@
           "price_was": "2.99",
           "price_now": "0.90",
           "expires": "2026-12-10"
+        },
+        {
+          "product_id": 619333,
+          "title": "AH Scharrel kipfiletschnitzel Wieners stijl",
+          "brand": "AH",
+          "size": "ca. 300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.49",
+          "price_now": "1.65",
+          "expires": "2026-12-11"
         },
         {
           "product_id": 619330,
@@ -791,18 +791,6 @@
       ],
       "meat70": [
         {
-          "product_id": 619333,
-          "title": "AH Scharrel kipfiletschnitzel Wieners stijl",
-          "brand": "AH",
-          "size": "ca. 300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "5.49",
-          "price_now": "1.65",
-          "expires": "2026-12-10"
-        },
-        {
           "product_id": 619334,
           "title": "AH Scharrel kipfiletschnitzel Hongaars",
           "brand": "AH",
@@ -861,6 +849,18 @@
           "price_was": "2.99",
           "price_now": "0.90",
           "expires": "2026-12-10"
+        },
+        {
+          "product_id": 619333,
+          "title": "AH Scharrel kipfiletschnitzel Wieners stijl",
+          "brand": "AH",
+          "size": "ca. 300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.49",
+          "price_now": "1.65",
+          "expires": "2026-12-11"
         }
       ],
       "error": ""
