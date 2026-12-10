@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-10T18:00:00+01:00",
-  "started_at": "2026-12-10T18:01:29.096036+01:00",
-  "completed_at": "2026-12-10T18:01:31.629267+01:00",
-  "delay_seconds": 89,
+  "scheduled_at": "2026-12-10T18:05:00+01:00",
+  "started_at": "2026-12-10T18:06:16.379718+01:00",
+  "completed_at": "2026-12-10T18:06:19.636590+01:00",
+  "delay_seconds": 76,
   "late": false,
   "status": "OK",
   "stores": [
@@ -270,7 +270,7 @@
           "size": "ca. 120 g",
           "category": "Vlees",
           "discount_pct": 40.0,
-          "stock": 5.0,
+          "stock": 3.0,
           "price_was": "4.49",
           "price_now": "2.69",
           "expires": "2026-12-11"
@@ -487,20 +487,8 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 109,
+      "total_items": 108,
       "meat_items": [
-        {
-          "product_id": 622556,
-          "title": "AH Rundergehakt Mexicaanse stijl",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "4.99",
-          "price_now": "2.99",
-          "expires": "2026-12-10"
-        },
         {
           "product_id": 510278,
           "title": "AH Excellent Mini pangasiusreepjes",
@@ -665,8 +653,32 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 124,
+      "total_items": 122,
       "meat_items": [
+        {
+          "product_id": 619323,
+          "title": "AH Burger spicy 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-10"
+        },
+        {
+          "product_id": 619324,
+          "title": "AH Burger smokey 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-10"
+        },
         {
           "product_id": 594926,
           "title": "AH Rundergehakt minder vet",
@@ -713,30 +725,6 @@
           "stock": 1.0,
           "price_was": "7.99",
           "price_now": "4.79",
-          "expires": "2026-12-10"
-        },
-        {
-          "product_id": 619323,
-          "title": "AH Burger spicy 2 stuks",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
-          "expires": "2026-12-10"
-        },
-        {
-          "product_id": 619324,
-          "title": "AH Burger smokey 2 stuks",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
           "expires": "2026-12-10"
         },
         {
@@ -836,18 +824,6 @@
           "expires": "2026-12-11"
         },
         {
-          "product_id": 206969,
-          "title": "AH Excellent Mini hamburger",
-          "brand": "AH Excellent",
-          "size": "8 stuks",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "2.99",
-          "expires": "2026-12-11"
-        },
-        {
           "product_id": 531887,
           "title": "AH Kalkoenfilet schnitzel",
           "brand": "AH",
@@ -872,7 +848,32 @@
           "expires": "2026-12-11"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 619323,
+          "title": "AH Burger spicy 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-10"
+        },
+        {
+          "product_id": 619324,
+          "title": "AH Burger smokey 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-10"
+        }
+      ],
       "error": ""
     }
   ],
