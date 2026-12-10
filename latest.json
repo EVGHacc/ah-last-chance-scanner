@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-10T18:30:00+01:00",
-  "started_at": "2026-12-10T18:31:21.829901+01:00",
-  "completed_at": "2026-12-10T18:31:25.474209+01:00",
-  "delay_seconds": 81,
+  "scheduled_at": "2026-12-10T18:35:00+01:00",
+  "started_at": "2026-12-10T18:36:18.739923+01:00",
+  "completed_at": "2026-12-10T18:36:20.596641+01:00",
+  "delay_seconds": 78,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 66,
+      "total_items": 65,
       "meat_items": [
         {
           "product_id": 608012,
@@ -428,20 +428,8 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 105,
+      "total_items": 107,
       "meat_items": [
-        {
-          "product_id": 510278,
-          "title": "AH Excellent Mini pangasiusreepjes",
-          "brand": "AH Excellent",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "2.99",
-          "price_now": "0.90",
-          "expires": "2026-12-10"
-        },
         {
           "product_id": 602030,
           "title": "AH Excellent Mini ossenhaaspuntjes",
@@ -476,6 +464,18 @@
           "stock": 1.0,
           "price_was": "2.19",
           "price_now": "0.66",
+          "expires": "2026-12-10"
+        },
+        {
+          "product_id": 510278,
+          "title": "AH Excellent Mini pangasiusreepjes",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "2.99",
+          "price_now": "0.90",
           "expires": "2026-12-10"
         },
         {
@@ -493,18 +493,6 @@
       ],
       "meat70": [
         {
-          "product_id": 510278,
-          "title": "AH Excellent Mini pangasiusreepjes",
-          "brand": "AH Excellent",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "2.99",
-          "price_now": "0.90",
-          "expires": "2026-12-10"
-        },
-        {
           "product_id": 602030,
           "title": "AH Excellent Mini ossenhaaspuntjes",
           "brand": "AH Excellent",
@@ -538,6 +526,18 @@
           "stock": 1.0,
           "price_was": "2.19",
           "price_now": "0.66",
+          "expires": "2026-12-10"
+        },
+        {
+          "product_id": 510278,
+          "title": "AH Excellent Mini pangasiusreepjes",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "2.99",
+          "price_now": "0.90",
           "expires": "2026-12-10"
         }
       ],
@@ -750,7 +750,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 119,
+      "total_items": 117,
       "meat_items": [
         {
           "product_id": 619323,
