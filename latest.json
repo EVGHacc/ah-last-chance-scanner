@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-10T19:15:00+01:00",
-  "started_at": "2026-12-10T19:16:12.740900+01:00",
-  "completed_at": "2026-12-10T19:16:15.849796+01:00",
-  "delay_seconds": 72,
+  "scheduled_at": "2026-12-10T19:20:00+01:00",
+  "started_at": "2026-12-10T19:21:13.338980+01:00",
+  "completed_at": "2026-12-10T19:21:15.422642+01:00",
+  "delay_seconds": 73,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 106,
+      "total_items": 108,
       "meat_items": [
         {
           "product_id": 608012,
@@ -59,6 +59,30 @@
           "price_was": "3.99",
           "price_now": "1.20",
           "expires": "2026-12-10"
+        },
+        {
+          "product_id": 206969,
+          "title": "AH Excellent Mini hamburger",
+          "brand": "AH Excellent",
+          "size": "8 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 3.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
+          "expires": "2026-12-11"
+        },
+        {
+          "product_id": 602028,
+          "title": "AH Excellent Mini hertenbiefstuk",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "6.99",
+          "price_now": "5.24",
+          "expires": "2026-12-11"
         },
         {
           "product_id": 531893,
