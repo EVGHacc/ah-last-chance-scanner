@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-10T19:00:00+01:00",
-  "started_at": "2026-12-10T19:01:19.097627+01:00",
-  "completed_at": "2026-12-10T19:01:23.534034+01:00",
-  "delay_seconds": 79,
+  "scheduled_at": "2026-12-10T19:05:00+01:00",
+  "started_at": "2026-12-10T19:06:17.013419+01:00",
+  "completed_at": "2026-12-10T19:06:20.007704+01:00",
+  "delay_seconds": 77,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 93,
+      "total_items": 95,
       "meat_items": [
         {
           "product_id": 608012,
@@ -37,6 +37,18 @@
           "expires": "2026-12-10"
         },
         {
+          "product_id": 561331,
+          "title": "AH Gemengd gehakt",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.59",
+          "price_now": "1.08",
+          "expires": "2026-12-10"
+        },
+        {
           "product_id": 619323,
           "title": "AH Burger spicy 2 stuks",
           "brand": "AH",
@@ -46,18 +58,6 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "1.20",
-          "expires": "2026-12-10"
-        },
-        {
-          "product_id": 561331,
-          "title": "AH Gemengd gehakt",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "3.59",
-          "price_now": "2.15",
           "expires": "2026-12-10"
         },
         {
@@ -99,6 +99,18 @@
           "expires": "2026-12-10"
         },
         {
+          "product_id": 561331,
+          "title": "AH Gemengd gehakt",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.59",
+          "price_now": "1.08",
+          "expires": "2026-12-10"
+        },
+        {
           "product_id": 619323,
           "title": "AH Burger spicy 2 stuks",
           "brand": "AH",
@@ -117,8 +129,20 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 158,
+      "total_items": 155,
       "meat_items": [
+        {
+          "product_id": 187604,
+          "title": "AH Varkensschnitzel gepaneerd",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 5.0,
+          "price_was": "3.69",
+          "price_now": "0.90",
+          "expires": "2026-12-10"
+        },
         {
           "product_id": 598620,
           "title": "AH Filetlapjes à la minute naturel",
@@ -156,27 +180,15 @@
           "expires": "2026-12-10"
         },
         {
-          "product_id": 187604,
-          "title": "AH Varkensschnitzel gepaneerd",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 5.0,
-          "price_was": "3.69",
-          "price_now": "1.79",
-          "expires": "2026-12-10"
-        },
-        {
           "product_id": 169238,
           "title": "AH Runderhamburger 2st",
           "brand": "AH",
           "size": "200 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "3.45",
-          "price_now": "2.07",
+          "price_now": "1.04",
           "expires": "2026-12-10"
         },
         {
@@ -185,10 +197,10 @@
           "brand": "AH",
           "size": "2 stuks",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "4.36",
-          "price_now": "2.62",
+          "price_now": "1.31",
           "expires": "2026-12-10"
         },
         {
@@ -326,6 +338,18 @@
       ],
       "meat70": [
         {
+          "product_id": 187604,
+          "title": "AH Varkensschnitzel gepaneerd",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 5.0,
+          "price_was": "3.69",
+          "price_now": "0.90",
+          "expires": "2026-12-10"
+        },
+        {
           "product_id": 598620,
           "title": "AH Filetlapjes à la minute naturel",
           "brand": "AH",
@@ -359,6 +383,30 @@
           "stock": 2.0,
           "price_was": "3.99",
           "price_now": "1.20",
+          "expires": "2026-12-10"
+        },
+        {
+          "product_id": 169238,
+          "title": "AH Runderhamburger 2st",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.45",
+          "price_now": "1.04",
+          "expires": "2026-12-10"
+        },
+        {
+          "product_id": 187583,
+          "title": "AH Duitse biefstuk",
+          "brand": "AH",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.36",
+          "price_now": "1.31",
           "expires": "2026-12-10"
         }
       ],
@@ -487,7 +535,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 102,
+      "total_items": 100,
       "meat_items": [
         {
           "product_id": 510278,
@@ -508,21 +556,33 @@
           "size": "8 stuks",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 2.0,
+          "stock": 1.0,
           "price_was": "3.99",
           "price_now": "1.20",
           "expires": "2026-12-10"
         },
         {
-          "product_id": 619323,
-          "title": "AH Burger spicy 2 stuks",
+          "product_id": 370827,
+          "title": "AH Gehaktballen",
           "brand": "AH",
-          "size": "200 g",
+          "size": "8 stuks",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
+          "price_was": "8.49",
+          "price_now": "1.66",
+          "expires": "2026-12-10"
+        },
+        {
+          "product_id": 385506,
+          "title": "AH Biologisch Gerookte kipfilet",
+          "brand": "AH Biologisch",
+          "size": "ca. 125 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.72",
+          "price_now": "1.42",
           "expires": "2026-12-10"
         },
         {
@@ -535,30 +595,6 @@
           "stock": 1.0,
           "price_was": "3.79",
           "price_now": "2.27",
-          "expires": "2026-12-10"
-        },
-        {
-          "product_id": 370827,
-          "title": "AH Gehaktballen",
-          "brand": "AH",
-          "size": "8 stuks",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "8.49",
-          "price_now": "3.31",
-          "expires": "2026-12-10"
-        },
-        {
-          "product_id": 385506,
-          "title": "AH Biologisch Gerookte kipfilet",
-          "brand": "AH Biologisch",
-          "size": "ca. 125 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "4.72",
-          "price_now": "2.83",
           "expires": "2026-12-10"
         },
         {
@@ -666,21 +702,33 @@
           "size": "8 stuks",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 2.0,
+          "stock": 1.0,
           "price_was": "3.99",
           "price_now": "1.20",
           "expires": "2026-12-10"
         },
         {
-          "product_id": 619323,
-          "title": "AH Burger spicy 2 stuks",
+          "product_id": 370827,
+          "title": "AH Gehaktballen",
           "brand": "AH",
-          "size": "200 g",
+          "size": "8 stuks",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
+          "price_was": "8.49",
+          "price_now": "1.66",
+          "expires": "2026-12-10"
+        },
+        {
+          "product_id": 385506,
+          "title": "AH Biologisch Gerookte kipfilet",
+          "brand": "AH Biologisch",
+          "size": "ca. 125 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.72",
+          "price_now": "1.42",
           "expires": "2026-12-10"
         }
       ],
@@ -690,7 +738,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 115,
+      "total_items": 113,
       "meat_items": [
         {
           "product_id": 619323,
@@ -729,15 +777,15 @@
           "expires": "2026-12-10"
         },
         {
-          "product_id": 594926,
-          "title": "AH Rundergehakt minder vet",
+          "product_id": 487396,
+          "title": "AH Diamanthaas",
           "brand": "AH",
-          "size": "300 g",
+          "size": "ca. 250 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
+          "price_was": "7.49",
+          "price_now": "2.25",
           "expires": "2026-12-10"
         },
         {
@@ -774,30 +822,6 @@
           "stock": 1.0,
           "price_was": "7.99",
           "price_now": "4.79",
-          "expires": "2026-12-10"
-        },
-        {
-          "product_id": 487396,
-          "title": "AH Diamanthaas",
-          "brand": "AH",
-          "size": "ca. 250 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "7.49",
-          "price_now": "4.49",
-          "expires": "2026-12-10"
-        },
-        {
-          "product_id": 199712,
-          "title": "AH Rundervink 2 stuks",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
           "expires": "2026-12-10"
         },
         {
@@ -920,6 +944,18 @@
           "stock": 1.0,
           "price_was": "2.99",
           "price_now": "0.90",
+          "expires": "2026-12-10"
+        },
+        {
+          "product_id": 487396,
+          "title": "AH Diamanthaas",
+          "brand": "AH",
+          "size": "ca. 250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "7.49",
+          "price_now": "2.25",
           "expires": "2026-12-10"
         }
       ],
