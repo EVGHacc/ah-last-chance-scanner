@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-11T18:20:00+01:00",
-  "started_at": "2026-12-11T18:21:14.053357+01:00",
-  "completed_at": "2026-12-11T18:21:17.458993+01:00",
-  "delay_seconds": 74,
+  "scheduled_at": "2026-12-11T18:25:00+01:00",
+  "started_at": "2026-12-11T18:26:17.990626+01:00",
+  "completed_at": "2026-12-11T18:26:21.561692+01:00",
+  "delay_seconds": 77,
   "late": false,
   "status": "OK",
   "stores": [
@@ -856,7 +856,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 69,
+      "total_items": 71,
       "meat_items": [
         {
           "product_id": 436750,
@@ -916,6 +916,18 @@
           "stock": 1.0,
           "price_was": "7.99",
           "price_now": "5.99",
+          "expires": "2026-12-12"
+        },
+        {
+          "product_id": 619337,
+          "title": "AH Scharrel sticky chicken Korean BBQ stijl",
+          "brand": "AH",
+          "size": "ca. 370 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.29",
+          "price_now": "2.47",
           "expires": "2026-12-12"
         },
         {
