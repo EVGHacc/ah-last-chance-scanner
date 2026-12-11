@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-11T21:50:00+01:00",
-  "started_at": "2026-12-11T21:51:19.176206+01:00",
-  "completed_at": "2026-12-11T21:51:23.374350+01:00",
-  "delay_seconds": 79,
+  "scheduled_at": "2026-12-11T21:55:00+01:00",
+  "started_at": "2026-12-11T21:56:21.603533+01:00",
+  "completed_at": "2026-12-11T21:56:24.166028+01:00",
+  "delay_seconds": 81,
   "late": false,
   "status": "OK",
   "stores": [
@@ -367,44 +367,8 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 119,
+      "total_items": 113,
       "meat_items": [
-        {
-          "product_id": 583851,
-          "title": "AH Excellent Mini Scharrel kipfrietjes kaas",
-          "brand": "AH Excellent",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 4.0,
-          "price_was": "3.79",
-          "price_now": "1.14",
-          "expires": "2026-12-11"
-        },
-        {
-          "product_id": 206969,
-          "title": "AH Excellent Mini hamburger",
-          "brand": "AH Excellent",
-          "size": "8 stuks",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 4.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-11"
-        },
-        {
-          "product_id": 602028,
-          "title": "AH Excellent Mini hertenbiefstuk",
-          "brand": "AH Excellent",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "6.99",
-          "price_now": "2.10",
-          "expires": "2026-12-11"
-        },
         {
           "product_id": 565727,
           "title": "AH Excellent Mini scharrel kipburgers gekruid",
@@ -415,6 +379,18 @@
           "stock": 2.0,
           "price_was": "2.29",
           "price_now": "0.69",
+          "expires": "2026-12-11"
+        },
+        {
+          "product_id": 602028,
+          "title": "AH Excellent Mini hertenbiefstuk",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
           "expires": "2026-12-11"
         },
         {
@@ -439,6 +415,18 @@
           "stock": 1.0,
           "price_was": "9.99",
           "price_now": "3.00",
+          "expires": "2026-12-11"
+        },
+        {
+          "product_id": 206969,
+          "title": "AH Excellent Mini hamburger",
+          "brand": "AH Excellent",
+          "size": "8 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
           "expires": "2026-12-11"
         },
         {
@@ -492,42 +480,6 @@
       ],
       "meat70": [
         {
-          "product_id": 583851,
-          "title": "AH Excellent Mini Scharrel kipfrietjes kaas",
-          "brand": "AH Excellent",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 4.0,
-          "price_was": "3.79",
-          "price_now": "1.14",
-          "expires": "2026-12-11"
-        },
-        {
-          "product_id": 206969,
-          "title": "AH Excellent Mini hamburger",
-          "brand": "AH Excellent",
-          "size": "8 stuks",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 4.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-11"
-        },
-        {
-          "product_id": 602028,
-          "title": "AH Excellent Mini hertenbiefstuk",
-          "brand": "AH Excellent",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "6.99",
-          "price_now": "2.10",
-          "expires": "2026-12-11"
-        },
-        {
           "product_id": 565727,
           "title": "AH Excellent Mini scharrel kipburgers gekruid",
           "brand": "AH Excellent",
@@ -537,6 +489,18 @@
           "stock": 2.0,
           "price_was": "2.29",
           "price_now": "0.69",
+          "expires": "2026-12-11"
+        },
+        {
+          "product_id": 602028,
+          "title": "AH Excellent Mini hertenbiefstuk",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
           "expires": "2026-12-11"
         },
         {
@@ -562,6 +526,18 @@
           "price_was": "9.99",
           "price_now": "3.00",
           "expires": "2026-12-11"
+        },
+        {
+          "product_id": 206969,
+          "title": "AH Excellent Mini hamburger",
+          "brand": "AH Excellent",
+          "size": "8 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-11"
         }
       ],
       "error": ""
@@ -570,7 +546,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 159,
+      "total_items": 156,
       "meat_items": [
         {
           "product_id": 206969,
@@ -773,7 +749,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 132,
+      "total_items": 131,
       "meat_items": [
         {
           "product_id": 619333,
