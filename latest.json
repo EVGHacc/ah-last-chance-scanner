@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-11T18:00:00+01:00",
-  "started_at": "2026-12-11T18:01:13.434300+01:00",
-  "completed_at": "2026-12-11T18:01:15.850169+01:00",
-  "delay_seconds": 73,
+  "scheduled_at": "2026-12-11T18:05:00+01:00",
+  "started_at": "2026-12-11T18:06:14.296045+01:00",
+  "completed_at": "2026-12-11T18:06:17.483913+01:00",
+  "delay_seconds": 74,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,21 +10,8 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 71,
-      "meat_items": [
-        {
-          "product_id": 206969,
-          "title": "AH Excellent Mini hamburger",
-          "brand": "AH Excellent",
-          "size": "8 stuks",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
-          "expires": "2026-12-11"
-        }
-      ],
+      "total_items": 70,
+      "meat_items": [],
       "meat70": [],
       "error": ""
     },
@@ -71,18 +58,6 @@
           "expires": "2026-12-11"
         },
         {
-          "product_id": 403015,
-          "title": "AH Excellent Mini varken chipolataworstje",
-          "brand": "AH Excellent",
-          "size": "8 stuks",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 6.0,
-          "price_was": "2.79",
-          "price_now": "1.67",
-          "expires": "2026-12-11"
-        },
-        {
           "product_id": 565727,
           "title": "AH Excellent Mini scharrel kipburgers gekruid",
           "brand": "AH Excellent",
@@ -92,6 +67,18 @@
           "stock": 5.0,
           "price_was": "2.29",
           "price_now": "1.37",
+          "expires": "2026-12-11"
+        },
+        {
+          "product_id": 403015,
+          "title": "AH Excellent Mini varken chipolataworstje",
+          "brand": "AH Excellent",
+          "size": "8 stuks",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 4.0,
+          "price_was": "2.79",
+          "price_now": "1.67",
           "expires": "2026-12-11"
         },
         {
@@ -271,7 +258,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 95,
+      "total_items": 94,
       "meat_items": [
         {
           "product_id": 602028,
@@ -713,7 +700,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 59,
+      "total_items": 64,
       "meat_items": [
         {
           "product_id": 436750,
