@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-11T18:50:00+01:00",
-  "started_at": "2026-12-11T18:51:17.186986+01:00",
-  "completed_at": "2026-12-11T18:51:21.165449+01:00",
-  "delay_seconds": 77,
+  "scheduled_at": "2026-12-11T18:55:00+01:00",
+  "started_at": "2026-12-11T18:56:16.909266+01:00",
+  "completed_at": "2026-12-11T18:56:19.806224+01:00",
+  "delay_seconds": 76,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 80,
+      "total_items": 86,
       "meat_items": [],
       "meat70": [],
       "error": ""
@@ -22,18 +22,6 @@
       "total_items": 126,
       "meat_items": [
         {
-          "product_id": 510278,
-          "title": "AH Excellent Mini pangasiusreepjes",
-          "brand": "AH Excellent",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 6.0,
-          "price_was": "2.99",
-          "price_now": "0.90",
-          "expires": "2026-12-11"
-        },
-        {
           "product_id": 565727,
           "title": "AH Excellent Mini scharrel kipburgers gekruid",
           "brand": "AH Excellent",
@@ -43,6 +31,18 @@
           "stock": 5.0,
           "price_was": "2.29",
           "price_now": "0.69",
+          "expires": "2026-12-11"
+        },
+        {
+          "product_id": 510278,
+          "title": "AH Excellent Mini pangasiusreepjes",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 5.0,
+          "price_was": "2.99",
+          "price_now": "0.90",
           "expires": "2026-12-11"
         },
         {
@@ -192,18 +192,6 @@
       ],
       "meat70": [
         {
-          "product_id": 510278,
-          "title": "AH Excellent Mini pangasiusreepjes",
-          "brand": "AH Excellent",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 6.0,
-          "price_was": "2.99",
-          "price_now": "0.90",
-          "expires": "2026-12-11"
-        },
-        {
           "product_id": 565727,
           "title": "AH Excellent Mini scharrel kipburgers gekruid",
           "brand": "AH Excellent",
@@ -213,6 +201,18 @@
           "stock": 5.0,
           "price_was": "2.29",
           "price_now": "0.69",
+          "expires": "2026-12-11"
+        },
+        {
+          "product_id": 510278,
+          "title": "AH Excellent Mini pangasiusreepjes",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 5.0,
+          "price_was": "2.99",
+          "price_now": "0.90",
           "expires": "2026-12-11"
         },
         {
@@ -581,7 +581,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 145,
+      "total_items": 144,
       "meat_items": [
         {
           "product_id": 206969,
@@ -605,18 +605,6 @@
           "stock": 2.0,
           "price_was": "7.49",
           "price_now": "2.25",
-          "expires": "2026-12-11"
-        },
-        {
-          "product_id": 607370,
-          "title": "AH Excellent Mini varkenshaas",
-          "brand": "AH Excellent",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
           "expires": "2026-12-11"
         },
         {
@@ -802,18 +790,6 @@
           "expires": "2026-12-11"
         },
         {
-          "product_id": 607370,
-          "title": "AH Excellent Mini varkenshaas",
-          "brand": "AH Excellent",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-11"
-        },
-        {
           "product_id": 623374,
           "title": "Cucina Kipblokjes Indiase curry",
           "brand": "Cucina",
@@ -832,7 +808,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 80,
+      "total_items": 83,
       "meat_items": [
         {
           "product_id": 436750,
