@@ -1,7 +1,7 @@
 {
-  "scheduled_at": "2026-12-11T18:55:00+01:00",
-  "started_at": "2026-12-11T18:56:16.909266+01:00",
-  "completed_at": "2026-12-11T18:56:19.806224+01:00",
+  "scheduled_at": "2026-12-11T19:00:00+01:00",
+  "started_at": "2026-12-11T19:01:16.521891+01:00",
+  "completed_at": "2026-12-11T19:01:20.625461+01:00",
   "delay_seconds": 76,
   "late": false,
   "status": "OK",
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 86,
+      "total_items": 91,
       "meat_items": [],
       "meat70": [],
       "error": ""
@@ -111,10 +111,10 @@
           "brand": "AH Biologisch",
           "size": "ca. 250 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "4.49",
-          "price_now": "2.69",
+          "price_now": "1.35",
           "expires": "2026-12-11"
         },
         {
@@ -274,6 +274,18 @@
           "price_was": "2.99",
           "price_now": "0.90",
           "expires": "2026-12-11"
+        },
+        {
+          "product_id": 118764,
+          "title": "AH Biologisch Rundersoepballetjes",
+          "brand": "AH Biologisch",
+          "size": "ca. 250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.49",
+          "price_now": "1.35",
+          "expires": "2026-12-11"
         }
       ],
       "error": ""
@@ -345,6 +357,18 @@
           "expires": "2026-12-11"
         },
         {
+          "product_id": 607369,
+          "title": "AH Excellent Mini biefstuk black angus gemarineerd",
+          "brand": "AH Excellent",
+          "size": "ca. 120 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "4.49",
+          "price_now": "1.35",
+          "expires": "2026-12-11"
+        },
+        {
           "product_id": 619329,
           "title": "AH Gegrilde halve kip naturel",
           "brand": "AH",
@@ -393,27 +417,15 @@
           "expires": "2026-12-11"
         },
         {
-          "product_id": 607369,
-          "title": "AH Excellent Mini biefstuk black angus gemarineerd",
-          "brand": "AH Excellent",
-          "size": "ca. 120 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "4.49",
-          "price_now": "2.69",
-          "expires": "2026-12-11"
-        },
-        {
           "product_id": 477731,
           "title": "Wahid Kipkrokantschnitzel",
           "brand": "Wahid",
           "size": "200 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "3.99",
-          "price_now": "2.39",
+          "price_now": "1.20",
           "expires": "2026-12-11"
         },
         {
@@ -527,6 +539,18 @@
           "expires": "2026-12-11"
         },
         {
+          "product_id": 607369,
+          "title": "AH Excellent Mini biefstuk black angus gemarineerd",
+          "brand": "AH Excellent",
+          "size": "ca. 120 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "4.49",
+          "price_now": "1.35",
+          "expires": "2026-12-11"
+        },
+        {
           "product_id": 619329,
           "title": "AH Gegrilde halve kip naturel",
           "brand": "AH",
@@ -572,6 +596,18 @@
           "stock": 1.0,
           "price_was": "9.99",
           "price_now": "3.00",
+          "expires": "2026-12-11"
+        },
+        {
+          "product_id": 477731,
+          "title": "Wahid Kipkrokantschnitzel",
+          "brand": "Wahid",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
           "expires": "2026-12-11"
         }
       ],
