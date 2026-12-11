@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-11T18:30:00+01:00",
-  "started_at": "2026-12-11T18:31:25.375271+01:00",
-  "completed_at": "2026-12-11T18:31:28.364876+01:00",
-  "delay_seconds": 85,
+  "scheduled_at": "2026-12-11T18:35:00+01:00",
+  "started_at": "2026-12-11T18:36:11.712145+01:00",
+  "completed_at": "2026-12-11T18:36:14.262345+01:00",
+  "delay_seconds": 71,
   "late": false,
   "status": "OK",
   "stores": [
@@ -19,7 +19,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 131,
+      "total_items": 130,
       "meat_items": [
         {
           "product_id": 510278,
@@ -136,7 +136,7 @@
           "size": "per stuk",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 3.0,
+          "stock": 1.0,
           "price_was": "3.99",
           "price_now": "1.20",
           "expires": "2026-12-12"
@@ -306,7 +306,7 @@
           "size": "per stuk",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 3.0,
+          "stock": 1.0,
           "price_was": "3.99",
           "price_now": "1.20",
           "expires": "2026-12-12"
@@ -617,8 +617,20 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 150,
+      "total_items": 149,
       "meat_items": [
+        {
+          "product_id": 206969,
+          "title": "AH Excellent Mini hamburger",
+          "brand": "AH Excellent",
+          "size": "8 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 7.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-11"
+        },
         {
           "product_id": 565730,
           "title": "AH Excellent Scharrel kipgourmetschotel",
@@ -632,6 +644,18 @@
           "expires": "2026-12-11"
         },
         {
+          "product_id": 607370,
+          "title": "AH Excellent Mini varkenshaas",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-11"
+        },
+        {
           "product_id": 623374,
           "title": "Cucina Kipblokjes Indiase curry",
           "brand": "Cucina",
@@ -641,18 +665,6 @@
           "stock": 1.0,
           "price_was": "16.25",
           "price_now": "4.88",
-          "expires": "2026-12-11"
-        },
-        {
-          "product_id": 206969,
-          "title": "AH Excellent Mini hamburger",
-          "brand": "AH Excellent",
-          "size": "8 stuks",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 7.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
           "expires": "2026-12-11"
         },
         {
@@ -701,18 +713,6 @@
           "stock": 1.0,
           "price_was": "4.49",
           "price_now": "2.69",
-          "expires": "2026-12-11"
-        },
-        {
-          "product_id": 607370,
-          "title": "AH Excellent Mini varkenshaas",
-          "brand": "AH Excellent",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
           "expires": "2026-12-11"
         },
         {
@@ -800,18 +800,6 @@
           "expires": "2026-12-12"
         },
         {
-          "product_id": 531893,
-          "title": "AH Scharrel gerookte kipfiletflakes",
-          "brand": "AH",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "3.69",
-          "price_now": "2.77",
-          "expires": "2026-12-12"
-        },
-        {
           "product_id": 519410,
           "title": "Wahid Halal kipdijfilet",
           "brand": "Wahid",
@@ -826,6 +814,18 @@
       ],
       "meat70": [
         {
+          "product_id": 206969,
+          "title": "AH Excellent Mini hamburger",
+          "brand": "AH Excellent",
+          "size": "8 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 7.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-11"
+        },
+        {
           "product_id": 565730,
           "title": "AH Excellent Scharrel kipgourmetschotel",
           "brand": "AH Excellent",
@@ -835,6 +835,18 @@
           "stock": 2.0,
           "price_was": "7.49",
           "price_now": "2.25",
+          "expires": "2026-12-11"
+        },
+        {
+          "product_id": 607370,
+          "title": "AH Excellent Mini varkenshaas",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
           "expires": "2026-12-11"
         },
         {
@@ -856,7 +868,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 71,
+      "total_items": 75,
       "meat_items": [
         {
           "product_id": 436750,
