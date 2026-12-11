@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-11T19:00:00+01:00",
-  "started_at": "2026-12-11T19:01:16.521891+01:00",
-  "completed_at": "2026-12-11T19:01:20.625461+01:00",
-  "delay_seconds": 76,
+  "scheduled_at": "2026-12-11T19:05:00+01:00",
+  "started_at": "2026-12-11T19:06:11.951781+01:00",
+  "completed_at": "2026-12-11T19:06:15.771492+01:00",
+  "delay_seconds": 71,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,8 +10,69 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 91,
-      "meat_items": [],
+      "total_items": 93,
+      "meat_items": [
+        {
+          "product_id": 187604,
+          "title": "AH Varkensschnitzel gepaneerd",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 4.0,
+          "price_was": "3.69",
+          "price_now": "2.24",
+          "expires": "2026-12-12"
+        },
+        {
+          "product_id": 103377,
+          "title": "AH Runder hamburger 4 stuks",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 3.0,
+          "price_was": "4.69",
+          "price_now": "3.52",
+          "expires": "2026-12-12"
+        },
+        {
+          "product_id": 597942,
+          "title": "AH Biologisch Varkenschipolata",
+          "brand": "AH Biologisch",
+          "size": "215 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
+          "expires": "2026-12-12"
+        },
+        {
+          "product_id": 212143,
+          "title": "AH Runderreepjes naturel",
+          "brand": "AH",
+          "size": "350 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "8.75",
+          "price_now": "6.56",
+          "expires": "2026-12-12"
+        },
+        {
+          "product_id": 169172,
+          "title": "AH Rundertartaar",
+          "brand": "AH",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
+          "expires": "2026-12-12"
+        }
+      ],
       "meat70": [],
       "error": ""
     },
@@ -19,7 +80,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 126,
+      "total_items": 125,
       "meat_items": [
         {
           "product_id": 565727,
@@ -844,7 +905,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 83,
+      "total_items": 85,
       "meat_items": [
         {
           "product_id": 436750,
@@ -893,6 +954,30 @@
           "price_was": "4.99",
           "price_now": "2.99",
           "expires": "2026-12-11"
+        },
+        {
+          "product_id": 602112,
+          "title": "AH Excellent Mini kogelbiefstuk",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 3.0,
+          "price_was": "4.99",
+          "price_now": "3.75",
+          "expires": "2026-12-12"
+        },
+        {
+          "product_id": 593391,
+          "title": "Marhaba Rundvlees gehakt",
+          "brand": "Marhaba",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "7.99",
+          "price_now": "5.99",
+          "expires": "2026-12-12"
         },
         {
           "product_id": 589121,
