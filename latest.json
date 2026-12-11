@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-11T18:45:00+01:00",
-  "started_at": "2026-12-11T18:46:12.610113+01:00",
-  "completed_at": "2026-12-11T18:46:15.982333+01:00",
-  "delay_seconds": 72,
+  "scheduled_at": "2026-12-11T18:50:00+01:00",
+  "started_at": "2026-12-11T18:51:17.186986+01:00",
+  "completed_at": "2026-12-11T18:51:21.165449+01:00",
+  "delay_seconds": 77,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 76,
+      "total_items": 80,
       "meat_items": [],
       "meat70": [],
       "error": ""
@@ -19,7 +19,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 128,
+      "total_items": 126,
       "meat_items": [
         {
           "product_id": 510278,
@@ -116,18 +116,6 @@
           "price_was": "4.49",
           "price_now": "2.69",
           "expires": "2026-12-11"
-        },
-        {
-          "product_id": 4044,
-          "title": "AH Varkenshaas",
-          "brand": "AH",
-          "size": "per stuk",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-12"
         },
         {
           "product_id": 160750,
@@ -286,18 +274,6 @@
           "price_was": "2.99",
           "price_now": "0.90",
           "expires": "2026-12-11"
-        },
-        {
-          "product_id": 4044,
-          "title": "AH Varkenshaas",
-          "brand": "AH",
-          "size": "per stuk",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-12"
         }
       ],
       "error": ""
