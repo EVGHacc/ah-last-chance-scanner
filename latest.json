@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-11T19:30:00+01:00",
-  "started_at": "2026-12-11T19:31:20.174993+01:00",
-  "completed_at": "2026-12-11T19:31:23.101531+01:00",
-  "delay_seconds": 80,
+  "scheduled_at": "2026-12-11T19:35:00+01:00",
+  "started_at": "2026-12-11T19:36:12.139887+01:00",
+  "completed_at": "2026-12-11T19:36:15.634403+01:00",
+  "delay_seconds": 72,
   "late": false,
   "status": "OK",
   "stores": [
@@ -140,7 +140,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 119,
+      "total_items": 117,
       "meat_items": [
         {
           "product_id": 206907,
@@ -666,7 +666,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 139,
+      "total_items": 138,
       "meat_items": [
         {
           "product_id": 206969,
@@ -746,10 +746,10 @@
           "brand": "AH Biologisch",
           "size": "ca. 125 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "4.72",
-          "price_now": "2.83",
+          "price_now": "1.42",
           "expires": "2026-12-11"
         },
         {
@@ -909,6 +909,18 @@
           "price_was": "3.99",
           "price_now": "1.20",
           "expires": "2026-12-11"
+        },
+        {
+          "product_id": 385506,
+          "title": "AH Biologisch Gerookte kipfilet",
+          "brand": "AH Biologisch",
+          "size": "ca. 125 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.72",
+          "price_now": "1.42",
+          "expires": "2026-12-11"
         }
       ],
       "error": ""
@@ -992,18 +1004,6 @@
           "expires": "2026-12-12"
         },
         {
-          "product_id": 602112,
-          "title": "AH Excellent Mini kogelbiefstuk",
-          "brand": "AH Excellent",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 3.0,
-          "price_was": "4.99",
-          "price_now": "3.75",
-          "expires": "2026-12-12"
-        },
-        {
           "product_id": 556724,
           "title": "AH Scharrel kipburger jalapeño 2 stuks",
           "brand": "AH",
@@ -1025,6 +1025,18 @@
           "stock": 2.0,
           "price_was": "7.99",
           "price_now": "5.99",
+          "expires": "2026-12-12"
+        },
+        {
+          "product_id": 602112,
+          "title": "AH Excellent Mini kogelbiefstuk",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "4.99",
+          "price_now": "3.75",
           "expires": "2026-12-12"
         },
         {
