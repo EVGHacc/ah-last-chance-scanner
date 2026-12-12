@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-12T17:50:00+01:00",
-  "started_at": "2026-12-12T17:51:25.423104+01:00",
-  "completed_at": "2026-12-12T17:51:27.699803+01:00",
-  "delay_seconds": 85,
+  "scheduled_at": "2026-12-12T17:55:00+01:00",
+  "started_at": "2026-12-12T17:56:12.907054+01:00",
+  "completed_at": "2026-12-12T17:56:15.961835+01:00",
+  "delay_seconds": 72,
   "late": false,
   "status": "OK",
   "stores": [
@@ -607,18 +607,6 @@
           "expires": "2026-12-13"
         },
         {
-          "product_id": 622557,
-          "title": "AH Gehaktballetjes Italiaanse stijl",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "4.49",
-          "price_now": "3.37",
-          "expires": "2026-12-13"
-        },
-        {
           "product_id": 451141,
           "title": "AH Scharrel kipfilet blokjes",
           "brand": "AH",
@@ -664,6 +652,18 @@
           "stock": 1.0,
           "price_was": "4.29",
           "price_now": "3.22",
+          "expires": "2026-12-13"
+        },
+        {
+          "product_id": 622557,
+          "title": "AH Gehaktballetjes Italiaanse stijl",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.49",
+          "price_now": "3.37",
           "expires": "2026-12-13"
         },
         {
@@ -746,7 +746,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 78,
+      "total_items": 79,
       "meat_items": [
         {
           "product_id": 517083,
