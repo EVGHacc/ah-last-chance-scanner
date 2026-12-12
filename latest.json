@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-12T18:35:00+01:00",
-  "started_at": "2026-12-12T18:36:13.764067+01:00",
-  "completed_at": "2026-12-12T18:36:16.532314+01:00",
-  "delay_seconds": 73,
+  "scheduled_at": "2026-12-12T18:40:00+01:00",
+  "started_at": "2026-12-12T18:41:14.430069+01:00",
+  "completed_at": "2026-12-12T18:41:17.776125+01:00",
+  "delay_seconds": 74,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 57,
+      "total_items": 56,
       "meat_items": [
         {
           "product_id": 187604,
@@ -22,18 +22,6 @@
           "stock": 2.0,
           "price_was": "3.69",
           "price_now": "1.79",
-          "expires": "2026-12-12"
-        },
-        {
-          "product_id": 169172,
-          "title": "AH Rundertartaar",
-          "brand": "AH",
-          "size": "2 stuks",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
           "expires": "2026-12-12"
         },
         {
@@ -510,7 +498,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 149,
+      "total_items": 147,
       "meat_items": [
         {
           "product_id": 212143,
@@ -522,18 +510,6 @@
           "stock": 3.0,
           "price_was": "8.75",
           "price_now": "2.63",
-          "expires": "2026-12-12"
-        },
-        {
-          "product_id": 620807,
-          "title": "AH Ovenschotel varkenshaas mozzarella",
-          "brand": "AH",
-          "size": "270 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "2.10",
           "expires": "2026-12-12"
         },
         {
@@ -579,7 +555,7 @@
           "size": "ca. 150 g",
           "category": "Vlees",
           "discount_pct": 40.0,
-          "stock": 5.0,
+          "stock": 4.0,
           "price_was": "3.99",
           "price_now": "2.39",
           "expires": "2026-12-13"
@@ -753,18 +729,6 @@
           "price_was": "8.75",
           "price_now": "2.63",
           "expires": "2026-12-12"
-        },
-        {
-          "product_id": 620807,
-          "title": "AH Ovenschotel varkenshaas mozzarella",
-          "brand": "AH",
-          "size": "270 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "2.10",
-          "expires": "2026-12-12"
         }
       ],
       "error": ""
@@ -773,7 +737,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 95,
+      "total_items": 96,
       "meat_items": [
         {
           "product_id": 517083,
@@ -882,6 +846,18 @@
           "price_was": "7.99",
           "price_now": "4.79",
           "expires": "2026-12-12"
+        },
+        {
+          "product_id": 187583,
+          "title": "AH Duitse biefstuk",
+          "brand": "AH",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "4.36",
+          "price_now": "3.27",
+          "expires": "2026-12-13"
         }
       ],
       "meat70": [
