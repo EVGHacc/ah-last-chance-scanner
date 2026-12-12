@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-12T20:25:00+01:00",
-  "started_at": "2026-12-12T20:26:24.261029+01:00",
-  "completed_at": "2026-12-12T20:26:27.192835+01:00",
-  "delay_seconds": 84,
+  "scheduled_at": "2026-12-12T20:30:00+01:00",
+  "started_at": "2026-12-12T20:31:12.507745+01:00",
+  "completed_at": "2026-12-12T20:31:15.221891+01:00",
+  "delay_seconds": 72,
   "late": false,
   "status": "OK",
   "stores": [
@@ -395,6 +395,18 @@
           "expires": "2026-12-12"
         },
         {
+          "product_id": 626381,
+          "title": "AH Scharrel kipdijfilet",
+          "brand": "AH",
+          "size": "240 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "3.69",
+          "price_now": "1.11",
+          "expires": "2026-12-12"
+        },
+        {
           "product_id": 531865,
           "title": "AH Scharrel kipfiletreepjes gerookt",
           "brand": "AH",
@@ -479,18 +491,6 @@
           "expires": "2026-12-12"
         },
         {
-          "product_id": 626381,
-          "title": "AH Scharrel kipdijfilet",
-          "brand": "AH",
-          "size": "240 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 3.0,
-          "price_was": "3.69",
-          "price_now": "2.21",
-          "expires": "2026-12-12"
-        },
-        {
           "product_id": 165535,
           "title": "AH Scharrel kipfilet gerookt",
           "brand": "AH",
@@ -550,6 +550,18 @@
           "stock": 3.0,
           "price_was": "3.99",
           "price_now": "1.20",
+          "expires": "2026-12-12"
+        },
+        {
+          "product_id": 626381,
+          "title": "AH Scharrel kipdijfilet",
+          "brand": "AH",
+          "size": "240 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "3.69",
+          "price_now": "1.11",
           "expires": "2026-12-12"
         },
         {
@@ -643,7 +655,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 166,
+      "total_items": 165,
       "meat_items": [
         {
           "product_id": 103377,
@@ -882,7 +894,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 165,
+      "total_items": 163,
       "meat_items": [
         {
           "product_id": 531853,
