@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-12T18:40:00+01:00",
-  "started_at": "2026-12-12T18:41:14.430069+01:00",
-  "completed_at": "2026-12-12T18:41:17.776125+01:00",
-  "delay_seconds": 74,
+  "scheduled_at": "2026-12-12T18:45:00+01:00",
+  "started_at": "2026-12-12T18:46:20.867556+01:00",
+  "completed_at": "2026-12-12T18:46:23.332007+01:00",
+  "delay_seconds": 80,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 56,
+      "total_items": 55,
       "meat_items": [
         {
           "product_id": 187604,
@@ -507,7 +507,7 @@
           "size": "350 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 3.0,
+          "stock": 1.0,
           "price_was": "8.75",
           "price_now": "2.63",
           "expires": "2026-12-12"
@@ -585,18 +585,6 @@
           "expires": "2026-12-13"
         },
         {
-          "product_id": 561331,
-          "title": "AH Gemengd gehakt",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 4.0,
-          "price_was": "3.59",
-          "price_now": "2.69",
-          "expires": "2026-12-13"
-        },
-        {
           "product_id": 531883,
           "title": "AH Scharrel kipkluifjes",
           "brand": "AH",
@@ -606,6 +594,18 @@
           "stock": 3.0,
           "price_was": "3.99",
           "price_now": "2.99",
+          "expires": "2026-12-13"
+        },
+        {
+          "product_id": 561331,
+          "title": "AH Gemengd gehakt",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "3.59",
+          "price_now": "2.69",
           "expires": "2026-12-13"
         },
         {
@@ -725,7 +725,7 @@
           "size": "350 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 3.0,
+          "stock": 1.0,
           "price_was": "8.75",
           "price_now": "2.63",
           "expires": "2026-12-12"
@@ -737,7 +737,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 96,
+      "total_items": 97,
       "meat_items": [
         {
           "product_id": 517083,
@@ -846,6 +846,18 @@
           "price_was": "7.99",
           "price_now": "4.79",
           "expires": "2026-12-12"
+        },
+        {
+          "product_id": 103377,
+          "title": "AH Runder hamburger 4 stuks",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 7.0,
+          "price_was": "4.69",
+          "price_now": "3.52",
+          "expires": "2026-12-13"
         },
         {
           "product_id": 187583,
