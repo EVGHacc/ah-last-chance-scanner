@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-12T21:55:00+01:00",
-  "started_at": "2026-12-12T21:56:12.269421+01:00",
-  "completed_at": "2026-12-12T21:56:14.582563+01:00",
-  "delay_seconds": 72,
+  "scheduled_at": "2026-12-12T22:00:00+01:00",
+  "started_at": "2026-12-12T22:01:09.969061+01:00",
+  "completed_at": "2026-12-12T22:01:13.106350+01:00",
+  "delay_seconds": 69,
   "late": false,
   "status": "OK",
   "stores": [
@@ -356,7 +356,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 136,
+      "total_items": 135,
       "meat_items": [
         {
           "product_id": 589124,
@@ -428,18 +428,6 @@
           "stock": 1.0,
           "price_was": "8.99",
           "price_now": "2.70",
-          "expires": "2026-12-12"
-        },
-        {
-          "product_id": 531854,
-          "title": "AH Scharrel kipfilethaasjes sweet chili",
-          "brand": "AH",
-          "size": "ca. 350 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "6.49",
-          "price_now": "1.95",
           "expires": "2026-12-12"
         },
         {
@@ -563,18 +551,6 @@
           "price_was": "8.99",
           "price_now": "2.70",
           "expires": "2026-12-12"
-        },
-        {
-          "product_id": 531854,
-          "title": "AH Scharrel kipfilethaasjes sweet chili",
-          "brand": "AH",
-          "size": "ca. 350 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "6.49",
-          "price_now": "1.95",
-          "expires": "2026-12-12"
         }
       ],
       "error": ""
@@ -583,7 +559,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 163,
+      "total_items": 162,
       "meat_items": [
         {
           "product_id": 103377,
@@ -810,7 +786,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 151,
+      "total_items": 137,
       "meat_items": [
         {
           "product_id": 531853,
@@ -819,57 +795,9 @@
           "size": "300 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 3.0,
+          "stock": 2.0,
           "price_was": "3.95",
           "price_now": "1.19",
-          "expires": "2026-12-12"
-        },
-        {
-          "product_id": 593391,
-          "title": "Marhaba Rundvlees gehakt",
-          "brand": "Marhaba",
-          "size": "500 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "7.99",
-          "price_now": "2.40",
-          "expires": "2026-12-12"
-        },
-        {
-          "product_id": 594926,
-          "title": "AH Rundergehakt minder vet",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-12"
-        },
-        {
-          "product_id": 556724,
-          "title": "AH Scharrel kipburger jalapeño 2 stuks",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "2.85",
-          "price_now": "0.86",
-          "expires": "2026-12-12"
-        },
-        {
-          "product_id": 187586,
-          "title": "AH Chipolata worstjes 8 stuks",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "5.19",
-          "price_now": "1.56",
           "expires": "2026-12-12"
         },
         {
@@ -882,42 +810,6 @@
           "stock": 1.0,
           "price_was": "4.99",
           "price_now": "1.50",
-          "expires": "2026-12-12"
-        },
-        {
-          "product_id": 531855,
-          "title": "AH Scharrel kippenbouten",
-          "brand": "AH",
-          "size": "ca. 1500 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "8.99",
-          "price_now": "2.70",
-          "expires": "2026-12-12"
-        },
-        {
-          "product_id": 238950,
-          "title": "AH Rundersoepvlees",
-          "brand": "AH",
-          "size": "ca. 315 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "7.99",
-          "price_now": "2.40",
-          "expires": "2026-12-12"
-        },
-        {
-          "product_id": 517083,
-          "title": "AH Biologisch Scharrel kipgehakt",
-          "brand": "AH Biologisch",
-          "size": "250 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "5.99",
-          "price_now": "1.80",
           "expires": "2026-12-12"
         },
         {
@@ -1121,57 +1013,9 @@
           "size": "300 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 3.0,
+          "stock": 2.0,
           "price_was": "3.95",
           "price_now": "1.19",
-          "expires": "2026-12-12"
-        },
-        {
-          "product_id": 593391,
-          "title": "Marhaba Rundvlees gehakt",
-          "brand": "Marhaba",
-          "size": "500 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "7.99",
-          "price_now": "2.40",
-          "expires": "2026-12-12"
-        },
-        {
-          "product_id": 594926,
-          "title": "AH Rundergehakt minder vet",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-12"
-        },
-        {
-          "product_id": 556724,
-          "title": "AH Scharrel kipburger jalapeño 2 stuks",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "2.85",
-          "price_now": "0.86",
-          "expires": "2026-12-12"
-        },
-        {
-          "product_id": 187586,
-          "title": "AH Chipolata worstjes 8 stuks",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "5.19",
-          "price_now": "1.56",
           "expires": "2026-12-12"
         },
         {
@@ -1184,42 +1028,6 @@
           "stock": 1.0,
           "price_was": "4.99",
           "price_now": "1.50",
-          "expires": "2026-12-12"
-        },
-        {
-          "product_id": 531855,
-          "title": "AH Scharrel kippenbouten",
-          "brand": "AH",
-          "size": "ca. 1500 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "8.99",
-          "price_now": "2.70",
-          "expires": "2026-12-12"
-        },
-        {
-          "product_id": 238950,
-          "title": "AH Rundersoepvlees",
-          "brand": "AH",
-          "size": "ca. 315 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "7.99",
-          "price_now": "2.40",
-          "expires": "2026-12-12"
-        },
-        {
-          "product_id": 517083,
-          "title": "AH Biologisch Scharrel kipgehakt",
-          "brand": "AH Biologisch",
-          "size": "250 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "5.99",
-          "price_now": "1.80",
           "expires": "2026-12-12"
         }
       ],
