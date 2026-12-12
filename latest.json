@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-12T20:05:00+01:00",
-  "started_at": "2026-12-12T20:06:11.351567+01:00",
-  "completed_at": "2026-12-12T20:06:14.700196+01:00",
-  "delay_seconds": 71,
+  "scheduled_at": "2026-12-12T20:10:00+01:00",
+  "started_at": "2026-12-12T20:11:30.367972+01:00",
+  "completed_at": "2026-12-12T20:11:32.737323+01:00",
+  "delay_seconds": 90,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 129,
+      "total_items": 135,
       "meat_items": [
         {
           "product_id": 187604,
@@ -37,6 +37,18 @@
           "expires": "2026-12-12"
         },
         {
+          "product_id": 622557,
+          "title": "AH Gehaktballetjes Italiaanse stijl",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.49",
+          "price_now": "1.35",
+          "expires": "2026-12-13"
+        },
+        {
           "product_id": 533083,
           "title": "AH Scharrel kipfilet 2 stuks",
           "brand": "AH",
@@ -55,7 +67,7 @@
           "size": "6 stuks",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 7.0,
+          "stock": 8.0,
           "price_was": "4.49",
           "price_now": "3.37",
           "expires": "2026-12-13"
@@ -67,9 +79,69 @@
           "size": "ca. 150 g",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 1.0,
+          "stock": 5.0,
           "price_was": "4.99",
           "price_now": "3.75",
+          "expires": "2026-12-13"
+        },
+        {
+          "product_id": 446322,
+          "title": "AH Excellent Mini cordon bleu",
+          "brand": "AH Excellent",
+          "size": "6 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "3.29",
+          "price_now": "2.47",
+          "expires": "2026-12-13"
+        },
+        {
+          "product_id": 622558,
+          "title": "AH Gehaktballetjes Indische stijl",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "4.49",
+          "price_now": "3.37",
+          "expires": "2026-12-13"
+        },
+        {
+          "product_id": 103377,
+          "title": "AH Runder hamburger 4 stuks",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "4.69",
+          "price_now": "3.52",
+          "expires": "2026-12-13"
+        },
+        {
+          "product_id": 598621,
+          "title": "AH Filetlapjes à la minute gemarineerd",
+          "brand": "AH",
+          "size": "ca. 350 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
+          "expires": "2026-12-13"
+        },
+        {
+          "product_id": 425633,
+          "title": "AH Varkensribeye naturel",
+          "brand": "AH",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.49",
+          "price_now": "3.37",
           "expires": "2026-12-13"
         },
         {
@@ -97,6 +169,18 @@
           "price_was": "3.69",
           "price_now": "0.90",
           "expires": "2026-12-12"
+        },
+        {
+          "product_id": 622557,
+          "title": "AH Gehaktballetjes Italiaanse stijl",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.49",
+          "price_now": "1.35",
+          "expires": "2026-12-13"
         }
       ],
       "error": ""
@@ -105,44 +189,8 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 136,
+      "total_items": 135,
       "meat_items": [
-        {
-          "product_id": 103377,
-          "title": "AH Runder hamburger 4 stuks",
-          "brand": "AH",
-          "size": "400 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "4.69",
-          "price_now": "1.41",
-          "expires": "2026-12-12"
-        },
-        {
-          "product_id": 206969,
-          "title": "AH Excellent Mini hamburger",
-          "brand": "AH Excellent",
-          "size": "8 stuks",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-12"
-        },
-        {
-          "product_id": 206954,
-          "title": "AH Excellent Gourmschotel feestelijk",
-          "brand": "AH Excellent",
-          "size": "660 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "12.99",
-          "price_now": "3.90",
-          "expires": "2026-12-12"
-        },
         {
           "product_id": 160750,
           "title": "AH Krabbetjes",
@@ -156,6 +204,18 @@
           "expires": "2026-12-12"
         },
         {
+          "product_id": 103377,
+          "title": "AH Runder hamburger 4 stuks",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.69",
+          "price_now": "1.41",
+          "expires": "2026-12-12"
+        },
+        {
           "product_id": 425633,
           "title": "AH Varkensribeye naturel",
           "brand": "AH",
@@ -165,6 +225,18 @@
           "stock": 1.0,
           "price_was": "4.49",
           "price_now": "1.35",
+          "expires": "2026-12-12"
+        },
+        {
+          "product_id": 206954,
+          "title": "AH Excellent Gourmschotel feestelijk",
+          "brand": "AH Excellent",
+          "size": "660 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "12.99",
+          "price_now": "3.90",
           "expires": "2026-12-12"
         },
         {
@@ -218,42 +290,6 @@
       ],
       "meat70": [
         {
-          "product_id": 103377,
-          "title": "AH Runder hamburger 4 stuks",
-          "brand": "AH",
-          "size": "400 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "4.69",
-          "price_now": "1.41",
-          "expires": "2026-12-12"
-        },
-        {
-          "product_id": 206969,
-          "title": "AH Excellent Mini hamburger",
-          "brand": "AH Excellent",
-          "size": "8 stuks",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-12"
-        },
-        {
-          "product_id": 206954,
-          "title": "AH Excellent Gourmschotel feestelijk",
-          "brand": "AH Excellent",
-          "size": "660 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "12.99",
-          "price_now": "3.90",
-          "expires": "2026-12-12"
-        },
-        {
           "product_id": 160750,
           "title": "AH Krabbetjes",
           "brand": "AH",
@@ -266,6 +302,18 @@
           "expires": "2026-12-12"
         },
         {
+          "product_id": 103377,
+          "title": "AH Runder hamburger 4 stuks",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.69",
+          "price_now": "1.41",
+          "expires": "2026-12-12"
+        },
+        {
           "product_id": 425633,
           "title": "AH Varkensribeye naturel",
           "brand": "AH",
@@ -275,6 +323,18 @@
           "stock": 1.0,
           "price_was": "4.49",
           "price_now": "1.35",
+          "expires": "2026-12-12"
+        },
+        {
+          "product_id": 206954,
+          "title": "AH Excellent Gourmschotel feestelijk",
+          "brand": "AH Excellent",
+          "size": "660 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "12.99",
+          "price_now": "3.90",
           "expires": "2026-12-12"
         }
       ],
@@ -547,7 +607,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 166,
+      "total_items": 165,
       "meat_items": [
         {
           "product_id": 103377,
@@ -622,18 +682,6 @@
           "expires": "2026-12-13"
         },
         {
-          "product_id": 531883,
-          "title": "AH Scharrel kipkluifjes",
-          "brand": "AH",
-          "size": "500 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 3.0,
-          "price_was": "3.99",
-          "price_now": "2.99",
-          "expires": "2026-12-13"
-        },
-        {
           "product_id": 561331,
           "title": "AH Gemengd gehakt",
           "brand": "AH",
@@ -703,6 +751,18 @@
           "stock": 1.0,
           "price_was": "4.49",
           "price_now": "3.37",
+          "expires": "2026-12-13"
+        },
+        {
+          "product_id": 531883,
+          "title": "AH Scharrel kipkluifjes",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
           "expires": "2026-12-13"
         },
         {
@@ -786,7 +846,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 156,
+      "total_items": 157,
       "meat_items": [
         {
           "product_id": 531853,
