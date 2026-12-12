@@ -1,7 +1,7 @@
 {
-  "scheduled_at": "2026-12-12T21:50:00+01:00",
-  "started_at": "2026-12-12T21:51:12.209317+01:00",
-  "completed_at": "2026-12-12T21:51:15.943025+01:00",
+  "scheduled_at": "2026-12-12T21:55:00+01:00",
+  "started_at": "2026-12-12T21:56:12.269421+01:00",
+  "completed_at": "2026-12-12T21:56:14.582563+01:00",
   "delay_seconds": 72,
   "late": false,
   "status": "OK",
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 131,
+      "total_items": 129,
       "meat_items": [
         {
           "product_id": 597942,
@@ -981,18 +981,6 @@
           "expires": "2026-12-13"
         },
         {
-          "product_id": 187593,
-          "title": "AH Greenfields Beefburger jalapeno 2 stuks",
-          "brand": "AH Greenfields",
-          "size": "2 stuks",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "4.99",
-          "price_now": "3.74",
-          "expires": "2026-12-13"
-        },
-        {
           "product_id": 187604,
           "title": "AH Varkensschnitzel gepaneerd",
           "brand": "AH",
@@ -1098,6 +1086,18 @@
           "stock": 1.0,
           "price_was": "3.45",
           "price_now": "2.59",
+          "expires": "2026-12-13"
+        },
+        {
+          "product_id": 187593,
+          "title": "AH Greenfields Beefburger jalapeno 2 stuks",
+          "brand": "AH Greenfields",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.99",
+          "price_now": "3.74",
           "expires": "2026-12-13"
         },
         {
