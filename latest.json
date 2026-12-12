@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-12T17:55:00+01:00",
-  "started_at": "2026-12-12T17:56:12.907054+01:00",
-  "completed_at": "2026-12-12T17:56:15.961835+01:00",
-  "delay_seconds": 72,
+  "scheduled_at": "2026-12-12T18:00:00+01:00",
+  "started_at": "2026-12-12T18:01:30.360071+01:00",
+  "completed_at": "2026-12-12T18:01:33.625066+01:00",
+  "delay_seconds": 90,
   "late": false,
   "status": "OK",
   "stores": [
@@ -88,10 +88,22 @@
           "brand": "AH Excellent",
           "size": "8 stuks",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 6.0,
           "price_was": "3.99",
-          "price_now": "2.39",
+          "price_now": "1.20",
+          "expires": "2026-12-12"
+        },
+        {
+          "product_id": 206954,
+          "title": "AH Excellent Gourmschotel feestelijk",
+          "brand": "AH Excellent",
+          "size": "660 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "12.99",
+          "price_now": "3.90",
           "expires": "2026-12-12"
         },
         {
@@ -128,18 +140,6 @@
           "stock": 2.0,
           "price_was": "3.96",
           "price_now": "2.38",
-          "expires": "2026-12-12"
-        },
-        {
-          "product_id": 206954,
-          "title": "AH Excellent Gourmschotel feestelijk",
-          "brand": "AH Excellent",
-          "size": "660 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "12.99",
-          "price_now": "7.79",
           "expires": "2026-12-12"
         },
         {
@@ -215,7 +215,32 @@
           "expires": "2026-12-15"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 206969,
+          "title": "AH Excellent Mini hamburger",
+          "brand": "AH Excellent",
+          "size": "8 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 6.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-12"
+        },
+        {
+          "product_id": 206954,
+          "title": "AH Excellent Gourmschotel feestelijk",
+          "brand": "AH Excellent",
+          "size": "660 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "12.99",
+          "price_now": "3.90",
+          "expires": "2026-12-12"
+        }
+      ],
       "error": ""
     },
     {
@@ -463,27 +488,15 @@
       "total_items": 157,
       "meat_items": [
         {
-          "product_id": 103377,
-          "title": "AH Runder hamburger 4 stuks",
-          "brand": "AH",
-          "size": "400 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 3.0,
-          "price_was": "4.69",
-          "price_now": "2.81",
-          "expires": "2026-12-12"
-        },
-        {
           "product_id": 212143,
           "title": "AH Runderreepjes naturel",
           "brand": "AH",
           "size": "350 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 3.0,
           "price_was": "8.75",
-          "price_now": "5.25",
+          "price_now": "2.63",
           "expires": "2026-12-12"
         },
         {
@@ -508,6 +521,18 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "4.19",
+          "expires": "2026-12-12"
+        },
+        {
+          "product_id": 103377,
+          "title": "AH Runder hamburger 4 stuks",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "4.69",
+          "price_now": "2.81",
           "expires": "2026-12-12"
         },
         {
@@ -739,7 +764,20 @@
           "expires": "2026-12-15"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 212143,
+          "title": "AH Runderreepjes naturel",
+          "brand": "AH",
+          "size": "350 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "8.75",
+          "price_now": "2.63",
+          "expires": "2026-12-12"
+        }
+      ],
       "error": ""
     },
     {
