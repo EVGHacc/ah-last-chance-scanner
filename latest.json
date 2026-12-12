@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-12T20:20:00+01:00",
-  "started_at": "2026-12-12T20:21:25.977276+01:00",
-  "completed_at": "2026-12-12T20:21:29.142234+01:00",
-  "delay_seconds": 85,
+  "scheduled_at": "2026-12-12T20:25:00+01:00",
+  "started_at": "2026-12-12T20:26:24.261029+01:00",
+  "completed_at": "2026-12-12T20:26:27.192835+01:00",
+  "delay_seconds": 84,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 140,
+      "total_items": 144,
       "meat_items": [
         {
           "product_id": 187604,
@@ -882,7 +882,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 162,
+      "total_items": 165,
       "meat_items": [
         {
           "product_id": 531853,
@@ -1125,6 +1125,30 @@
           "expires": "2026-12-13"
         },
         {
+          "product_id": 619347,
+          "title": "AH Scharrel kipbraadworsten 2 stuks",
+          "brand": "AH",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "1.99",
+          "price_now": "1.49",
+          "expires": "2026-12-13"
+        },
+        {
+          "product_id": 626382,
+          "title": "AH Scharrel kipdijfilet",
+          "brand": "AH",
+          "size": "530 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "6.49",
+          "price_now": "4.87",
+          "expires": "2026-12-13"
+        },
+        {
           "product_id": 197183,
           "title": "AH Scharrel kipfilet 1 stuk",
           "brand": "AH",
@@ -1146,6 +1170,18 @@
           "stock": 1.0,
           "price_was": "3.45",
           "price_now": "2.59",
+          "expires": "2026-12-13"
+        },
+        {
+          "product_id": 531845,
+          "title": "AH Scharrel kipfiletblokjes saté",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "5.99",
+          "price_now": "4.49",
           "expires": "2026-12-13"
         }
       ],
