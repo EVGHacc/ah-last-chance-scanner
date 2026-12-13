@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-13T17:45:00+01:00",
-  "started_at": "2026-12-13T17:46:16.303328+01:00",
-  "completed_at": "2026-12-13T17:46:19.311153+01:00",
-  "delay_seconds": 76,
+  "scheduled_at": "2026-12-13T17:50:00+01:00",
+  "started_at": "2026-12-13T17:51:15.556022+01:00",
+  "completed_at": "2026-12-13T17:51:18.585779+01:00",
+  "delay_seconds": 75,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 109,
+      "total_items": 107,
       "meat_items": [
         {
           "product_id": 619343,
@@ -164,7 +164,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 117,
+      "total_items": 116,
       "meat_items": [
         {
           "product_id": 561333,
@@ -173,7 +173,7 @@
           "size": "500 g",
           "category": "Vlees",
           "discount_pct": 40.0,
-          "stock": 36.0,
+          "stock": 35.0,
           "price_was": "4.59",
           "price_now": "1.37",
           "expires": "2026-12-13"
@@ -619,18 +619,6 @@
           "expires": "2026-12-14"
         },
         {
-          "product_id": 531834,
-          "title": "AH Scharrel kipfilet à la minute paprika",
-          "brand": "AH",
-          "size": "ca. 330 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "6.08",
-          "price_now": "4.56",
-          "expires": "2026-12-14"
-        },
-        {
           "product_id": 602108,
           "title": "AH Excellent Mini gehaktschnitzel",
           "brand": "AH Excellent",
@@ -640,6 +628,18 @@
           "stock": 1.0,
           "price_was": "2.49",
           "price_now": "1.87",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 531834,
+          "title": "AH Scharrel kipfilet à la minute paprika",
+          "brand": "AH",
+          "size": "ca. 330 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "6.08",
+          "price_now": "4.56",
           "expires": "2026-12-14"
         },
         {
@@ -662,7 +662,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 71,
+      "total_items": 72,
       "meat_items": [
         {
           "product_id": 187604,
