@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-13T19:45:00+01:00",
-  "started_at": "2026-12-13T19:46:13.125958+01:00",
-  "completed_at": "2026-12-13T19:46:16.295848+01:00",
-  "delay_seconds": 73,
+  "scheduled_at": "2026-12-13T19:50:00+01:00",
+  "started_at": "2026-12-13T19:51:12.442339+01:00",
+  "completed_at": "2026-12-13T19:51:15.099230+01:00",
+  "delay_seconds": 72,
   "late": false,
   "status": "OK",
   "stores": [
@@ -225,7 +225,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 104,
+      "total_items": 97,
       "meat_items": [
         {
           "product_id": 561333,
@@ -619,7 +619,7 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 118,
+      "total_items": 149,
       "meat_items": [
         {
           "product_id": 446322,
@@ -870,7 +870,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 121,
+      "total_items": 142,
       "meat_items": [
         {
           "product_id": 626381,
@@ -918,18 +918,6 @@
           "stock": 3.0,
           "price_was": "5.98",
           "price_now": "1.79",
-          "expires": "2026-12-14"
-        },
-        {
-          "product_id": 531828,
-          "title": "AH Scharrel kipfilet stukjes roerbak",
-          "brand": "AH",
-          "size": "500 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "8.49",
-          "price_now": "2.55",
           "expires": "2026-12-14"
         },
         {
@@ -981,6 +969,18 @@
           "expires": "2026-12-14"
         },
         {
+          "product_id": 582033,
+          "title": "AH Scharrel kip gyros",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "5.79",
+          "price_now": "4.34",
+          "expires": "2026-12-14"
+        },
+        {
           "product_id": 436754,
           "title": "AH Biologisch Rundertartaar",
           "brand": "AH Biologisch",
@@ -1005,6 +1005,18 @@
           "expires": "2026-12-14"
         },
         {
+          "product_id": 619348,
+          "title": "AH Scharrel kipblokjes paprika",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "3.69",
+          "price_now": "2.77",
+          "expires": "2026-12-14"
+        },
+        {
           "product_id": 199712,
           "title": "AH Rundervink 2 stuks",
           "brand": "AH",
@@ -1026,6 +1038,18 @@
           "stock": 2.0,
           "price_was": "4.99",
           "price_now": "3.74",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 531851,
+          "title": "AH Scharrel kip shoarma",
+          "brand": "AH",
+          "size": "650 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "7.79",
+          "price_now": "5.84",
           "expires": "2026-12-14"
         },
         {
@@ -1098,6 +1122,18 @@
           "stock": 1.0,
           "price_was": "3.95",
           "price_now": "2.96",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 531845,
+          "title": "AH Scharrel kipfiletblokjes saté",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "5.99",
+          "price_now": "4.49",
           "expires": "2026-12-14"
         },
         {
@@ -1244,18 +1280,6 @@
           "stock": 3.0,
           "price_was": "5.98",
           "price_now": "1.79",
-          "expires": "2026-12-14"
-        },
-        {
-          "product_id": 531828,
-          "title": "AH Scharrel kipfilet stukjes roerbak",
-          "brand": "AH",
-          "size": "500 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "8.49",
-          "price_now": "2.55",
           "expires": "2026-12-14"
         }
       ],
