@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-13T18:10:00+01:00",
-  "started_at": "2026-12-13T18:11:13.544951+01:00",
-  "completed_at": "2026-12-13T18:11:16.301367+01:00",
-  "delay_seconds": 73,
+  "scheduled_at": "2026-12-13T18:15:00+01:00",
+  "started_at": "2026-12-13T18:16:19.087650+01:00",
+  "completed_at": "2026-12-13T18:16:21.662881+01:00",
+  "delay_seconds": 79,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 105,
+      "total_items": 109,
       "meat_items": [
         {
           "product_id": 619343,
@@ -152,7 +152,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 112,
+      "total_items": 113,
       "meat_items": [
         {
           "product_id": 561333,
@@ -283,7 +283,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 160,
+      "total_items": 163,
       "meat_items": [
         {
           "product_id": 619347,
@@ -315,10 +315,10 @@
           "brand": "Cucina",
           "size": "ca. 400 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "12.48",
-          "price_now": "7.49",
+          "price_now": "3.74",
           "expires": "2026-12-13"
         },
         {
@@ -477,6 +477,18 @@
           "stock": 2.0,
           "price_was": "7.99",
           "price_now": "2.40",
+          "expires": "2026-12-13"
+        },
+        {
+          "product_id": 581558,
+          "title": "Cucina Spicy chicken wings",
+          "brand": "Cucina",
+          "size": "ca. 400 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "12.48",
+          "price_now": "3.74",
           "expires": "2026-12-13"
         }
       ],
@@ -700,20 +712,8 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 73,
+      "total_items": 75,
       "meat_items": [
-        {
-          "product_id": 103377,
-          "title": "AH Runder hamburger 4 stuks",
-          "brand": "AH",
-          "size": "400 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "4.69",
-          "price_now": "3.52",
-          "expires": "2026-12-13"
-        },
         {
           "product_id": 385506,
           "title": "AH Biologisch Gerookte kipfilet",
