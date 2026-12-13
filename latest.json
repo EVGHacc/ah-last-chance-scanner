@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-13T18:30:00+01:00",
-  "started_at": "2026-12-13T18:31:13.480748+01:00",
-  "completed_at": "2026-12-13T18:31:18.954399+01:00",
-  "delay_seconds": 73,
+  "scheduled_at": "2026-12-13T18:35:00+01:00",
+  "started_at": "2026-12-13T18:36:23.444260+01:00",
+  "completed_at": "2026-12-13T18:36:26.103128+01:00",
+  "delay_seconds": 83,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 111,
+      "total_items": 117,
       "meat_items": [
         {
           "product_id": 619343,
@@ -786,7 +786,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 80,
+      "total_items": 83,
       "meat_items": [
         {
           "product_id": 4004,
@@ -810,6 +810,18 @@
           "stock": 8.0,
           "price_was": "4.69",
           "price_now": "3.52",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 531853,
+          "title": "AH Kipgehakt gekruid",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.95",
+          "price_now": "2.96",
           "expires": "2026-12-14"
         },
         {
