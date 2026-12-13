@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-13T18:50:00+01:00",
-  "started_at": "2026-12-13T18:51:32.118578+01:00",
-  "completed_at": "2026-12-13T18:51:35.490700+01:00",
-  "delay_seconds": 92,
+  "scheduled_at": "2026-12-13T18:55:00+01:00",
+  "started_at": "2026-12-13T18:56:13.005864+01:00",
+  "completed_at": "2026-12-13T18:56:18.503996+01:00",
+  "delay_seconds": 73,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 126,
+      "total_items": 128,
       "meat_items": [
         {
           "product_id": 619343,
@@ -177,7 +177,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 108,
+      "total_items": 107,
       "meat_items": [
         {
           "product_id": 561333,
@@ -186,7 +186,7 @@
           "size": "500 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 31.0,
+          "stock": 30.0,
           "price_was": "4.59",
           "price_now": "0.69",
           "expires": "2026-12-13"
@@ -284,7 +284,7 @@
           "size": "500 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 31.0,
+          "stock": 30.0,
           "price_was": "4.59",
           "price_now": "0.69",
           "expires": "2026-12-13"
@@ -547,20 +547,8 @@
       "store_id": 4046,
       "store": "AH Clothildestraat",
       "fetched": true,
-      "total_items": 124,
+      "total_items": 123,
       "meat_items": [
-        {
-          "product_id": 607370,
-          "title": "AH Excellent Mini varkenshaas",
-          "brand": "AH Excellent",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-13"
-        },
         {
           "product_id": 446322,
           "title": "AH Excellent Mini cordon bleu",
@@ -756,18 +744,6 @@
       ],
       "meat70": [
         {
-          "product_id": 607370,
-          "title": "AH Excellent Mini varkenshaas",
-          "brand": "AH Excellent",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-13"
-        },
-        {
           "product_id": 446322,
           "title": "AH Excellent Mini cordon bleu",
           "brand": "AH Excellent",
@@ -786,7 +762,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 88,
+      "total_items": 92,
       "meat_items": [
         {
           "product_id": 4004,
@@ -813,6 +789,18 @@
           "expires": "2026-12-14"
         },
         {
+          "product_id": 628368,
+          "title": "AH Excellent Mini scharrel kipshoarma",
+          "brand": "AH Excellent",
+          "size": "180 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 4.0,
+          "price_was": "2.99",
+          "price_now": "1.79",
+          "expires": "2026-12-14"
+        },
+        {
           "product_id": 103377,
           "title": "AH Runder hamburger 4 stuks",
           "brand": "AH",
@@ -825,6 +813,18 @@
           "expires": "2026-12-14"
         },
         {
+          "product_id": 436754,
+          "title": "AH Biologisch Rundertartaar",
+          "brand": "AH Biologisch",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "4.99",
+          "price_now": "3.74",
+          "expires": "2026-12-14"
+        },
+        {
           "product_id": 436758,
           "title": "AH Biologisch Duitse biefstuk",
           "brand": "AH Biologisch",
@@ -834,6 +834,18 @@
           "stock": 2.0,
           "price_was": "5.49",
           "price_now": "4.12",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 607370,
+          "title": "AH Excellent Mini varkenshaas",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
           "expires": "2026-12-14"
         },
         {
