@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-13T18:45:00+01:00",
-  "started_at": "2026-12-13T18:46:13.007132+01:00",
-  "completed_at": "2026-12-13T18:46:15.947578+01:00",
-  "delay_seconds": 73,
+  "scheduled_at": "2026-12-13T18:50:00+01:00",
+  "started_at": "2026-12-13T18:51:32.118578+01:00",
+  "completed_at": "2026-12-13T18:51:35.490700+01:00",
+  "delay_seconds": 92,
   "late": false,
   "status": "OK",
   "stores": [
@@ -177,7 +177,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 110,
+      "total_items": 108,
       "meat_items": [
         {
           "product_id": 561333,
@@ -332,20 +332,8 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 160,
+      "total_items": 159,
       "meat_items": [
-        {
-          "product_id": 600463,
-          "title": "AH Biologisch Kipfiletreepjes",
-          "brand": "AH Biologisch",
-          "size": "250 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "7.99",
-          "price_now": "2.40",
-          "expires": "2026-12-13"
-        },
         {
           "product_id": 619347,
           "title": "AH Scharrel kipbraadworsten 2 stuks",
@@ -368,6 +356,18 @@
           "stock": 1.0,
           "price_was": "12.48",
           "price_now": "3.74",
+          "expires": "2026-12-13"
+        },
+        {
+          "product_id": 600463,
+          "title": "AH Biologisch Kipfiletreepjes",
+          "brand": "AH Biologisch",
+          "size": "250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "7.99",
+          "price_now": "2.40",
           "expires": "2026-12-13"
         },
         {
@@ -505,18 +505,6 @@
       ],
       "meat70": [
         {
-          "product_id": 600463,
-          "title": "AH Biologisch Kipfiletreepjes",
-          "brand": "AH Biologisch",
-          "size": "250 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "7.99",
-          "price_now": "2.40",
-          "expires": "2026-12-13"
-        },
-        {
           "product_id": 619347,
           "title": "AH Scharrel kipbraadworsten 2 stuks",
           "brand": "AH",
@@ -538,6 +526,18 @@
           "stock": 1.0,
           "price_was": "12.48",
           "price_now": "3.74",
+          "expires": "2026-12-13"
+        },
+        {
+          "product_id": 600463,
+          "title": "AH Biologisch Kipfiletreepjes",
+          "brand": "AH Biologisch",
+          "size": "250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "7.99",
+          "price_now": "2.40",
           "expires": "2026-12-13"
         }
       ],
@@ -786,7 +786,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 83,
+      "total_items": 88,
       "meat_items": [
         {
           "product_id": 4004,
@@ -801,6 +801,18 @@
           "expires": "2026-12-13"
         },
         {
+          "product_id": 483908,
+          "title": "AH Rundervink",
+          "brand": "AH",
+          "size": "4 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "5.98",
+          "price_now": "1.79",
+          "expires": "2026-12-14"
+        },
+        {
           "product_id": 103377,
           "title": "AH Runder hamburger 4 stuks",
           "brand": "AH",
@@ -810,6 +822,54 @@
           "stock": 8.0,
           "price_was": "4.69",
           "price_now": "3.52",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 436758,
+          "title": "AH Biologisch Duitse biefstuk",
+          "brand": "AH Biologisch",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "5.49",
+          "price_now": "4.12",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 199712,
+          "title": "AH Rundervink 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 212143,
+          "title": "AH Runderreepjes naturel",
+          "brand": "AH",
+          "size": "350 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "8.75",
+          "price_now": "6.56",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 436755,
+          "title": "AH Biologisch Rundervink",
+          "brand": "AH Biologisch",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.99",
+          "price_now": "3.74",
           "expires": "2026-12-14"
         },
         {
@@ -909,7 +969,20 @@
           "expires": "2026-12-17"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 483908,
+          "title": "AH Rundervink",
+          "brand": "AH",
+          "size": "4 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "5.98",
+          "price_now": "1.79",
+          "expires": "2026-12-14"
+        }
+      ],
       "error": ""
     }
   ],
