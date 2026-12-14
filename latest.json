@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-14T18:50:00+01:00",
-  "started_at": "2026-12-14T18:51:13.523505+01:00",
-  "completed_at": "2026-12-14T18:51:16.353371+01:00",
-  "delay_seconds": 73,
+  "scheduled_at": "2026-12-14T18:55:00+01:00",
+  "started_at": "2026-12-14T18:56:16.828532+01:00",
+  "completed_at": "2026-12-14T18:56:21.421155+01:00",
+  "delay_seconds": 76,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 74,
+      "total_items": 73,
       "meat_items": [
         {
           "product_id": 620800,
@@ -96,18 +96,6 @@
       "total_items": 139,
       "meat_items": [
         {
-          "product_id": 379459,
-          "title": "AH Excellent Mini scharrel kiphaasjes gemarineerd",
-          "brand": "AH Excellent",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 6.0,
-          "price_was": "4.39",
-          "price_now": "1.32",
-          "expires": "2026-12-14"
-        },
-        {
           "product_id": 619347,
           "title": "AH Scharrel kipbraadworsten 2 stuks",
           "brand": "AH",
@@ -117,6 +105,18 @@
           "stock": 5.0,
           "price_was": "1.99",
           "price_now": "0.60",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 379459,
+          "title": "AH Excellent Mini scharrel kiphaasjes gemarineerd",
+          "brand": "AH Excellent",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "4.39",
+          "price_now": "1.32",
           "expires": "2026-12-14"
         },
         {
@@ -326,18 +326,6 @@
       ],
       "meat70": [
         {
-          "product_id": 379459,
-          "title": "AH Excellent Mini scharrel kiphaasjes gemarineerd",
-          "brand": "AH Excellent",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 6.0,
-          "price_was": "4.39",
-          "price_now": "1.32",
-          "expires": "2026-12-14"
-        },
-        {
           "product_id": 619347,
           "title": "AH Scharrel kipbraadworsten 2 stuks",
           "brand": "AH",
@@ -347,6 +335,18 @@
           "stock": 5.0,
           "price_was": "1.99",
           "price_now": "0.60",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 379459,
+          "title": "AH Excellent Mini scharrel kiphaasjes gemarineerd",
+          "brand": "AH Excellent",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "4.39",
+          "price_now": "1.32",
           "expires": "2026-12-14"
         },
         {
@@ -891,7 +891,7 @@
           "size": "ca. 150 g",
           "category": "Vlees",
           "discount_pct": 40.0,
-          "stock": 3.0,
+          "stock": 2.0,
           "price_was": "3.99",
           "price_now": "2.39",
           "expires": "2026-12-14"
