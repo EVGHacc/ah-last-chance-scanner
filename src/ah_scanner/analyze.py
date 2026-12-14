@@ -181,9 +181,11 @@ def by_store(analysis: Analysis) -> list[dict]:
     days = complete_days(analysis)
     pool = _offers_on(analysis, days)
     rows = []
-    for store in sorted({o.store for o in pool}):
-        mine = [o for o in pool if o.store == store]
-        rows.append({"name": store, **_per_day(mine, days)})
+    # Groeperen op filiaalnummer, zodat een hernoemd filiaal één rij blijft; toon de nieuwste naam.
+    for store_id in sorted({o.store_id for o in pool}):
+        mine = [o for o in pool if o.store_id == store_id]
+        name = max(mine, key=lambda o: o.day).store
+        rows.append({"name": name, **_per_day(mine, days)})
     return sorted(rows, key=lambda r: (-r["suitable4_per_day"], -r["offers_per_day"], r["name"]))
 
 

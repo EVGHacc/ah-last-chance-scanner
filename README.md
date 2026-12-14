@@ -18,7 +18,7 @@ nieuwe treffers via Resend. `main` bevat alleen code; alle data staat op de bran
 | AH Blekersvaartweg | 1463 |
 | AH Zandvoortselaan | 1348 |
 | AH Casablancastraat | 1135 |
-| AH Clothildestraat | 4046 |
+| AH Schipholweg (Clothildestraat 551) | 4046 |
 | AH Westergracht | 8728 |
 
 ## Mail

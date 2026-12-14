@@ -8,7 +8,7 @@ STORES: tuple[tuple[int, str], ...] = (
     (1463, "AH Blekersvaartweg"),
     (1348, "AH Zandvoortselaan"),
     (1135, "AH Casablancastraat"),
-    (4046, "AH Clothildestraat"),
+    (4046, "AH Schipholweg"),  # Clothildestraat 551, hoek Schipholweg/Merovingenstraat
     (8728, "AH Westergracht"),
 )
 

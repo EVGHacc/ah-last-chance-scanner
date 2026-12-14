@@ -130,6 +130,15 @@ def test_per_filiaal_gesorteerd_op_vier_personen_en_weinig_dagen_vlag(tmp_path):
     assert rows[0]["reliable"] is False  # 1 dag < 4
 
 
+def test_per_filiaal_groepeert_op_nummer_en_toont_nieuwste_naam(tmp_path):
+    # Filiaal 4046 is hernoemd: oude scans hebben de oude naam, nieuwe scans de nieuwe.
+    full_day(tmp_path, "2026-11-16", {"19:00": [item(1)]}, 4046, "AH Clothildestraat")
+    full_day(tmp_path, "2026-11-17", {"19:00": [item(2)]}, 4046, "AH Schipholweg")
+    rows = analyze.by_store(analyze.build(tmp_path))
+    assert [r["name"] for r in rows] == ["AH Schipholweg"]  # één rij, niet gesplitst
+    assert rows[0]["offers"] == 2
+
+
 def test_per_weekdag_en_beste_combinaties_vereisen_minimaal_vier_dagen(tmp_path):
     monday = date(2026, 11, 2)  # maandag
     for week in range(4):
