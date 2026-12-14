@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-14T18:55:00+01:00",
-  "started_at": "2026-12-14T18:56:16.828532+01:00",
-  "completed_at": "2026-12-14T18:56:21.421155+01:00",
-  "delay_seconds": 76,
+  "scheduled_at": "2026-12-14T19:00:00+01:00",
+  "started_at": "2026-12-14T19:01:13.619628+01:00",
+  "completed_at": "2026-12-14T19:01:17.672212+01:00",
+  "delay_seconds": 73,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 73,
+      "total_items": 74,
       "meat_items": [
         {
           "product_id": 620800,
@@ -407,6 +407,18 @@
           "expires": "2026-12-14"
         },
         {
+          "product_id": 187605,
+          "title": "AH Schnitzel Hongaarse stijl 2 stuks",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-14"
+        },
+        {
           "product_id": 206907,
           "title": "AH Excellent Gourmschotel populair",
           "brand": "AH Excellent",
@@ -438,6 +450,18 @@
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 2.0,
+          "price_was": "5.99",
+          "price_now": "1.80",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 593392,
+          "title": "Marhaba Rundvlees gehakt",
+          "brand": "Marhaba",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
           "price_was": "5.99",
           "price_now": "1.80",
           "expires": "2026-12-14"
@@ -491,39 +515,15 @@
           "expires": "2026-12-14"
         },
         {
-          "product_id": 187605,
-          "title": "AH Schnitzel Hongaarse stijl 2 stuks",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
-          "expires": "2026-12-14"
-        },
-        {
-          "product_id": 593392,
-          "title": "Marhaba Rundvlees gehakt",
-          "brand": "Marhaba",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "5.99",
-          "price_now": "3.59",
-          "expires": "2026-12-14"
-        },
-        {
           "product_id": 477885,
           "title": "AH Scharrel kipflakes kebab",
           "brand": "AH",
           "size": "225 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "3.99",
-          "price_now": "2.39",
+          "price_now": "1.20",
           "expires": "2026-12-14"
         },
         {
@@ -532,10 +532,10 @@
           "brand": "AH",
           "size": "300 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "3.99",
-          "price_now": "2.39",
+          "price_now": "1.20",
           "expires": "2026-12-14"
         },
         {
@@ -544,10 +544,10 @@
           "brand": "AH Biologisch",
           "size": "2 stuks",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "4.78",
-          "price_now": "2.87",
+          "price_now": "1.43",
           "expires": "2026-12-14"
         },
         {
@@ -625,6 +625,18 @@
           "expires": "2026-12-14"
         },
         {
+          "product_id": 187605,
+          "title": "AH Schnitzel Hongaarse stijl 2 stuks",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-14"
+        },
+        {
           "product_id": 206907,
           "title": "AH Excellent Gourmschotel populair",
           "brand": "AH Excellent",
@@ -656,6 +668,18 @@
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 2.0,
+          "price_was": "5.99",
+          "price_now": "1.80",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 593392,
+          "title": "Marhaba Rundvlees gehakt",
+          "brand": "Marhaba",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
           "price_was": "5.99",
           "price_now": "1.80",
           "expires": "2026-12-14"
@@ -706,6 +730,42 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "2.10",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 477885,
+          "title": "AH Scharrel kipflakes kebab",
+          "brand": "AH",
+          "size": "225 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 531852,
+          "title": "AH Scharrel kipbraadworst 4 stuks",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 238929,
+          "title": "AH Biologisch Speklap",
+          "brand": "AH Biologisch",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.78",
+          "price_now": "1.43",
           "expires": "2026-12-14"
         }
       ],
@@ -870,7 +930,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 94,
+      "total_items": 95,
       "meat_items": [
         {
           "product_id": 470442,
@@ -966,6 +1026,18 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "4.19",
+          "expires": "2026-12-15"
+        },
+        {
+          "product_id": 589121,
+          "title": "AH Kipfiletreepjes",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "7.99",
+          "price_now": "5.99",
           "expires": "2026-12-15"
         },
         {
