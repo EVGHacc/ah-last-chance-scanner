@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-14T19:25:00+01:00",
-  "started_at": "2026-12-14T19:26:26.249903+01:00",
-  "completed_at": "2026-12-14T19:26:29.624453+01:00",
-  "delay_seconds": 86,
+  "scheduled_at": "2026-12-14T19:30:00+01:00",
+  "started_at": "2026-12-14T19:31:13.174709+01:00",
+  "completed_at": "2026-12-14T19:31:16.052301+01:00",
+  "delay_seconds": 73,
   "late": false,
   "status": "OK",
   "stores": [
@@ -156,6 +156,30 @@
           "expires": "2026-12-14"
         },
         {
+          "product_id": 533081,
+          "title": "AH Kipfilethaasjes",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "5.49",
+          "price_now": "1.65",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 517083,
+          "title": "AH Biologisch Scharrel kipgehakt",
+          "brand": "AH Biologisch",
+          "size": "250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "5.99",
+          "price_now": "1.80",
+          "expires": "2026-12-14"
+        },
+        {
           "product_id": 531852,
           "title": "AH Scharrel kipbraadworst 4 stuks",
           "brand": "AH",
@@ -165,30 +189,6 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "1.20",
-          "expires": "2026-12-14"
-        },
-        {
-          "product_id": 533081,
-          "title": "AH Kipfilethaasjes",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "5.49",
-          "price_now": "3.29",
-          "expires": "2026-12-14"
-        },
-        {
-          "product_id": 517083,
-          "title": "AH Biologisch Scharrel kipgehakt",
-          "brand": "AH Biologisch",
-          "size": "250 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "5.99",
-          "price_now": "3.59",
           "expires": "2026-12-14"
         },
         {
@@ -371,6 +371,30 @@
           "stock": 2.0,
           "price_was": "7.99",
           "price_now": "2.40",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 533081,
+          "title": "AH Kipfilethaasjes",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "5.49",
+          "price_now": "1.65",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 517083,
+          "title": "AH Biologisch Scharrel kipgehakt",
+          "brand": "AH Biologisch",
+          "size": "250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "5.99",
+          "price_now": "1.80",
           "expires": "2026-12-14"
         },
         {
@@ -894,7 +918,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 103,
+      "total_items": 105,
       "meat_items": [
         {
           "product_id": 470442,
@@ -967,6 +991,18 @@
           "price_was": "4.69",
           "price_now": "3.52",
           "expires": "2026-12-14"
+        },
+        {
+          "product_id": 622558,
+          "title": "AH Gehaktballetjes Indische stijl",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 5.0,
+          "price_was": "4.49",
+          "price_now": "2.69",
+          "expires": "2026-12-15"
         },
         {
           "product_id": 531858,
@@ -1093,6 +1129,18 @@
           "title": "AH Excellent Mini runder chipolataworstje",
           "brand": "AH Excellent",
           "size": "7 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.49",
+          "price_now": "2.62",
+          "expires": "2026-12-15"
+        },
+        {
+          "product_id": 199777,
+          "title": "AH Catalaanse braadworst",
+          "brand": "AH",
+          "size": "6 stuks",
           "category": "Vlees",
           "discount_pct": 25.0,
           "stock": 1.0,
