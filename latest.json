@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-14T20:00:00+01:00",
-  "started_at": "2026-12-14T20:01:20.701143+01:00",
-  "completed_at": "2026-12-14T20:01:24.266225+01:00",
-  "delay_seconds": 80,
+  "scheduled_at": "2026-12-14T20:05:00+01:00",
+  "started_at": "2026-12-14T20:06:13.167219+01:00",
+  "completed_at": "2026-12-14T20:06:16.374958+01:00",
+  "delay_seconds": 73,
   "late": false,
   "status": "OK",
   "stores": [
@@ -858,7 +858,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 145,
+      "total_items": 153,
       "meat_items": [
         {
           "product_id": 470442,
@@ -1029,18 +1029,6 @@
           "expires": "2026-12-15"
         },
         {
-          "product_id": 619323,
-          "title": "AH Burger spicy 2 stuks",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "3.99",
-          "price_now": "2.24",
-          "expires": "2026-12-15"
-        },
-        {
           "product_id": 620805,
           "title": "AH Ovenschotel sticky bites sweet garlic",
           "brand": "AH",
@@ -1050,6 +1038,18 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "5.24",
+          "expires": "2026-12-15"
+        },
+        {
+          "product_id": 619323,
+          "title": "AH Burger spicy 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "2.24",
           "expires": "2026-12-15"
         },
         {
