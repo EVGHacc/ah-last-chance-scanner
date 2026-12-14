@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-14T21:20:00+01:00",
-  "started_at": "2026-12-14T21:21:29.010671+01:00",
-  "completed_at": "2026-12-14T21:21:33.510880+01:00",
-  "delay_seconds": 89,
+  "scheduled_at": "2026-12-14T21:25:00+01:00",
+  "started_at": "2026-12-14T21:26:15.514836+01:00",
+  "completed_at": "2026-12-14T21:26:19.200210+01:00",
+  "delay_seconds": 75,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,20 +10,8 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 140,
+      "total_items": 134,
       "meat_items": [
-        {
-          "product_id": 425152,
-          "title": "AH Excellent Mini runder chipolataworstje",
-          "brand": "AH Excellent",
-          "size": "7 stuks",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "3.49",
-          "price_now": "1.05",
-          "expires": "2026-12-14"
-        },
         {
           "product_id": 619325,
           "title": "AH Rundergehakt Italiaanse stijl",
@@ -157,20 +145,7 @@
           "expires": "2026-12-17"
         }
       ],
-      "meat70": [
-        {
-          "product_id": 425152,
-          "title": "AH Excellent Mini runder chipolataworstje",
-          "brand": "AH Excellent",
-          "size": "7 stuks",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "3.49",
-          "price_now": "1.05",
-          "expires": "2026-12-14"
-        }
-      ],
+      "meat70": [],
       "error": ""
     },
     {
@@ -416,7 +391,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 189,
+      "total_items": 188,
       "meat_items": [
         {
           "product_id": 470442,
