@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-14T19:05:00+01:00",
-  "started_at": "2026-12-14T19:06:20.933158+01:00",
-  "completed_at": "2026-12-14T19:06:23.718967+01:00",
-  "delay_seconds": 80,
+  "scheduled_at": "2026-12-14T19:10:00+01:00",
+  "started_at": "2026-12-14T19:11:33.967457+01:00",
+  "completed_at": "2026-12-14T19:11:37.387390+01:00",
+  "delay_seconds": 93,
   "late": false,
   "status": "OK",
   "stores": [
@@ -966,7 +966,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 96,
+      "total_items": 95,
       "meat_items": [
         {
           "product_id": 470442,
@@ -1035,7 +1035,7 @@
           "size": "400 g",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 3.0,
+          "stock": 2.0,
           "price_was": "4.69",
           "price_now": "3.52",
           "expires": "2026-12-14"
@@ -1062,6 +1062,18 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "4.19",
+          "expires": "2026-12-15"
+        },
+        {
+          "product_id": 620805,
+          "title": "AH Ovenschotel sticky bites sweet garlic",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "5.24",
           "expires": "2026-12-15"
         },
         {
