@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-14T18:40:00+01:00",
-  "started_at": "2026-12-14T18:41:18.632674+01:00",
-  "completed_at": "2026-12-14T18:41:21.713733+01:00",
-  "delay_seconds": 78,
+  "scheduled_at": "2026-12-14T18:45:00+01:00",
+  "started_at": "2026-12-14T18:46:16.676688+01:00",
+  "completed_at": "2026-12-14T18:46:21.003646+01:00",
+  "delay_seconds": 76,
   "late": false,
   "status": "OK",
   "stores": [
@@ -93,7 +93,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 142,
+      "total_items": 140,
       "meat_items": [
         {
           "product_id": 379459,
@@ -222,7 +222,7 @@
           "size": "120 g",
           "category": "Vlees",
           "discount_pct": 40.0,
-          "stock": 4.0,
+          "stock": 3.0,
           "price_was": "3.69",
           "price_now": "2.21",
           "expires": "2026-12-15"
@@ -392,7 +392,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 169,
+      "total_items": 168,
       "meat_items": [
         {
           "product_id": 607370,
@@ -536,18 +536,6 @@
           "stock": 1.0,
           "price_was": "5.99",
           "price_now": "3.59",
-          "expires": "2026-12-14"
-        },
-        {
-          "product_id": 474380,
-          "title": "AH Gehaktbal met ui en jus",
-          "brand": "AH",
-          "size": "262 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "4.49",
-          "price_now": "2.69",
           "expires": "2026-12-14"
         },
         {
@@ -906,7 +894,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 90,
+      "total_items": 95,
       "meat_items": [
         {
           "product_id": 470442,
@@ -979,6 +967,30 @@
           "price_was": "4.69",
           "price_now": "3.52",
           "expires": "2026-12-14"
+        },
+        {
+          "product_id": 510278,
+          "title": "AH Excellent Mini pangasiusreepjes",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 2.0,
+          "price_was": "2.99",
+          "price_now": "1.79",
+          "expires": "2026-12-15"
+        },
+        {
+          "product_id": 59703,
+          "title": "AH Excellent Vis gourmetschotel",
+          "brand": "AH Excellent",
+          "size": "ca. 320 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "4.19",
+          "expires": "2026-12-15"
         },
         {
           "product_id": 385506,
