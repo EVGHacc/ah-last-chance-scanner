@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-14T17:30:00+01:00",
-  "started_at": "2026-12-14T17:31:15.095468+01:00",
-  "completed_at": "2026-12-14T17:31:17.907971+01:00",
-  "delay_seconds": 75,
+  "scheduled_at": "2026-12-14T17:35:00+01:00",
+  "started_at": "2026-12-14T17:36:18.107446+01:00",
+  "completed_at": "2026-12-14T17:36:21.142138+01:00",
+  "delay_seconds": 78,
   "late": false,
   "status": "OK",
   "stores": [
@@ -281,7 +281,7 @@
           "size": "500 g",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 4.0,
+          "stock": 3.0,
           "price_was": "4.59",
           "price_now": "3.44",
           "expires": "2026-12-15"
@@ -653,8 +653,20 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 136,
+      "total_items": 134,
       "meat_items": [
+        {
+          "product_id": 531864,
+          "title": "AH Scharrel kipfilet plakjes gerookt",
+          "brand": "AH",
+          "size": "ca. 155 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.69",
+          "price_now": "1.11",
+          "expires": "2026-12-14"
+        },
         {
           "product_id": 165535,
           "title": "AH Scharrel kipfilet gerookt",
@@ -665,18 +677,6 @@
           "stock": 4.0,
           "price_was": "2.88",
           "price_now": "1.73",
-          "expires": "2026-12-14"
-        },
-        {
-          "product_id": 531864,
-          "title": "AH Scharrel kipfilet plakjes gerookt",
-          "brand": "AH",
-          "size": "ca. 155 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "3.69",
-          "price_now": "2.21",
           "expires": "2026-12-14"
         },
         {
@@ -764,30 +764,6 @@
           "expires": "2026-12-15"
         },
         {
-          "product_id": 619335,
-          "title": "AH Scharrel sticky chicken teriyaki",
-          "brand": "AH",
-          "size": "ca. 370 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "3.29",
-          "price_now": "2.47",
-          "expires": "2026-12-15"
-        },
-        {
-          "product_id": 619336,
-          "title": "AH Scharrel sticky chicken sweet en spicy",
-          "brand": "AH",
-          "size": "ca. 370 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "3.29",
-          "price_now": "2.47",
-          "expires": "2026-12-15"
-        },
-        {
           "product_id": 626381,
           "title": "AH Scharrel kipdijfilet",
           "brand": "AH",
@@ -824,14 +800,27 @@
           "expires": "2026-12-17"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 531864,
+          "title": "AH Scharrel kipfilet plakjes gerookt",
+          "brand": "AH",
+          "size": "ca. 155 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.69",
+          "price_now": "1.11",
+          "expires": "2026-12-14"
+        }
+      ],
       "error": ""
     },
     {
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 94,
+      "total_items": 91,
       "meat_items": [
         {
           "product_id": 470442,
