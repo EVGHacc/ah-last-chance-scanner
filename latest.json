@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-14T18:10:00+01:00",
-  "started_at": "2026-12-14T18:11:17.457070+01:00",
-  "completed_at": "2026-12-14T18:11:20.128481+01:00",
-  "delay_seconds": 77,
+  "scheduled_at": "2026-12-14T18:15:00+01:00",
+  "started_at": "2026-12-14T18:16:10.811911+01:00",
+  "completed_at": "2026-12-14T18:16:13.747001+01:00",
+  "delay_seconds": 70,
   "late": false,
   "status": "OK",
   "stores": [
@@ -80,7 +80,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 148,
+      "total_items": 146,
       "meat_items": [
         {
           "product_id": 620800,
@@ -119,18 +119,6 @@
           "expires": "2026-12-14"
         },
         {
-          "product_id": 533081,
-          "title": "AH Kipfilethaasjes",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 3.0,
-          "price_was": "5.49",
-          "price_now": "3.29",
-          "expires": "2026-12-14"
-        },
-        {
           "product_id": 219828,
           "title": "AH Biologisch Kipfiletblokjes",
           "brand": "AH Biologisch",
@@ -140,6 +128,18 @@
           "stock": 2.0,
           "price_was": "7.99",
           "price_now": "4.79",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 533081,
+          "title": "AH Kipfilethaasjes",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 2.0,
+          "price_was": "5.49",
+          "price_now": "3.29",
           "expires": "2026-12-14"
         },
         {
@@ -355,8 +355,32 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 165,
+      "total_items": 164,
       "meat_items": [
+        {
+          "product_id": 607370,
+          "title": "AH Excellent Mini varkenshaas",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 470442,
+          "title": "AH Excellent Mini ultimate burger",
+          "brand": "AH Excellent",
+          "size": "6 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "4.49",
+          "price_now": "1.35",
+          "expires": "2026-12-14"
+        },
         {
           "product_id": 165535,
           "title": "AH Scharrel kipfilet gerookt",
@@ -367,6 +391,18 @@
           "stock": 2.0,
           "price_was": "2.88",
           "price_now": "0.86",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 206907,
+          "title": "AH Excellent Gourmschotel populair",
+          "brand": "AH Excellent",
+          "size": "750 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "8.99",
+          "price_now": "2.70",
           "expires": "2026-12-14"
         },
         {
@@ -382,27 +418,63 @@
           "expires": "2026-12-14"
         },
         {
-          "product_id": 607370,
-          "title": "AH Excellent Mini varkenshaas",
-          "brand": "AH Excellent",
-          "size": "ca. 150 g",
+          "product_id": 517083,
+          "title": "AH Biologisch Scharrel kipgehakt",
+          "brand": "AH Biologisch",
+          "size": "250 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 4.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "5.99",
+          "price_now": "1.80",
           "expires": "2026-12-14"
         },
         {
-          "product_id": 470442,
-          "title": "AH Excellent Mini ultimate burger",
+          "product_id": 602024,
+          "title": "AH Excellent Mini diamanthaas",
           "brand": "AH Excellent",
-          "size": "6 stuks",
+          "size": "ca. 150 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 4.0,
-          "price_was": "4.49",
-          "price_now": "2.69",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 612920,
+          "title": "Wahid Adana kebab",
+          "brand": "Wahid",
+          "size": "240 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.69",
+          "price_now": "1.71",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 620800,
+          "title": "AH Ovenschotel gehaktballetjes tomatensaus",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 620807,
+          "title": "AH Ovenschotel varkenshaas mozzarella",
+          "brand": "AH",
+          "size": "270 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
           "expires": "2026-12-14"
         },
         {
@@ -418,30 +490,6 @@
           "expires": "2026-12-14"
         },
         {
-          "product_id": 206907,
-          "title": "AH Excellent Gourmschotel populair",
-          "brand": "AH Excellent",
-          "size": "750 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "8.99",
-          "price_now": "5.39",
-          "expires": "2026-12-14"
-        },
-        {
-          "product_id": 517083,
-          "title": "AH Biologisch Scharrel kipgehakt",
-          "brand": "AH Biologisch",
-          "size": "250 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "5.99",
-          "price_now": "3.59",
-          "expires": "2026-12-14"
-        },
-        {
           "product_id": 593392,
           "title": "Marhaba Rundvlees gehakt",
           "brand": "Marhaba",
@@ -451,54 +499,6 @@
           "stock": 1.0,
           "price_was": "5.99",
           "price_now": "3.59",
-          "expires": "2026-12-14"
-        },
-        {
-          "product_id": 602024,
-          "title": "AH Excellent Mini diamanthaas",
-          "brand": "AH Excellent",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "4.19",
-          "expires": "2026-12-14"
-        },
-        {
-          "product_id": 612920,
-          "title": "Wahid Adana kebab",
-          "brand": "Wahid",
-          "size": "240 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "5.69",
-          "price_now": "3.41",
-          "expires": "2026-12-14"
-        },
-        {
-          "product_id": 620800,
-          "title": "AH Ovenschotel gehaktballetjes tomatensaus",
-          "brand": "AH",
-          "size": "400 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "4.19",
-          "expires": "2026-12-14"
-        },
-        {
-          "product_id": 620807,
-          "title": "AH Ovenschotel varkenshaas mozzarella",
-          "brand": "AH",
-          "size": "270 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "4.19",
           "expires": "2026-12-14"
         },
         {
@@ -588,6 +588,30 @@
       ],
       "meat70": [
         {
+          "product_id": 607370,
+          "title": "AH Excellent Mini varkenshaas",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 470442,
+          "title": "AH Excellent Mini ultimate burger",
+          "brand": "AH Excellent",
+          "size": "6 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "4.49",
+          "price_now": "1.35",
+          "expires": "2026-12-14"
+        },
+        {
           "product_id": 165535,
           "title": "AH Scharrel kipfilet gerookt",
           "brand": "AH",
@@ -597,6 +621,18 @@
           "stock": 2.0,
           "price_was": "2.88",
           "price_now": "0.86",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 206907,
+          "title": "AH Excellent Gourmschotel populair",
+          "brand": "AH Excellent",
+          "size": "750 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "8.99",
+          "price_now": "2.70",
           "expires": "2026-12-14"
         },
         {
@@ -610,6 +646,66 @@
           "price_was": "4.72",
           "price_now": "1.42",
           "expires": "2026-12-14"
+        },
+        {
+          "product_id": 517083,
+          "title": "AH Biologisch Scharrel kipgehakt",
+          "brand": "AH Biologisch",
+          "size": "250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "5.99",
+          "price_now": "1.80",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 602024,
+          "title": "AH Excellent Mini diamanthaas",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 612920,
+          "title": "Wahid Adana kebab",
+          "brand": "Wahid",
+          "size": "240 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.69",
+          "price_now": "1.71",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 620800,
+          "title": "AH Ovenschotel gehaktballetjes tomatensaus",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-14"
+        },
+        {
+          "product_id": 620807,
+          "title": "AH Ovenschotel varkenshaas mozzarella",
+          "brand": "AH",
+          "size": "270 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-14"
         }
       ],
       "error": ""
@@ -618,7 +714,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 130,
+      "total_items": 129,
       "meat_items": [
         {
           "product_id": 531864,
