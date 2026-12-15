@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-15T19:30:00+01:00",
-  "started_at": "2026-12-15T19:31:15.123342+01:00",
-  "completed_at": "2026-12-15T19:31:17.225363+01:00",
-  "delay_seconds": 75,
+  "scheduled_at": "2026-12-15T19:35:00+01:00",
+  "started_at": "2026-12-15T19:36:14.341674+01:00",
+  "completed_at": "2026-12-15T19:36:16.690889+01:00",
+  "delay_seconds": 74,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 107,
+      "total_items": 111,
       "meat_items": [
         {
           "product_id": 619325,
@@ -97,6 +97,18 @@
           "expires": "2026-12-16"
         },
         {
+          "product_id": 187586,
+          "title": "AH Chipolata worstjes 8 stuks",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "5.19",
+          "price_now": "3.89",
+          "expires": "2026-12-16"
+        },
+        {
           "product_id": 531864,
           "title": "AH Scharrel kipfilet plakjes gerookt",
           "brand": "AH",
@@ -106,6 +118,42 @@
           "stock": 2.0,
           "price_was": "3.69",
           "price_now": "2.77",
+          "expires": "2026-12-16"
+        },
+        {
+          "product_id": 4044,
+          "title": "AH Varkenshaas",
+          "brand": "AH",
+          "size": "per stuk",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
+          "expires": "2026-12-16"
+        },
+        {
+          "product_id": 418194,
+          "title": "AH Ovenschotel beenham naturel",
+          "brand": "AH",
+          "size": "ca. 550 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "7.99",
+          "price_now": "5.09",
+          "expires": "2026-12-16"
+        },
+        {
+          "product_id": 199711,
+          "title": "AH Verse worst",
+          "brand": "AH",
+          "size": "per stuk",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.39",
+          "price_now": "2.54",
           "expires": "2026-12-16"
         },
         {
@@ -213,7 +261,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 127,
+      "total_items": 124,
       "meat_items": [
         {
           "product_id": 436917,
@@ -595,7 +643,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 129,
+      "total_items": 128,
       "meat_items": [
         {
           "product_id": 513753,
@@ -882,7 +930,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 100,
+      "total_items": 99,
       "meat_items": [
         {
           "product_id": 446322,
