@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-15T17:30:00+01:00",
-  "started_at": "2026-12-15T17:31:35.995718+01:00",
-  "completed_at": "2026-12-15T17:31:39.303862+01:00",
-  "delay_seconds": 95,
+  "scheduled_at": "2026-12-15T17:35:00+01:00",
+  "started_at": "2026-12-15T17:36:29.259821+01:00",
+  "completed_at": "2026-12-15T17:36:32.545678+01:00",
+  "delay_seconds": 89,
   "late": false,
   "status": "OK",
   "stores": [
@@ -140,7 +140,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 146,
+      "total_items": 145,
       "meat_items": [
         {
           "product_id": 436917,
@@ -318,7 +318,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 156,
+      "total_items": 155,
       "meat_items": [
         {
           "product_id": 619325,
@@ -734,7 +734,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 72,
+      "total_items": 70,
       "meat_items": [
         {
           "product_id": 531858,
@@ -749,18 +749,6 @@
           "expires": "2026-12-15"
         },
         {
-          "product_id": 446322,
-          "title": "AH Excellent Mini cordon bleu",
-          "brand": "AH Excellent",
-          "size": "6 stuks",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 3.0,
-          "price_was": "3.29",
-          "price_now": "1.97",
-          "expires": "2026-12-15"
-        },
-        {
           "product_id": 622558,
           "title": "AH Gehaktballetjes Indische stijl",
           "brand": "AH",
@@ -770,6 +758,18 @@
           "stock": 3.0,
           "price_was": "4.49",
           "price_now": "2.69",
+          "expires": "2026-12-15"
+        },
+        {
+          "product_id": 446322,
+          "title": "AH Excellent Mini cordon bleu",
+          "brand": "AH Excellent",
+          "size": "6 stuks",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 2.0,
+          "price_was": "3.29",
+          "price_now": "1.97",
           "expires": "2026-12-15"
         },
         {
