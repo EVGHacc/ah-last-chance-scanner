@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-15T19:35:00+01:00",
-  "started_at": "2026-12-15T19:36:14.341674+01:00",
-  "completed_at": "2026-12-15T19:36:16.690889+01:00",
-  "delay_seconds": 74,
+  "scheduled_at": "2026-12-15T19:40:00+01:00",
+  "started_at": "2026-12-15T19:41:20.895747+01:00",
+  "completed_at": "2026-12-15T19:41:23.547715+01:00",
+  "delay_seconds": 80,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 111,
+      "total_items": 114,
       "meat_items": [
         {
           "product_id": 619325,
@@ -97,6 +97,18 @@
           "expires": "2026-12-16"
         },
         {
+          "product_id": 620799,
+          "title": "AH Ovenschotel gehaktballetjes satesaus",
+          "brand": "AH",
+          "size": "375 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "4.19",
+          "expires": "2026-12-16"
+        },
+        {
           "product_id": 187586,
           "title": "AH Chipolata worstjes 8 stuks",
           "brand": "AH",
@@ -130,6 +142,18 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.99",
+          "expires": "2026-12-16"
+        },
+        {
+          "product_id": 619336,
+          "title": "AH Scharrel sticky chicken sweet en spicy",
+          "brand": "AH",
+          "size": "ca. 370 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.29",
+          "price_now": "2.47",
           "expires": "2026-12-16"
         },
         {
@@ -261,7 +285,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 124,
+      "total_items": 123,
       "meat_items": [
         {
           "product_id": 436917,
@@ -930,7 +954,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 99,
+      "total_items": 97,
       "meat_items": [
         {
           "product_id": 446322,
