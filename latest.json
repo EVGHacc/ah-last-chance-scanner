@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-15T18:25:00+01:00",
-  "started_at": "2026-12-15T18:26:12.905424+01:00",
-  "completed_at": "2026-12-15T18:26:15.915744+01:00",
-  "delay_seconds": 72,
+  "scheduled_at": "2026-12-15T18:30:00+01:00",
+  "started_at": "2026-12-15T18:31:28.865718+01:00",
+  "completed_at": "2026-12-15T18:31:32.545225+01:00",
+  "delay_seconds": 88,
   "late": false,
   "status": "OK",
   "stores": [
@@ -177,7 +177,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 139,
+      "total_items": 138,
       "meat_items": [
         {
           "product_id": 436917,
@@ -368,7 +368,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 150,
+      "total_items": 151,
       "meat_items": [
         {
           "product_id": 619325,
@@ -523,7 +523,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 137,
+      "total_items": 135,
       "meat_items": [
         {
           "product_id": 589120,
@@ -574,18 +574,6 @@
           "expires": "2026-12-15"
         },
         {
-          "product_id": 619325,
-          "title": "AH Rundergehakt Italiaanse stijl",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "4.99",
-          "price_now": "2.99",
-          "expires": "2026-12-15"
-        },
-        {
           "product_id": 626381,
           "title": "AH Scharrel kipdijfilet",
           "brand": "AH",
@@ -622,30 +610,6 @@
           "expires": "2026-12-16"
         },
         {
-          "product_id": 4046,
-          "title": "AH Filetlap 2 stuks",
-          "brand": "AH",
-          "size": "2 stuks",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "3.49",
-          "price_now": "2.62",
-          "expires": "2026-12-16"
-        },
-        {
-          "product_id": 199713,
-          "title": "AH Slavink",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "2.39",
-          "price_now": "1.79",
-          "expires": "2026-12-16"
-        },
-        {
           "product_id": 533083,
           "title": "AH Scharrel kipfilet 2 stuks",
           "brand": "AH",
@@ -658,6 +622,18 @@
           "expires": "2026-12-16"
         },
         {
+          "product_id": 4046,
+          "title": "AH Filetlap 2 stuks",
+          "brand": "AH",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.49",
+          "price_now": "2.62",
+          "expires": "2026-12-16"
+        },
+        {
           "product_id": 619336,
           "title": "AH Scharrel sticky chicken sweet en spicy",
           "brand": "AH",
@@ -667,18 +643,6 @@
           "stock": 1.0,
           "price_was": "3.29",
           "price_now": "2.47",
-          "expires": "2026-12-16"
-        },
-        {
-          "product_id": 619311,
-          "title": "AH Stoofvlees",
-          "brand": "AH",
-          "size": "ca. 500 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "9.99",
-          "price_now": "7.49",
           "expires": "2026-12-16"
         },
         {
@@ -703,6 +667,18 @@
           "stock": 1.0,
           "price_was": "2.99",
           "price_now": "2.24",
+          "expires": "2026-12-16"
+        },
+        {
+          "product_id": 199713,
+          "title": "AH Slavink",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "2.39",
+          "price_now": "1.79",
           "expires": "2026-12-16"
         },
         {
@@ -773,7 +749,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 83,
+      "total_items": 88,
       "meat_items": [
         {
           "product_id": 622558,
