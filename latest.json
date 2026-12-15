@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-15T18:50:00+01:00",
-  "started_at": "2026-12-15T18:51:20.110826+01:00",
-  "completed_at": "2026-12-15T18:51:22.765322+01:00",
-  "delay_seconds": 80,
+  "scheduled_at": "2026-12-15T18:55:00+01:00",
+  "started_at": "2026-12-15T18:56:30.639224+01:00",
+  "completed_at": "2026-12-15T18:56:33.554352+01:00",
+  "delay_seconds": 90,
   "late": false,
   "status": "OK",
   "stores": [
@@ -177,7 +177,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 131,
+      "total_items": 129,
       "meat_items": [
         {
           "product_id": 436917,
@@ -252,18 +252,6 @@
           "expires": "2026-12-16"
         },
         {
-          "product_id": 238946,
-          "title": "AH Rundersoepballetjes",
-          "brand": "AH",
-          "size": "ca. 250 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "3.39",
-          "price_now": "2.54",
-          "expires": "2026-12-16"
-        },
-        {
           "product_id": 454769,
           "title": "AH Scharrel kipreepjes Italiaans gebraden",
           "brand": "AH",
@@ -285,6 +273,18 @@
           "stock": 1.0,
           "price_was": "3.79",
           "price_now": "2.84",
+          "expires": "2026-12-16"
+        },
+        {
+          "product_id": 238946,
+          "title": "AH Rundersoepballetjes",
+          "brand": "AH",
+          "size": "ca. 250 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.39",
+          "price_now": "2.54",
           "expires": "2026-12-16"
         },
         {
@@ -701,7 +701,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 95,
+      "total_items": 97,
       "meat_items": [
         {
           "product_id": 622558,
