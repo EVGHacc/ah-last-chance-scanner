@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-16T17:30:00+01:00",
-  "started_at": "2026-12-16T17:31:16.766191+01:00",
-  "completed_at": "2026-12-16T17:31:19.608054+01:00",
-  "delay_seconds": 76,
+  "scheduled_at": "2026-12-16T17:35:00+01:00",
+  "started_at": "2026-12-16T17:36:14.735711+01:00",
+  "completed_at": "2026-12-16T17:36:18.556393+01:00",
+  "delay_seconds": 74,
   "late": false,
   "status": "OK",
   "stores": [
@@ -97,18 +97,6 @@
           "expires": "2026-12-19"
         },
         {
-          "product_id": 531850,
-          "title": "AH Scharrel kipfiletblokjes Thais",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "5.99",
-          "price_now": "4.49",
-          "expires": "2026-12-20"
-        },
-        {
           "product_id": 199389,
           "title": "Streeckgenoten Runderzuurvlees",
           "brand": "Streeckgenoten",
@@ -130,6 +118,18 @@
           "stock": 1.0,
           "price_was": "6.49",
           "price_now": "4.87",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 531850,
+          "title": "AH Scharrel kipfiletblokjes Thais",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "5.99",
+          "price_now": "4.49",
           "expires": "2026-12-20"
         }
       ],
@@ -474,7 +474,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 178,
+      "total_items": 176,
       "meat_items": [
         {
           "product_id": 470442,
@@ -691,6 +691,18 @@
       "total_items": 91,
       "meat_items": [
         {
+          "product_id": 385506,
+          "title": "AH Biologisch Gerookte kipfilet",
+          "brand": "AH Biologisch",
+          "size": "ca. 125 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "4.72",
+          "price_now": "1.42",
+          "expires": "2026-12-16"
+        },
+        {
           "product_id": 379459,
           "title": "AH Excellent Mini scharrel kiphaasjes gemarineerd",
           "brand": "AH Excellent",
@@ -700,18 +712,6 @@
           "stock": 5.0,
           "price_was": "4.39",
           "price_now": "2.63",
-          "expires": "2026-12-16"
-        },
-        {
-          "product_id": 385506,
-          "title": "AH Biologisch Gerookte kipfilet",
-          "brand": "AH Biologisch",
-          "size": "ca. 125 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 4.0,
-          "price_was": "4.72",
-          "price_now": "2.83",
           "expires": "2026-12-16"
         },
         {
@@ -835,7 +835,20 @@
           "expires": "2026-12-17"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 385506,
+          "title": "AH Biologisch Gerookte kipfilet",
+          "brand": "AH Biologisch",
+          "size": "ca. 125 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "4.72",
+          "price_now": "1.42",
+          "expires": "2026-12-16"
+        }
+      ],
       "error": ""
     }
   ],
