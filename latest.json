@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-16T20:20:00+01:00",
-  "started_at": "2026-12-16T20:21:11.205115+01:00",
-  "completed_at": "2026-12-16T20:21:15.007602+01:00",
-  "delay_seconds": 71,
+  "scheduled_at": "2026-12-16T20:25:00+01:00",
+  "started_at": "2026-12-16T20:26:12.662790+01:00",
+  "completed_at": "2026-12-16T20:26:36.655505+01:00",
+  "delay_seconds": 72,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 151,
+      "total_items": 157,
       "meat_items": [
         {
           "product_id": 385506,
@@ -332,7 +332,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 152,
+      "total_items": 151,
       "meat_items": [
         {
           "product_id": 446322,
@@ -393,18 +393,6 @@
           "price_was": "3.69",
           "price_now": "1.11",
           "expires": "2026-12-16"
-        },
-        {
-          "product_id": 454769,
-          "title": "AH Scharrel kipreepjes Italiaans gebraden",
-          "brand": "AH",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "2.99",
-          "expires": "2026-12-19"
         }
       ],
       "meat70": [
@@ -738,7 +726,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 138,
+      "total_items": 141,
       "meat_items": [
         {
           "product_id": 379459,
@@ -882,6 +870,18 @@
           "stock": 1.0,
           "price_was": "3.59",
           "price_now": "2.15",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 594926,
+          "title": "AH Rundergehakt minder vet",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
           "expires": "2026-12-17"
         },
         {
