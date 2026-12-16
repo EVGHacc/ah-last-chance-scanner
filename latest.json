@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-16T20:25:00+01:00",
-  "started_at": "2026-12-16T20:26:12.662790+01:00",
-  "completed_at": "2026-12-16T20:26:36.655505+01:00",
-  "delay_seconds": 72,
+  "scheduled_at": "2026-12-16T20:30:00+01:00",
+  "started_at": "2026-12-16T20:31:16.670513+01:00",
+  "completed_at": "2026-12-16T20:31:20.202129+01:00",
+  "delay_seconds": 76,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 157,
+      "total_items": 168,
       "meat_items": [
         {
           "product_id": 385506,
@@ -726,7 +726,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 141,
+      "total_items": 142,
       "meat_items": [
         {
           "product_id": 379459,
@@ -882,6 +882,42 @@
           "stock": 2.0,
           "price_was": "3.99",
           "price_now": "2.99",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 192050,
+          "title": "AH Greenfields Rundergehakt",
+          "brand": "AH Greenfields",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "5.99",
+          "price_now": "4.49",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 619324,
+          "title": "AH Burger smokey 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "2.24",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 561333,
+          "title": "AH Gemengd gehakt",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.59",
+          "price_now": "3.44",
           "expires": "2026-12-17"
         },
         {
