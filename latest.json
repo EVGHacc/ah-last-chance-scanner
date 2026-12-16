@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-16T19:25:00+01:00",
-  "started_at": "2026-12-16T19:26:13.607712+01:00",
-  "completed_at": "2026-12-16T19:26:16.740369+01:00",
-  "delay_seconds": 73,
+  "scheduled_at": "2026-12-16T19:30:00+01:00",
+  "started_at": "2026-12-16T19:31:51.631929+01:00",
+  "completed_at": "2026-12-16T19:31:55.861590+01:00",
+  "delay_seconds": 111,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 86,
+      "total_items": 93,
       "meat_items": [
         {
           "product_id": 385506,
@@ -168,6 +168,18 @@
           "expires": "2026-12-16"
         },
         {
+          "product_id": 165537,
+          "title": "AH Scharrel kippenpoten 2 stuks",
+          "brand": "AH",
+          "size": "ca. 660 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.69",
+          "price_now": "1.27",
+          "expires": "2026-12-16"
+        },
+        {
           "product_id": 477571,
           "title": "AH Scharrel gebraden kipfilet caesar",
           "brand": "AH",
@@ -177,18 +189,6 @@
           "stock": 1.0,
           "price_was": "3.79",
           "price_now": "1.14",
-          "expires": "2026-12-16"
-        },
-        {
-          "product_id": 165537,
-          "title": "AH Scharrel kippenpoten 2 stuks",
-          "brand": "AH",
-          "size": "ca. 660 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "4.69",
-          "price_now": "2.53",
           "expires": "2026-12-16"
         },
         {
@@ -287,6 +287,18 @@
           "stock": 3.0,
           "price_was": "3.79",
           "price_now": "1.14",
+          "expires": "2026-12-16"
+        },
+        {
+          "product_id": 165537,
+          "title": "AH Scharrel kippenpoten 2 stuks",
+          "brand": "AH",
+          "size": "ca. 660 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.69",
+          "price_now": "1.27",
           "expires": "2026-12-16"
         },
         {
@@ -519,10 +531,10 @@
           "brand": "Wahid",
           "size": "200 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "3.99",
-          "price_now": "2.39",
+          "price_now": "1.20",
           "expires": "2026-12-16"
         },
         {
@@ -694,6 +706,18 @@
           "price_was": "2.99",
           "price_now": "0.90",
           "expires": "2026-12-16"
+        },
+        {
+          "product_id": 477731,
+          "title": "Wahid Kipkrokantschnitzel",
+          "brand": "Wahid",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-16"
         }
       ],
       "error": ""
@@ -846,6 +870,18 @@
           "stock": 1.0,
           "price_was": "3.59",
           "price_now": "2.15",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 556791,
+          "title": "AH Scharrel kip provencaalse",
+          "brand": "AH",
+          "size": "ca. 1400 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "12.99",
+          "price_now": "8.28",
           "expires": "2026-12-17"
         }
       ],
