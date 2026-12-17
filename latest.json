@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-17T19:55:00+01:00",
-  "started_at": "2026-12-17T19:56:20.290668+01:00",
-  "completed_at": "2026-12-17T19:56:23.782261+01:00",
-  "delay_seconds": 80,
+  "scheduled_at": "2026-12-17T20:00:00+01:00",
+  "started_at": "2026-12-17T20:01:17.187818+01:00",
+  "completed_at": "2026-12-17T20:01:20.282905+01:00",
+  "delay_seconds": 77,
   "late": false,
   "status": "OK",
   "stores": [
@@ -249,7 +249,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 185,
+      "total_items": 181,
       "meat_items": [
         {
           "product_id": 531829,
@@ -1050,7 +1050,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 168,
+      "total_items": 171,
       "meat_items": [
         {
           "product_id": 169238,
@@ -1182,6 +1182,30 @@
           "stock": 6.0,
           "price_was": "4.49",
           "price_now": "3.37",
+          "expires": "2026-12-18"
+        },
+        {
+          "product_id": 551138,
+          "title": "AH Biologisch Ultimate beefburger",
+          "brand": "AH Biologisch",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 3.0,
+          "price_was": "3.49",
+          "price_now": "2.62",
+          "expires": "2026-12-18"
+        },
+        {
+          "product_id": 436750,
+          "title": "AH Biologisch Mager rundergehakt",
+          "brand": "AH Biologisch",
+          "size": "250 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "5.49",
+          "price_now": "4.12",
           "expires": "2026-12-18"
         },
         {
@@ -1326,6 +1350,18 @@
           "stock": 1.0,
           "price_was": "4.39",
           "price_now": "3.29",
+          "expires": "2026-12-18"
+        },
+        {
+          "product_id": 517083,
+          "title": "AH Biologisch Scharrel kipgehakt",
+          "brand": "AH Biologisch",
+          "size": "250 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "5.99",
+          "price_now": "4.49",
           "expires": "2026-12-18"
         },
         {
