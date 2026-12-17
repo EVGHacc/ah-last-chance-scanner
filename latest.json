@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-17T18:15:00+01:00",
-  "started_at": "2026-12-17T18:16:11.153336+01:00",
-  "completed_at": "2026-12-17T18:16:13.957821+01:00",
-  "delay_seconds": 71,
+  "scheduled_at": "2026-12-17T18:20:00+01:00",
+  "started_at": "2026-12-17T18:21:22.050524+01:00",
+  "completed_at": "2026-12-17T18:21:24.520619+01:00",
+  "delay_seconds": 82,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,8 +10,20 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 91,
+      "total_items": 93,
       "meat_items": [
+        {
+          "product_id": 622556,
+          "title": "AH Rundergehakt Mexicaanse stijl",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 9.0,
+          "price_was": "4.99",
+          "price_now": "1.50",
+          "expires": "2026-12-17"
+        },
         {
           "product_id": 203274,
           "title": "Zandvliet Gerookte kipfilet",
@@ -22,18 +34,6 @@
           "stock": 1.0,
           "price_was": "3.59",
           "price_now": "1.08",
-          "expires": "2026-12-17"
-        },
-        {
-          "product_id": 622556,
-          "title": "AH Rundergehakt Mexicaanse stijl",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 9.0,
-          "price_was": "4.99",
-          "price_now": "2.99",
           "expires": "2026-12-17"
         },
         {
@@ -74,6 +74,18 @@
         }
       ],
       "meat70": [
+        {
+          "product_id": 622556,
+          "title": "AH Rundergehakt Mexicaanse stijl",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 9.0,
+          "price_was": "4.99",
+          "price_now": "1.50",
+          "expires": "2026-12-17"
+        },
         {
           "product_id": 203274,
           "title": "Zandvliet Gerookte kipfilet",
@@ -559,7 +571,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 179,
+      "total_items": 177,
       "meat_items": [
         {
           "product_id": 622556,
@@ -567,10 +579,10 @@
           "brand": "AH",
           "size": "300 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 6.0,
+          "discount_pct": 70.0,
+          "stock": 5.0,
           "price_was": "4.99",
-          "price_now": "2.99",
+          "price_now": "1.50",
           "expires": "2026-12-17"
         },
         {
@@ -579,10 +591,10 @@
           "brand": "AH Excellent",
           "size": "ca. 150 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "6.99",
-          "price_now": "4.19",
+          "price_now": "2.10",
           "expires": "2026-12-17"
         },
         {
@@ -766,15 +778,52 @@
           "expires": "2026-12-18"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 622556,
+          "title": "AH Rundergehakt Mexicaanse stijl",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 5.0,
+          "price_was": "4.99",
+          "price_now": "1.50",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 602024,
+          "title": "AH Excellent Mini diamanthaas",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-17"
+        }
+      ],
       "error": ""
     },
     {
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 116,
+      "total_items": 122,
       "meat_items": [
+        {
+          "product_id": 477571,
+          "title": "AH Scharrel gebraden kipfilet caesar",
+          "brand": "AH",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.79",
+          "price_now": "1.14",
+          "expires": "2026-12-17"
+        },
         {
           "product_id": 169238,
           "title": "AH Runderhamburger 2st",
@@ -797,18 +846,6 @@
           "stock": 3.0,
           "price_was": "4.99",
           "price_now": "2.99",
-          "expires": "2026-12-17"
-        },
-        {
-          "product_id": 477571,
-          "title": "AH Scharrel gebraden kipfilet caesar",
-          "brand": "AH",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "3.79",
-          "price_now": "2.27",
           "expires": "2026-12-17"
         },
         {
@@ -884,7 +921,20 @@
           "expires": "2026-12-24"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 477571,
+          "title": "AH Scharrel gebraden kipfilet caesar",
+          "brand": "AH",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.79",
+          "price_now": "1.14",
+          "expires": "2026-12-17"
+        }
+      ],
       "error": ""
     }
   ],
