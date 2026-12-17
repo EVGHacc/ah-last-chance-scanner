@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-17T17:55:00+01:00",
-  "started_at": "2026-12-17T17:56:10.508827+01:00",
-  "completed_at": "2026-12-17T17:56:12.865613+01:00",
-  "delay_seconds": 70,
+  "scheduled_at": "2026-12-17T18:00:00+01:00",
+  "started_at": "2026-12-17T18:01:16.147105+01:00",
+  "completed_at": "2026-12-17T18:01:18.429713+01:00",
+  "delay_seconds": 76,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 82,
+      "total_items": 81,
       "meat_items": [
         {
           "product_id": 203274,
@@ -93,7 +93,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 160,
+      "total_items": 157,
       "meat_items": [
         {
           "product_id": 165536,
@@ -343,7 +343,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 113,
+      "total_items": 112,
       "meat_items": [
         {
           "product_id": 622556,
@@ -497,7 +497,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 184,
+      "total_items": 182,
       "meat_items": [
         {
           "product_id": 622556,
@@ -680,18 +680,6 @@
           "expires": "2026-12-18"
         },
         {
-          "product_id": 589120,
-          "title": "AH Kipgehakt naturel",
-          "brand": "AH",
-          "size": "500 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "6.49",
-          "price_now": "2.99",
-          "expires": "2026-12-18"
-        },
-        {
           "product_id": 199713,
           "title": "AH Slavink",
           "brand": "AH",
@@ -735,7 +723,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 102,
+      "total_items": 104,
       "meat_items": [
         {
           "product_id": 169238,
@@ -819,6 +807,18 @@
           "stock": 2.0,
           "price_was": "8.85",
           "price_now": "6.64",
+          "expires": "2026-12-18"
+        },
+        {
+          "product_id": 531855,
+          "title": "AH Scharrel kippenbouten",
+          "brand": "AH",
+          "size": "ca. 1500 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "8.99",
+          "price_now": "6.06",
           "expires": "2026-12-18"
         },
         {
