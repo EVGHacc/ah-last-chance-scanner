@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-17T18:35:00+01:00",
-  "started_at": "2026-12-17T18:36:28.700789+01:00",
-  "completed_at": "2026-12-17T18:36:31.344469+01:00",
-  "delay_seconds": 88,
+  "scheduled_at": "2026-12-17T18:40:00+01:00",
+  "started_at": "2026-12-17T18:41:13.038115+01:00",
+  "completed_at": "2026-12-17T18:41:16.590212+01:00",
+  "delay_seconds": 73,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 107,
+      "total_items": 112,
       "meat_items": [
         {
           "product_id": 622556,
@@ -35,6 +35,18 @@
           "price_was": "3.59",
           "price_now": "1.08",
           "expires": "2026-12-17"
+        },
+        {
+          "product_id": 59703,
+          "title": "AH Excellent Vis gourmetschotel",
+          "brand": "AH Excellent",
+          "size": "ca. 320 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "4.19",
+          "expires": "2026-12-18"
         },
         {
           "product_id": 132227,
