@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-17T18:55:00+01:00",
-  "started_at": "2026-12-17T18:56:12.842847+01:00",
-  "completed_at": "2026-12-17T18:56:16.283001+01:00",
-  "delay_seconds": 72,
+  "scheduled_at": "2026-12-17T19:00:00+01:00",
+  "started_at": "2026-12-17T19:01:33.744756+01:00",
+  "completed_at": "2026-12-17T19:01:36.272486+01:00",
+  "delay_seconds": 93,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 126,
+      "total_items": 124,
       "meat_items": [
         {
           "product_id": 622556,
@@ -85,18 +85,6 @@
           "expires": "2026-12-18"
         },
         {
-          "product_id": 589124,
-          "title": "AH Scharrel kipdijfiletblokjes",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 3.0,
-          "price_was": "3.99",
-          "price_now": "2.99",
-          "expires": "2026-12-18"
-        },
-        {
           "product_id": 565727,
           "title": "AH Excellent Mini scharrel kipburgers gekruid",
           "brand": "AH Excellent",
@@ -106,6 +94,18 @@
           "stock": 2.0,
           "price_was": "2.29",
           "price_now": "1.72",
+          "expires": "2026-12-18"
+        },
+        {
+          "product_id": 589124,
+          "title": "AH Scharrel kipdijfiletblokjes",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
           "expires": "2026-12-18"
         },
         {
@@ -249,7 +249,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 157,
+      "total_items": 156,
       "meat_items": [
         {
           "product_id": 165536,
@@ -261,6 +261,18 @@
           "stock": 2.0,
           "price_was": "11.34",
           "price_now": "2.89",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 531829,
+          "title": "AH Scharrel kipfilet blokjes van de haas",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "5.99",
+          "price_now": "1.80",
           "expires": "2026-12-17"
         },
         {
@@ -276,15 +288,15 @@
           "expires": "2026-12-17"
         },
         {
-          "product_id": 531829,
-          "title": "AH Scharrel kipfilet blokjes van de haas",
-          "brand": "AH",
-          "size": "300 g",
+          "product_id": 403015,
+          "title": "AH Excellent Mini varken chipolataworstje",
+          "brand": "AH Excellent",
+          "size": "8 stuks",
           "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "5.99",
-          "price_now": "3.59",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "2.79",
+          "price_now": "0.84",
           "expires": "2026-12-17"
         },
         {
@@ -298,30 +310,6 @@
           "price_was": "3.99",
           "price_now": "2.39",
           "expires": "2026-12-17"
-        },
-        {
-          "product_id": 403015,
-          "title": "AH Excellent Mini varken chipolataworstje",
-          "brand": "AH Excellent",
-          "size": "8 stuks",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "2.79",
-          "price_now": "1.67",
-          "expires": "2026-12-17"
-        },
-        {
-          "product_id": 218105,
-          "title": "AH Excellent Mini scharrel kipsate spies",
-          "brand": "AH Excellent",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 9.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
-          "expires": "2026-12-18"
         },
         {
           "product_id": 446322,
@@ -345,6 +333,18 @@
           "stock": 8.0,
           "price_was": "3.49",
           "price_now": "2.09",
+          "expires": "2026-12-18"
+        },
+        {
+          "product_id": 218105,
+          "title": "AH Excellent Mini scharrel kipsate spies",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 8.0,
+          "price_was": "3.99",
+          "price_now": "2.39",
           "expires": "2026-12-18"
         },
         {
@@ -506,6 +506,18 @@
           "expires": "2026-12-17"
         },
         {
+          "product_id": 531829,
+          "title": "AH Scharrel kipfilet blokjes van de haas",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "5.99",
+          "price_now": "1.80",
+          "expires": "2026-12-17"
+        },
+        {
           "product_id": 477571,
           "title": "AH Scharrel gebraden kipfilet caesar",
           "brand": "AH",
@@ -515,6 +527,18 @@
           "stock": 1.0,
           "price_was": "3.79",
           "price_now": "1.14",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 403015,
+          "title": "AH Excellent Mini varken chipolataworstje",
+          "brand": "AH Excellent",
+          "size": "8 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "2.79",
+          "price_now": "0.84",
           "expires": "2026-12-17"
         }
       ],
@@ -563,6 +587,78 @@
           "expires": "2026-12-17"
         },
         {
+          "product_id": 436755,
+          "title": "AH Biologisch Rundervink",
+          "brand": "AH Biologisch",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.99",
+          "price_now": "1.50",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 619318,
+          "title": "Brandt & Levie Braadworst knoflook & Peterselie",
+          "brand": "Brandt & Levie",
+          "size": "170 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.69",
+          "price_now": "1.71",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 187574,
+          "title": "AH Riblap",
+          "brand": "AH",
+          "size": "ca. 720 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "11.85",
+          "price_now": "3.56",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 169238,
+          "title": "AH Runderhamburger 2st",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.45",
+          "price_now": "0.78",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 199712,
+          "title": "AH Rundervink 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 238946,
+          "title": "AH Rundersoepballetjes",
+          "brand": "AH",
+          "size": "ca. 250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.39",
+          "price_now": "1.02",
+          "expires": "2026-12-17"
+        },
+        {
           "product_id": 531855,
           "title": "AH Scharrel kippenbouten",
           "brand": "AH",
@@ -572,78 +668,6 @@
           "stock": 2.0,
           "price_was": "8.99",
           "price_now": "4.85",
-          "expires": "2026-12-17"
-        },
-        {
-          "product_id": 436755,
-          "title": "AH Biologisch Rundervink",
-          "brand": "AH Biologisch",
-          "size": "2 stuks",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "4.99",
-          "price_now": "2.99",
-          "expires": "2026-12-17"
-        },
-        {
-          "product_id": 619318,
-          "title": "Brandt & Levie Braadworst knoflook & Peterselie",
-          "brand": "Brandt & Levie",
-          "size": "170 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "5.69",
-          "price_now": "3.41",
-          "expires": "2026-12-17"
-        },
-        {
-          "product_id": 187574,
-          "title": "AH Riblap",
-          "brand": "AH",
-          "size": "ca. 720 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "11.85",
-          "price_now": "7.11",
-          "expires": "2026-12-17"
-        },
-        {
-          "product_id": 169238,
-          "title": "AH Runderhamburger 2st",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.45",
-          "price_now": "1.55",
-          "expires": "2026-12-17"
-        },
-        {
-          "product_id": 199712,
-          "title": "AH Rundervink 2 stuks",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
-          "expires": "2026-12-17"
-        },
-        {
-          "product_id": 238946,
-          "title": "AH Rundersoepballetjes",
-          "brand": "AH",
-          "size": "ca. 250 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.39",
-          "price_now": "2.03",
           "expires": "2026-12-17"
         },
         {
@@ -706,6 +730,78 @@
           "stock": 2.0,
           "price_was": "2.79",
           "price_now": "0.84",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 436755,
+          "title": "AH Biologisch Rundervink",
+          "brand": "AH Biologisch",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.99",
+          "price_now": "1.50",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 619318,
+          "title": "Brandt & Levie Braadworst knoflook & Peterselie",
+          "brand": "Brandt & Levie",
+          "size": "170 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.69",
+          "price_now": "1.71",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 187574,
+          "title": "AH Riblap",
+          "brand": "AH",
+          "size": "ca. 720 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "11.85",
+          "price_now": "3.56",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 169238,
+          "title": "AH Runderhamburger 2st",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.45",
+          "price_now": "0.78",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 199712,
+          "title": "AH Rundervink 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 238946,
+          "title": "AH Rundersoepballetjes",
+          "brand": "AH",
+          "size": "ca. 250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.39",
+          "price_now": "1.02",
           "expires": "2026-12-17"
         }
       ],
@@ -954,7 +1050,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 133,
+      "total_items": 137,
       "meat_items": [
         {
           "product_id": 477571,
@@ -1077,6 +1173,18 @@
           "expires": "2026-12-18"
         },
         {
+          "product_id": 232208,
+          "title": "AH Varkenshaas",
+          "brand": "AH",
+          "size": "ca. 480 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "6.49",
+          "price_now": "4.87",
+          "expires": "2026-12-18"
+        },
+        {
           "product_id": 403015,
           "title": "AH Excellent Mini varken chipolataworstje",
           "brand": "AH Excellent",
@@ -1113,6 +1221,18 @@
           "expires": "2026-12-18"
         },
         {
+          "product_id": 425633,
+          "title": "AH Varkensribeye naturel",
+          "brand": "AH",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.49",
+          "price_now": "3.37",
+          "expires": "2026-12-18"
+        },
+        {
           "product_id": 531855,
           "title": "AH Scharrel kippenbouten",
           "brand": "AH",
@@ -1122,6 +1242,30 @@
           "stock": 1.0,
           "price_was": "8.99",
           "price_now": "6.06",
+          "expires": "2026-12-18"
+        },
+        {
+          "product_id": 212142,
+          "title": "AH Gyros",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "5.49",
+          "price_now": "4.12",
+          "expires": "2026-12-18"
+        },
+        {
+          "product_id": 238929,
+          "title": "AH Biologisch Speklap",
+          "brand": "AH Biologisch",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.78",
+          "price_now": "3.59",
           "expires": "2026-12-18"
         },
         {
