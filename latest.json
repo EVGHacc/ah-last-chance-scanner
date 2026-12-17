@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-17T17:35:00+01:00",
-  "started_at": "2026-12-17T17:36:19.535978+01:00",
-  "completed_at": "2026-12-17T17:36:22.106492+01:00",
-  "delay_seconds": 79,
+  "scheduled_at": "2026-12-17T17:40:00+01:00",
+  "started_at": "2026-12-17T17:41:12.595584+01:00",
+  "completed_at": "2026-12-17T17:41:17.966413+01:00",
+  "delay_seconds": 72,
   "late": false,
   "status": "OK",
   "stores": [
@@ -93,7 +93,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 164,
+      "total_items": 162,
       "meat_items": [
         {
           "product_id": 165536,
@@ -168,18 +168,6 @@
           "expires": "2026-12-17"
         },
         {
-          "product_id": 425152,
-          "title": "AH Excellent Mini runder chipolataworstje",
-          "brand": "AH Excellent",
-          "size": "7 stuks",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 9.0,
-          "price_was": "3.49",
-          "price_now": "2.09",
-          "expires": "2026-12-18"
-        },
-        {
           "product_id": 218105,
           "title": "AH Excellent Mini scharrel kipsate spies",
           "brand": "AH Excellent",
@@ -201,6 +189,18 @@
           "stock": 8.0,
           "price_was": "3.29",
           "price_now": "1.97",
+          "expires": "2026-12-18"
+        },
+        {
+          "product_id": 425152,
+          "title": "AH Excellent Mini runder chipolataworstje",
+          "brand": "AH Excellent",
+          "size": "7 stuks",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 8.0,
+          "price_was": "3.49",
+          "price_now": "2.09",
           "expires": "2026-12-18"
         },
         {
@@ -297,18 +297,6 @@
           "stock": 1.0,
           "price_was": "3.55",
           "price_now": "2.66",
-          "expires": "2026-12-18"
-        },
-        {
-          "product_id": 123833,
-          "title": "AH Biefstuk 2 stuks",
-          "brand": "AH",
-          "size": "ca. 275 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "9.29",
-          "price_now": "6.97",
           "expires": "2026-12-18"
         },
         {
@@ -521,7 +509,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 189,
+      "total_items": 187,
       "meat_items": [
         {
           "product_id": 622556,
@@ -759,20 +747,8 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 100,
+      "total_items": 99,
       "meat_items": [
-        {
-          "product_id": 203274,
-          "title": "Zandvliet Gerookte kipfilet",
-          "brand": "Zandvliet",
-          "size": "250 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "3.59",
-          "price_now": "1.08",
-          "expires": "2026-12-17"
-        },
         {
           "product_id": 169238,
           "title": "AH Runderhamburger 2st",
@@ -858,20 +834,7 @@
           "expires": "2026-12-24"
         }
       ],
-      "meat70": [
-        {
-          "product_id": 203274,
-          "title": "Zandvliet Gerookte kipfilet",
-          "brand": "Zandvliet",
-          "size": "250 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "3.59",
-          "price_now": "1.08",
-          "expires": "2026-12-17"
-        }
-      ],
+      "meat70": [],
       "error": ""
     }
   ],
