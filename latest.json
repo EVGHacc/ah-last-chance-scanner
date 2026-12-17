@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-17T18:50:00+01:00",
-  "started_at": "2026-12-17T18:51:17.771393+01:00",
-  "completed_at": "2026-12-17T18:51:20.783376+01:00",
-  "delay_seconds": 77,
+  "scheduled_at": "2026-12-17T18:55:00+01:00",
+  "started_at": "2026-12-17T18:56:12.842847+01:00",
+  "completed_at": "2026-12-17T18:56:16.283001+01:00",
+  "delay_seconds": 72,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 125,
+      "total_items": 126,
       "meat_items": [
         {
           "product_id": 622556,
@@ -106,6 +106,18 @@
           "stock": 2.0,
           "price_was": "2.29",
           "price_now": "1.72",
+          "expires": "2026-12-18"
+        },
+        {
+          "product_id": 187586,
+          "title": "AH Chipolata worstjes 8 stuks",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "5.19",
+          "price_now": "3.89",
           "expires": "2026-12-18"
         },
         {
@@ -512,7 +524,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 111,
+      "total_items": 110,
       "meat_items": [
         {
           "product_id": 622556,
@@ -703,7 +715,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 176,
+      "total_items": 175,
       "meat_items": [
         {
           "product_id": 622556,
@@ -942,7 +954,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 131,
+      "total_items": 133,
       "meat_items": [
         {
           "product_id": 477571,
@@ -1065,6 +1077,18 @@
           "expires": "2026-12-18"
         },
         {
+          "product_id": 403015,
+          "title": "AH Excellent Mini varken chipolataworstje",
+          "brand": "AH Excellent",
+          "size": "8 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "2.79",
+          "price_now": "2.09",
+          "expires": "2026-12-18"
+        },
+        {
           "product_id": 589120,
           "title": "AH Kipgehakt naturel",
           "brand": "AH",
@@ -1098,6 +1122,18 @@
           "stock": 1.0,
           "price_was": "8.99",
           "price_now": "6.06",
+          "expires": "2026-12-18"
+        },
+        {
+          "product_id": 379459,
+          "title": "AH Excellent Mini scharrel kiphaasjes gemarineerd",
+          "brand": "AH Excellent",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.39",
+          "price_now": "3.29",
           "expires": "2026-12-18"
         },
         {
