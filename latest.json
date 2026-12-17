@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-17T17:30:00+01:00",
-  "started_at": "2026-12-17T17:31:18.853906+01:00",
-  "completed_at": "2026-12-17T17:31:21.585436+01:00",
-  "delay_seconds": 78,
+  "scheduled_at": "2026-12-17T17:35:00+01:00",
+  "started_at": "2026-12-17T17:36:19.535978+01:00",
+  "completed_at": "2026-12-17T17:36:22.106492+01:00",
+  "delay_seconds": 79,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 86,
+      "total_items": 84,
       "meat_items": [
         {
           "product_id": 203274,
@@ -32,18 +32,6 @@
           "category": "Vlees",
           "discount_pct": 40.0,
           "stock": 9.0,
-          "price_was": "4.99",
-          "price_now": "2.99",
-          "expires": "2026-12-17"
-        },
-        {
-          "product_id": 483912,
-          "title": "AH Greenfields Beefburger bacon 2 stuks",
-          "brand": "AH Greenfields",
-          "size": "250 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
           "price_was": "4.99",
           "price_now": "2.99",
           "expires": "2026-12-17"
@@ -560,6 +548,18 @@
           "expires": "2026-12-17"
         },
         {
+          "product_id": 454769,
+          "title": "AH Scharrel kipreepjes Italiaans gebraden",
+          "brand": "AH",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "2.39",
+          "expires": "2026-12-17"
+        },
+        {
           "product_id": 622558,
           "title": "AH Gehaktballetjes Indische stijl",
           "brand": "AH",
@@ -569,6 +569,18 @@
           "stock": 1.0,
           "price_was": "4.49",
           "price_now": "2.69",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 130254,
+          "title": "AH Hamreepjes",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "3.59",
+          "price_now": "2.15",
           "expires": "2026-12-17"
         },
         {
@@ -593,30 +605,6 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "4.19",
-          "expires": "2026-12-17"
-        },
-        {
-          "product_id": 454769,
-          "title": "AH Scharrel kipreepjes Italiaans gebraden",
-          "brand": "AH",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "2.99",
-          "expires": "2026-12-17"
-        },
-        {
-          "product_id": 130254,
-          "title": "AH Hamreepjes",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "3.59",
-          "price_now": "2.69",
           "expires": "2026-12-17"
         },
         {
@@ -771,7 +759,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 98,
+      "total_items": 100,
       "meat_items": [
         {
           "product_id": 203274,
