@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-17T18:10:00+01:00",
-  "started_at": "2026-12-17T18:11:12.643851+01:00",
-  "completed_at": "2026-12-17T18:11:15.369162+01:00",
-  "delay_seconds": 72,
+  "scheduled_at": "2026-12-17T18:15:00+01:00",
+  "started_at": "2026-12-17T18:16:11.153336+01:00",
+  "completed_at": "2026-12-17T18:16:13.957821+01:00",
+  "delay_seconds": 71,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 87,
+      "total_items": 91,
       "meat_items": [
         {
           "product_id": 203274,
@@ -101,10 +101,22 @@
           "brand": "AH",
           "size": "ca. 1375 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 2.0,
           "price_was": "11.34",
-          "price_now": "5.78",
+          "price_now": "2.89",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 477571,
+          "title": "AH Scharrel gebraden kipfilet caesar",
+          "brand": "AH",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.79",
+          "price_now": "1.14",
           "expires": "2026-12-17"
         },
         {
@@ -129,18 +141,6 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.39",
-          "expires": "2026-12-17"
-        },
-        {
-          "product_id": 477571,
-          "title": "AH Scharrel gebraden kipfilet caesar",
-          "brand": "AH",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.79",
-          "price_now": "2.27",
           "expires": "2026-12-17"
         },
         {
@@ -336,7 +336,32 @@
           "expires": "2026-12-21"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 165536,
+          "title": "AH Scharrel hele kip",
+          "brand": "AH",
+          "size": "ca. 1375 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "11.34",
+          "price_now": "2.89",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 477571,
+          "title": "AH Scharrel gebraden kipfilet caesar",
+          "brand": "AH",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.79",
+          "price_now": "1.14",
+          "expires": "2026-12-17"
+        }
+      ],
       "error": ""
     },
     {
@@ -351,10 +376,10 @@
           "brand": "AH",
           "size": "300 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 8.0,
           "price_was": "4.99",
-          "price_now": "2.99",
+          "price_now": "1.50",
           "expires": "2026-12-17"
         },
         {
@@ -363,10 +388,22 @@
           "brand": "AH Excellent",
           "size": "150 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 3.0,
           "price_was": "3.99",
-          "price_now": "2.39",
+          "price_now": "1.20",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 403015,
+          "title": "AH Excellent Mini varken chipolataworstje",
+          "brand": "AH Excellent",
+          "size": "8 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "2.79",
+          "price_now": "0.84",
           "expires": "2026-12-17"
         },
         {
@@ -379,18 +416,6 @@
           "stock": 2.0,
           "price_was": "8.99",
           "price_now": "4.85",
-          "expires": "2026-12-17"
-        },
-        {
-          "product_id": 403015,
-          "title": "AH Excellent Mini varken chipolataworstje",
-          "brand": "AH Excellent",
-          "size": "8 stuks",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "2.79",
-          "price_now": "1.67",
           "expires": "2026-12-17"
         },
         {
@@ -490,14 +515,51 @@
           "expires": "2026-12-24"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 622556,
+          "title": "AH Rundergehakt Mexicaanse stijl",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 8.0,
+          "price_was": "4.99",
+          "price_now": "1.50",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 218105,
+          "title": "AH Excellent Mini scharrel kipsate spies",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-17"
+        },
+        {
+          "product_id": 403015,
+          "title": "AH Excellent Mini varken chipolataworstje",
+          "brand": "AH Excellent",
+          "size": "8 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "2.79",
+          "price_now": "0.84",
+          "expires": "2026-12-17"
+        }
+      ],
       "error": ""
     },
     {
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 180,
+      "total_items": 179,
       "meat_items": [
         {
           "product_id": 622556,
@@ -711,7 +773,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 115,
+      "total_items": 116,
       "meat_items": [
         {
           "product_id": 169238,
