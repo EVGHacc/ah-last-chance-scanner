@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-17T18:40:00+01:00",
-  "started_at": "2026-12-17T18:41:13.038115+01:00",
-  "completed_at": "2026-12-17T18:41:16.590212+01:00",
-  "delay_seconds": 73,
+  "scheduled_at": "2026-12-17T18:45:00+01:00",
+  "started_at": "2026-12-17T18:46:12.526159+01:00",
+  "completed_at": "2026-12-17T18:46:14.946454+01:00",
+  "delay_seconds": 72,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 112,
+      "total_items": 119,
       "meat_items": [
         {
           "product_id": 622556,
@@ -43,9 +43,45 @@
           "size": "ca. 320 g",
           "category": "Vlees",
           "discount_pct": 40.0,
-          "stock": 1.0,
+          "stock": 2.0,
           "price_was": "6.99",
           "price_now": "4.19",
+          "expires": "2026-12-18"
+        },
+        {
+          "product_id": 218105,
+          "title": "AH Excellent Mini scharrel kipsate spies",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 4.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
+          "expires": "2026-12-18"
+        },
+        {
+          "product_id": 565727,
+          "title": "AH Excellent Mini scharrel kipburgers gekruid",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "2.29",
+          "price_now": "1.72",
+          "expires": "2026-12-18"
+        },
+        {
+          "product_id": 565730,
+          "title": "AH Excellent Scharrel kipgourmetschotel",
+          "brand": "AH Excellent",
+          "size": "450 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "7.49",
+          "price_now": "5.62",
           "expires": "2026-12-18"
         },
         {
@@ -58,6 +94,18 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.99",
+          "expires": "2026-12-18"
+        },
+        {
+          "product_id": 165536,
+          "title": "AH Scharrel hele kip",
+          "brand": "AH",
+          "size": "ca. 1375 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "11.34",
+          "price_now": "7.23",
           "expires": "2026-12-18"
         },
         {
@@ -583,7 +631,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 177,
+      "total_items": 176,
       "meat_items": [
         {
           "product_id": 622556,
@@ -906,6 +954,18 @@
           "stock": 2.0,
           "price_was": "8.85",
           "price_now": "6.64",
+          "expires": "2026-12-18"
+        },
+        {
+          "product_id": 589120,
+          "title": "AH Kipgehakt naturel",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "6.49",
+          "price_now": "2.99",
           "expires": "2026-12-18"
         },
         {
