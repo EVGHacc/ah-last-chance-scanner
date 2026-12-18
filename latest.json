@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-18T18:20:00+01:00",
-  "started_at": "2026-12-18T18:21:18.523108+01:00",
-  "completed_at": "2026-12-18T18:21:20.715281+01:00",
-  "delay_seconds": 78,
+  "scheduled_at": "2026-12-18T18:25:00+01:00",
+  "started_at": "2026-12-18T18:26:23.657262+01:00",
+  "completed_at": "2026-12-18T18:26:26.709282+01:00",
+  "delay_seconds": 83,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 50,
+      "total_items": 49,
       "meat_items": [
         {
           "product_id": 561195,
@@ -43,7 +43,7 @@
           "size": "150 g",
           "category": "Vlees",
           "discount_pct": 40.0,
-          "stock": 2.0,
+          "stock": 1.0,
           "price_was": "2.29",
           "price_now": "1.37",
           "expires": "2026-12-18"
@@ -536,7 +536,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 86,
+      "total_items": 85,
       "meat_items": [
         {
           "product_id": 425152,
@@ -1130,7 +1130,7 @@
           "size": "150 g",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 3.0,
+          "stock": 2.0,
           "price_was": "3.99",
           "price_now": "2.99",
           "expires": "2026-12-21"
