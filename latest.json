@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-18T19:45:00+01:00",
-  "started_at": "2026-12-18T19:46:20.867967+01:00",
-  "completed_at": "2026-12-18T19:46:24.086947+01:00",
-  "delay_seconds": 80,
+  "scheduled_at": "2026-12-18T19:50:00+01:00",
+  "started_at": "2026-12-18T19:51:18.304777+01:00",
+  "completed_at": "2026-12-18T19:51:21.116368+01:00",
+  "delay_seconds": 78,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 52,
+      "total_items": 97,
       "meat_items": [
         {
           "product_id": 561195,
@@ -141,7 +141,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 193,
+      "total_items": 203,
       "meat_items": [
         {
           "product_id": 446322,
@@ -703,7 +703,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 177,
+      "total_items": 202,
       "meat_items": [
         {
           "product_id": 206969,
@@ -1098,7 +1098,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 130,
+      "total_items": 161,
       "meat_items": [
         {
           "product_id": 607369,
@@ -1221,6 +1221,42 @@
           "expires": "2026-12-19"
         },
         {
+          "product_id": 168027,
+          "title": "AH Biologisch Kipdrumsticks",
+          "brand": "AH Biologisch",
+          "size": "ca. 550 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 4.0,
+          "price_was": "4.89",
+          "price_now": "3.67",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 219828,
+          "title": "AH Biologisch Kipfiletblokjes",
+          "brand": "AH Biologisch",
+          "size": "ca. 250 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 3.0,
+          "price_was": "7.99",
+          "price_now": "5.99",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 589122,
+          "title": "AH Kipfilethaasjes",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
+          "expires": "2026-12-19"
+        },
+        {
           "product_id": 57741,
           "title": "AH Biologisch Kipfilet 2 stuks",
           "brand": "AH Biologisch",
@@ -1230,6 +1266,18 @@
           "stock": 1.0,
           "price_was": "9.69",
           "price_now": "7.27",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 165537,
+          "title": "AH Scharrel kippenpoten 2 stuks",
+          "brand": "AH",
+          "size": "ca. 660 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.69",
+          "price_now": "3.17",
           "expires": "2026-12-19"
         },
         {
