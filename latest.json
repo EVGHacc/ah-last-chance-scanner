@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-18T19:35:00+01:00",
-  "started_at": "2026-12-18T19:36:20.358990+01:00",
-  "completed_at": "2026-12-18T19:36:27.956219+01:00",
-  "delay_seconds": 80,
+  "scheduled_at": "2026-12-18T19:40:00+01:00",
+  "started_at": "2026-12-18T19:41:35.603543+01:00",
+  "completed_at": "2026-12-18T19:41:39.515724+01:00",
+  "delay_seconds": 95,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 47,
+      "total_items": 48,
       "meat_items": [
         {
           "product_id": 561195,
@@ -548,20 +548,8 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 98,
+      "total_items": 94,
       "meat_items": [
-        {
-          "product_id": 425152,
-          "title": "AH Excellent Mini runder chipolataworstje",
-          "brand": "AH Excellent",
-          "size": "7 stuks",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 6.0,
-          "price_was": "3.49",
-          "price_now": "1.05",
-          "expires": "2026-12-18"
-        },
         {
           "product_id": 436917,
           "title": "AH Kipgehakt naturel",
@@ -575,6 +563,18 @@
           "expires": "2026-12-18"
         },
         {
+          "product_id": 425152,
+          "title": "AH Excellent Mini runder chipolataworstje",
+          "brand": "AH Excellent",
+          "size": "7 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.49",
+          "price_now": "1.05",
+          "expires": "2026-12-18"
+        },
+        {
           "product_id": 531858,
           "title": "AH Scharrel kippensoeppakket met groente",
           "brand": "AH",
@@ -584,18 +584,6 @@
           "stock": 2.0,
           "price_was": "4.61",
           "price_now": "1.38",
-          "expires": "2026-12-18"
-        },
-        {
-          "product_id": 565730,
-          "title": "AH Excellent Scharrel kipgourmetschotel",
-          "brand": "AH Excellent",
-          "size": "450 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "7.49",
-          "price_now": "2.25",
           "expires": "2026-12-18"
         },
         {
@@ -620,18 +608,6 @@
           "stock": 1.0,
           "price_was": "9.99",
           "price_now": "3.00",
-          "expires": "2026-12-18"
-        },
-        {
-          "product_id": 187586,
-          "title": "AH Chipolata worstjes 8 stuks",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "5.19",
-          "price_now": "1.56",
           "expires": "2026-12-18"
         },
         {
@@ -661,18 +637,6 @@
       ],
       "meat70": [
         {
-          "product_id": 425152,
-          "title": "AH Excellent Mini runder chipolataworstje",
-          "brand": "AH Excellent",
-          "size": "7 stuks",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 6.0,
-          "price_was": "3.49",
-          "price_now": "1.05",
-          "expires": "2026-12-18"
-        },
-        {
           "product_id": 436917,
           "title": "AH Kipgehakt naturel",
           "brand": "AH",
@@ -685,6 +649,18 @@
           "expires": "2026-12-18"
         },
         {
+          "product_id": 425152,
+          "title": "AH Excellent Mini runder chipolataworstje",
+          "brand": "AH Excellent",
+          "size": "7 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.49",
+          "price_now": "1.05",
+          "expires": "2026-12-18"
+        },
+        {
           "product_id": 531858,
           "title": "AH Scharrel kippensoeppakket met groente",
           "brand": "AH",
@@ -694,18 +670,6 @@
           "stock": 2.0,
           "price_was": "4.61",
           "price_now": "1.38",
-          "expires": "2026-12-18"
-        },
-        {
-          "product_id": 565730,
-          "title": "AH Excellent Scharrel kipgourmetschotel",
-          "brand": "AH Excellent",
-          "size": "450 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "7.49",
-          "price_now": "2.25",
           "expires": "2026-12-18"
         },
         {
@@ -730,18 +694,6 @@
           "stock": 1.0,
           "price_was": "9.99",
           "price_now": "3.00",
-          "expires": "2026-12-18"
-        },
-        {
-          "product_id": 187586,
-          "title": "AH Chipolata worstjes 8 stuks",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "5.19",
-          "price_now": "1.56",
           "expires": "2026-12-18"
         }
       ],
@@ -1146,7 +1098,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 124,
+      "total_items": 129,
       "meat_items": [
         {
           "product_id": 607369,
@@ -1266,6 +1218,18 @@
           "stock": 1.0,
           "price_was": "3.69",
           "price_now": "2.21",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 57741,
+          "title": "AH Biologisch Kipfilet 2 stuks",
+          "brand": "AH Biologisch",
+          "size": "ca. 320 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "9.69",
+          "price_now": "7.27",
           "expires": "2026-12-19"
         },
         {
