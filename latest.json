@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-18T18:30:00+01:00",
-  "started_at": "2026-12-18T18:31:12.426681+01:00",
-  "completed_at": "2026-12-18T18:31:16.142319+01:00",
-  "delay_seconds": 72,
+  "scheduled_at": "2026-12-18T18:35:00+01:00",
+  "started_at": "2026-12-18T18:36:16.609634+01:00",
+  "completed_at": "2026-12-18T18:36:20.228492+01:00",
+  "delay_seconds": 76,
   "late": false,
   "status": "OK",
   "stores": [
@@ -715,7 +715,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 187,
+      "total_items": 186,
       "meat_items": [
         {
           "product_id": 206969,
@@ -723,10 +723,10 @@
           "brand": "AH Excellent",
           "size": "8 stuks",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 12.0,
           "price_was": "3.99",
-          "price_now": "2.39",
+          "price_now": "1.20",
           "expires": "2026-12-18"
         },
         {
@@ -735,10 +735,10 @@
           "brand": "AH Excellent",
           "size": "ca. 150 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 5.0,
           "price_was": "6.99",
-          "price_now": "4.19",
+          "price_now": "2.10",
           "expires": "2026-12-18"
         },
         {
@@ -747,10 +747,10 @@
           "brand": "AH Excellent",
           "size": "115 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 2.0,
           "price_was": "3.99",
-          "price_now": "2.39",
+          "price_now": "1.20",
           "expires": "2026-12-18"
         },
         {
@@ -994,15 +994,64 @@
           "expires": "2026-12-21"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 206969,
+          "title": "AH Excellent Mini hamburger",
+          "brand": "AH Excellent",
+          "size": "8 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 12.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-18"
+        },
+        {
+          "product_id": 602028,
+          "title": "AH Excellent Mini hertenbiefstuk",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 5.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-18"
+        },
+        {
+          "product_id": 583848,
+          "title": "AH Excellent Mini grote garnalen truffelsmaak",
+          "brand": "AH Excellent",
+          "size": "115 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-18"
+        }
+      ],
       "error": ""
     },
     {
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 120,
+      "total_items": 119,
       "meat_items": [
+        {
+          "product_id": 619315,
+          "title": "AH Schnitzel 6 stuks",
+          "brand": "AH",
+          "size": "900 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "9.99",
+          "price_now": "3.00",
+          "expires": "2026-12-18"
+        },
         {
           "product_id": 607369,
           "title": "AH Excellent Mini biefstuk black angus gemarineerd",
@@ -1037,18 +1086,6 @@
           "stock": 2.0,
           "price_was": "8.85",
           "price_now": "5.31",
-          "expires": "2026-12-18"
-        },
-        {
-          "product_id": 619315,
-          "title": "AH Schnitzel 6 stuks",
-          "brand": "AH",
-          "size": "900 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "9.99",
-          "price_now": "5.99",
           "expires": "2026-12-18"
         },
         {
@@ -1097,18 +1134,6 @@
           "stock": 1.0,
           "price_was": "2.79",
           "price_now": "1.67",
-          "expires": "2026-12-18"
-        },
-        {
-          "product_id": 517083,
-          "title": "AH Biologisch Scharrel kipgehakt",
-          "brand": "AH Biologisch",
-          "size": "250 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "5.99",
-          "price_now": "3.59",
           "expires": "2026-12-18"
         },
         {
@@ -1184,7 +1209,20 @@
           "expires": "2026-12-24"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 619315,
+          "title": "AH Schnitzel 6 stuks",
+          "brand": "AH",
+          "size": "900 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "9.99",
+          "price_now": "3.00",
+          "expires": "2026-12-18"
+        }
+      ],
       "error": ""
     }
   ],
