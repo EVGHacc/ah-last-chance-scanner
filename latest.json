@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-18T17:55:00+01:00",
-  "started_at": "2026-12-18T17:56:22.311144+01:00",
-  "completed_at": "2026-12-18T17:56:25.610455+01:00",
-  "delay_seconds": 82,
+  "scheduled_at": "2026-12-18T18:00:00+01:00",
+  "started_at": "2026-12-18T18:01:14.932637+01:00",
+  "completed_at": "2026-12-18T18:01:18.670536+01:00",
+  "delay_seconds": 74,
   "late": false,
   "status": "OK",
   "stores": [
@@ -116,7 +116,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 161,
+      "total_items": 160,
       "meat_items": [
         {
           "product_id": 446322,
@@ -299,18 +299,6 @@
           "expires": "2026-12-19"
         },
         {
-          "product_id": 533084,
-          "title": "AH Scharrel kip shoarma",
-          "brand": "AH",
-          "size": "400 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 3.0,
-          "price_was": "5.79",
-          "price_now": "4.34",
-          "expires": "2026-12-19"
-        },
-        {
           "product_id": 517083,
           "title": "AH Biologisch Scharrel kipgehakt",
           "brand": "AH Biologisch",
@@ -332,6 +320,18 @@
           "stock": 2.0,
           "price_was": "11.34",
           "price_now": "7.23",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 533084,
+          "title": "AH Scharrel kip shoarma",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "5.79",
+          "price_now": "4.34",
           "expires": "2026-12-19"
         },
         {
@@ -580,7 +580,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 191,
+      "total_items": 189,
       "meat_items": [
         {
           "product_id": 206969,
@@ -866,7 +866,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 121,
+      "total_items": 120,
       "meat_items": [
         {
           "product_id": 607369,
@@ -983,7 +983,7 @@
           "size": "500 g",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 13.0,
+          "stock": 11.0,
           "price_was": "6.49",
           "price_now": "2.99",
           "expires": "2026-12-18"
@@ -998,18 +998,6 @@
           "stock": 3.0,
           "price_was": "3.99",
           "price_now": "2.99",
-          "expires": "2026-12-21"
-        },
-        {
-          "product_id": 562389,
-          "title": "AH Rookworst XXL",
-          "brand": "AH",
-          "size": "350 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "4.49",
-          "price_now": "2.87",
           "expires": "2026-12-21"
         },
         {
