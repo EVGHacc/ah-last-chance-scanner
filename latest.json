@@ -1,7 +1,7 @@
 {
-  "scheduled_at": "2026-12-18T18:15:00+01:00",
-  "started_at": "2026-12-18T18:16:18.913011+01:00",
-  "completed_at": "2026-12-18T18:16:22.263468+01:00",
+  "scheduled_at": "2026-12-18T18:20:00+01:00",
+  "started_at": "2026-12-18T18:21:18.523108+01:00",
+  "completed_at": "2026-12-18T18:21:20.715281+01:00",
   "delay_seconds": 78,
   "late": false,
   "status": "OK",
@@ -18,10 +18,22 @@
           "brand": "AH",
           "size": "175 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 5.0,
           "price_was": "2.19",
-          "price_now": "1.31",
+          "price_now": "0.66",
+          "expires": "2026-12-18"
+        },
+        {
+          "product_id": 59703,
+          "title": "AH Excellent Vis gourmetschotel",
+          "brand": "AH Excellent",
+          "size": "ca. 320 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
           "expires": "2026-12-18"
         },
         {
@@ -34,18 +46,6 @@
           "stock": 2.0,
           "price_was": "2.29",
           "price_now": "1.37",
-          "expires": "2026-12-18"
-        },
-        {
-          "product_id": 59703,
-          "title": "AH Excellent Vis gourmetschotel",
-          "brand": "AH Excellent",
-          "size": "ca. 320 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "6.99",
-          "price_now": "4.19",
           "expires": "2026-12-18"
         },
         {
@@ -85,7 +85,32 @@
           "expires": "2026-12-21"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 561195,
+          "title": "AH Gemengd gehakt",
+          "brand": "AH",
+          "size": "175 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 5.0,
+          "price_was": "2.19",
+          "price_now": "0.66",
+          "expires": "2026-12-18"
+        },
+        {
+          "product_id": 59703,
+          "title": "AH Excellent Vis gourmetschotel",
+          "brand": "AH Excellent",
+          "size": "ca. 320 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-18"
+        }
+      ],
       "error": ""
     },
     {
@@ -131,22 +156,22 @@
           "expires": "2026-12-18"
         },
         {
-          "product_id": 218105,
-          "title": "AH Excellent Mini scharrel kipsate spies",
+          "product_id": 206969,
+          "title": "AH Excellent Mini hamburger",
           "brand": "AH Excellent",
-          "size": "150 g",
+          "size": "8 stuks",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 7.0,
+          "stock": 6.0,
           "price_was": "3.99",
           "price_now": "1.20",
           "expires": "2026-12-18"
         },
         {
-          "product_id": 206969,
-          "title": "AH Excellent Mini hamburger",
+          "product_id": 218105,
+          "title": "AH Excellent Mini scharrel kipsate spies",
           "brand": "AH Excellent",
-          "size": "8 stuks",
+          "size": "150 g",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 6.0,
@@ -445,22 +470,22 @@
           "expires": "2026-12-18"
         },
         {
-          "product_id": 218105,
-          "title": "AH Excellent Mini scharrel kipsate spies",
+          "product_id": 206969,
+          "title": "AH Excellent Mini hamburger",
           "brand": "AH Excellent",
-          "size": "150 g",
+          "size": "8 stuks",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 7.0,
+          "stock": 6.0,
           "price_was": "3.99",
           "price_now": "1.20",
           "expires": "2026-12-18"
         },
         {
-          "product_id": 206969,
-          "title": "AH Excellent Mini hamburger",
+          "product_id": 218105,
+          "title": "AH Excellent Mini scharrel kipsate spies",
           "brand": "AH Excellent",
-          "size": "8 stuks",
+          "size": "150 g",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 6.0,
@@ -690,7 +715,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 189,
+      "total_items": 188,
       "meat_items": [
         {
           "product_id": 206969,
