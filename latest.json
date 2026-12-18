@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-18T19:30:00+01:00",
-  "started_at": "2026-12-18T19:31:37.021716+01:00",
-  "completed_at": "2026-12-18T19:31:39.564398+01:00",
-  "delay_seconds": 97,
+  "scheduled_at": "2026-12-18T19:35:00+01:00",
+  "started_at": "2026-12-18T19:36:20.358990+01:00",
+  "completed_at": "2026-12-18T19:36:27.956219+01:00",
+  "delay_seconds": 80,
   "late": false,
   "status": "OK",
   "stores": [
@@ -141,7 +141,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 148,
+      "total_items": 146,
       "meat_items": [
         {
           "product_id": 446322,
@@ -548,7 +548,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 97,
+      "total_items": 98,
       "meat_items": [
         {
           "product_id": 425152,
@@ -1146,7 +1146,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 120,
+      "total_items": 124,
       "meat_items": [
         {
           "product_id": 607369,
@@ -1255,6 +1255,30 @@
           "price_was": "6.49",
           "price_now": "2.99",
           "expires": "2026-12-18"
+        },
+        {
+          "product_id": 602130,
+          "title": "AH Excellent Mini garnalen thaise stijl",
+          "brand": "AH Excellent",
+          "size": "120 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "3.69",
+          "price_now": "2.21",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 409252,
+          "title": "AH Excellent Mini zalmblokjes",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "5.19",
+          "price_now": "3.89",
+          "expires": "2026-12-19"
         },
         {
           "product_id": 454769,
