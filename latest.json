@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-18T17:45:00+01:00",
-  "started_at": "2026-12-18T17:46:25.757756+01:00",
-  "completed_at": "2026-12-18T17:46:28.919063+01:00",
-  "delay_seconds": 85,
+  "scheduled_at": "2026-12-18T17:50:00+01:00",
+  "started_at": "2026-12-18T17:51:42.571153+01:00",
+  "completed_at": "2026-12-18T17:51:45.081868+01:00",
+  "delay_seconds": 102,
   "late": false,
   "status": "OK",
   "stores": [
@@ -462,7 +462,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 92,
+      "total_items": 89,
       "meat_items": [
         {
           "product_id": 425152,
@@ -592,7 +592,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 192,
+      "total_items": 191,
       "meat_items": [
         {
           "product_id": 206969,
@@ -881,18 +881,6 @@
       "total_items": 122,
       "meat_items": [
         {
-          "product_id": 436917,
-          "title": "AH Kipgehakt naturel",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 5.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
-          "expires": "2026-12-18"
-        },
-        {
           "product_id": 607369,
           "title": "AH Excellent Mini biefstuk black angus gemarineerd",
           "brand": "AH Excellent",
@@ -902,6 +890,18 @@
           "stock": 4.0,
           "price_was": "4.49",
           "price_now": "2.69",
+          "expires": "2026-12-18"
+        },
+        {
+          "product_id": 436917,
+          "title": "AH Kipgehakt naturel",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 4.0,
+          "price_was": "3.99",
+          "price_now": "2.39",
           "expires": "2026-12-18"
         },
         {
