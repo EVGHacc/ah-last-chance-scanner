@@ -1,7 +1,7 @@
 {
-  "scheduled_at": "2026-12-19T17:30:00+01:00",
-  "started_at": "2026-12-19T17:31:17.653426+01:00",
-  "completed_at": "2026-12-19T17:31:20.735988+01:00",
+  "scheduled_at": "2026-12-19T17:35:00+01:00",
+  "started_at": "2026-12-19T17:36:17.263558+01:00",
+  "completed_at": "2026-12-19T17:36:19.342129+01:00",
   "delay_seconds": 77,
   "late": false,
   "status": "OK",
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 62,
+      "total_items": 71,
       "meat_items": [
         {
           "product_id": 561333,
@@ -306,7 +306,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 101,
+      "total_items": 100,
       "meat_items": [
         {
           "product_id": 589120,
@@ -590,7 +590,7 @@
           "size": "ca. 150 g",
           "category": "Vlees",
           "discount_pct": 40.0,
-          "stock": 2.0,
+          "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.39",
           "expires": "2026-12-20"
@@ -855,7 +855,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 97,
+      "total_items": 98,
       "meat_items": [
         {
           "product_id": 436917,
@@ -867,30 +867,6 @@
           "stock": 7.0,
           "price_was": "3.99",
           "price_now": "2.39",
-          "expires": "2026-12-19"
-        },
-        {
-          "product_id": 3954,
-          "title": "AH Rundergehakt",
-          "brand": "AH",
-          "size": "1000 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 6.0,
-          "price_was": "10.39",
-          "price_now": "6.23",
-          "expires": "2026-12-19"
-        },
-        {
-          "product_id": 531855,
-          "title": "AH Scharrel kippenbouten",
-          "brand": "AH",
-          "size": "ca. 1500 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 6.0,
-          "price_was": "8.99",
-          "price_now": "4.85",
           "expires": "2026-12-19"
         },
         {
@@ -906,6 +882,18 @@
           "expires": "2026-12-19"
         },
         {
+          "product_id": 3954,
+          "title": "AH Rundergehakt",
+          "brand": "AH",
+          "size": "1000 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 5.0,
+          "price_was": "10.39",
+          "price_now": "6.23",
+          "expires": "2026-12-19"
+        },
+        {
           "product_id": 495643,
           "title": "AH Gehaktschnitzel hongaarse stijl",
           "brand": "AH",
@@ -915,6 +903,18 @@
           "stock": 5.0,
           "price_was": "3.99",
           "price_now": "2.39",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 531855,
+          "title": "AH Scharrel kippenbouten",
+          "brand": "AH",
+          "size": "ca. 1500 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 5.0,
+          "price_was": "8.99",
+          "price_now": "4.85",
           "expires": "2026-12-19"
         },
         {
