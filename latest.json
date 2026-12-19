@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-19T19:25:00+01:00",
-  "started_at": "2026-12-19T19:26:18.504266+01:00",
-  "completed_at": "2026-12-19T19:26:21.087000+01:00",
-  "delay_seconds": 78,
+  "scheduled_at": "2026-12-19T19:30:00+01:00",
+  "started_at": "2026-12-19T19:31:27.716813+01:00",
+  "completed_at": "2026-12-19T19:31:30.090356+01:00",
+  "delay_seconds": 87,
   "late": false,
   "status": "OK",
   "stores": [
@@ -1266,7 +1266,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 131,
+      "total_items": 134,
       "meat_items": [
         {
           "product_id": 436917,
@@ -1437,6 +1437,18 @@
           "expires": "2026-12-20"
         },
         {
+          "product_id": 193020,
+          "title": "AH Runderbraadworst",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 12.0,
+          "price_was": "3.69",
+          "price_now": "2.36",
+          "expires": "2026-12-20"
+        },
+        {
           "product_id": 517083,
           "title": "AH Biologisch Scharrel kipgehakt",
           "brand": "AH Biologisch",
@@ -1458,6 +1470,30 @@
           "stock": 4.0,
           "price_was": "9.99",
           "price_now": "7.49",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 436751,
+          "title": "AH Biologisch Runderbraadworst",
+          "brand": "AH Biologisch",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 3.0,
+          "price_was": "4.99",
+          "price_now": "3.74",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 199777,
+          "title": "AH Catalaanse braadworst",
+          "brand": "AH",
+          "size": "6 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 3.0,
+          "price_was": "3.49",
+          "price_now": "2.62",
           "expires": "2026-12-20"
         },
         {
