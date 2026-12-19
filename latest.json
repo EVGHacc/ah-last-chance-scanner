@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-19T22:15:00+01:00",
-  "started_at": "2026-12-19T22:16:17.542391+01:00",
-  "completed_at": "2026-12-19T22:16:21.837956+01:00",
-  "delay_seconds": 77,
+  "scheduled_at": "2026-12-19T22:20:00+01:00",
+  "started_at": "2026-12-19T22:21:19.101439+01:00",
+  "completed_at": "2026-12-19T22:21:22.398382+01:00",
+  "delay_seconds": 79,
   "late": false,
   "status": "OK",
   "stores": [
@@ -1074,7 +1074,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 181,
+      "total_items": 160,
       "meat_items": [
         {
           "product_id": 436917,
@@ -1098,18 +1098,6 @@
           "stock": 5.0,
           "price_was": "3.99",
           "price_now": "1.20",
-          "expires": "2026-12-19"
-        },
-        {
-          "product_id": 531855,
-          "title": "AH Scharrel kippenbouten",
-          "brand": "AH",
-          "size": "ca. 1500 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 5.0,
-          "price_was": "8.99",
-          "price_now": "2.43",
           "expires": "2026-12-19"
         },
         {
@@ -1207,6 +1195,18 @@
           "price_was": "5.29",
           "price_now": "1.35",
           "expires": "2026-12-19"
+        },
+        {
+          "product_id": 531855,
+          "title": "AH Scharrel kippenbouten",
+          "brand": "AH",
+          "size": "ca. 1500 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "8.99",
+          "price_now": "2.43",
+          "expires": "2026-12-20"
         },
         {
           "product_id": 187604,
@@ -1595,18 +1595,6 @@
           "expires": "2026-12-19"
         },
         {
-          "product_id": 531855,
-          "title": "AH Scharrel kippenbouten",
-          "brand": "AH",
-          "size": "ca. 1500 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 5.0,
-          "price_was": "8.99",
-          "price_now": "2.43",
-          "expires": "2026-12-19"
-        },
-        {
           "product_id": 219828,
           "title": "AH Biologisch Kipfiletblokjes",
           "brand": "AH Biologisch",
@@ -1701,6 +1689,18 @@
           "price_was": "5.29",
           "price_now": "1.35",
           "expires": "2026-12-19"
+        },
+        {
+          "product_id": 531855,
+          "title": "AH Scharrel kippenbouten",
+          "brand": "AH",
+          "size": "ca. 1500 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "8.99",
+          "price_now": "2.43",
+          "expires": "2026-12-20"
         }
       ],
       "error": ""
