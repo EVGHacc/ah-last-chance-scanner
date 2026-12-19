@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-19T17:55:00+01:00",
-  "started_at": "2026-12-19T17:56:21.685846+01:00",
-  "completed_at": "2026-12-19T17:56:23.732138+01:00",
-  "delay_seconds": 81,
+  "scheduled_at": "2026-12-19T18:00:00+01:00",
+  "started_at": "2026-12-19T18:01:18.061189+01:00",
+  "completed_at": "2026-12-19T18:01:22.333652+01:00",
+  "delay_seconds": 78,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 90,
+      "total_items": 96,
       "meat_items": [
         {
           "product_id": 561333,
@@ -49,15 +49,75 @@
           "expires": "2026-12-19"
         },
         {
+          "product_id": 425152,
+          "title": "AH Excellent Mini runder chipolataworstje",
+          "brand": "AH Excellent",
+          "size": "7 stuks",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 7.0,
+          "price_was": "3.49",
+          "price_now": "2.09",
+          "expires": "2026-12-20"
+        },
+        {
           "product_id": 607370,
           "title": "AH Excellent Mini varkenshaas",
           "brand": "AH Excellent",
           "size": "ca. 150 g",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 7.0,
+          "stock": 8.0,
           "price_was": "3.99",
           "price_now": "2.99",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 3986,
+          "title": "AH Speklap",
+          "brand": "AH",
+          "size": "ca. 250 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 7.0,
+          "price_was": "3.55",
+          "price_now": "2.66",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 206969,
+          "title": "AH Excellent Mini hamburger",
+          "brand": "AH Excellent",
+          "size": "8 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 4.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 446322,
+          "title": "AH Excellent Mini cordon bleu",
+          "brand": "AH Excellent",
+          "size": "6 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "3.29",
+          "price_now": "2.47",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 598620,
+          "title": "AH Filetlapjes à la minute naturel",
+          "brand": "AH",
+          "size": "ca. 350 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.11",
+          "price_now": "3.08",
           "expires": "2026-12-20"
         },
         {
@@ -70,6 +130,18 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "5.24",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 199777,
+          "title": "AH Catalaanse braadworst",
+          "brand": "AH",
+          "size": "6 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.49",
+          "price_now": "2.62",
           "expires": "2026-12-20"
         },
         {
@@ -521,7 +593,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 190,
+      "total_items": 189,
       "meat_items": [
         {
           "product_id": 589120,
@@ -867,7 +939,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 97,
+      "total_items": 98,
       "meat_items": [
         {
           "product_id": 436917,
