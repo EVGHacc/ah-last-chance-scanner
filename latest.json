@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-19T18:25:00+01:00",
-  "started_at": "2026-12-19T18:26:19.153020+01:00",
-  "completed_at": "2026-12-19T18:26:21.855807+01:00",
-  "delay_seconds": 79,
+  "scheduled_at": "2026-12-19T18:30:00+01:00",
+  "started_at": "2026-12-19T18:31:18.643150+01:00",
+  "completed_at": "2026-12-19T18:31:20.907896+01:00",
+  "delay_seconds": 78,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 92,
+      "total_items": 91,
       "meat_items": [
         {
           "product_id": 561333,
@@ -49,6 +49,18 @@
           "expires": "2026-12-20"
         },
         {
+          "product_id": 607370,
+          "title": "AH Excellent Mini varkenshaas",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 8.0,
+          "price_was": "3.99",
+          "price_now": "2.39",
+          "expires": "2026-12-20"
+        },
+        {
           "product_id": 425152,
           "title": "AH Excellent Mini runder chipolataworstje",
           "brand": "AH Excellent",
@@ -58,18 +70,6 @@
           "stock": 7.0,
           "price_was": "3.49",
           "price_now": "2.09",
-          "expires": "2026-12-20"
-        },
-        {
-          "product_id": 607370,
-          "title": "AH Excellent Mini varkenshaas",
-          "brand": "AH Excellent",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 8.0,
-          "price_was": "3.99",
-          "price_now": "2.99",
           "expires": "2026-12-20"
         },
         {
@@ -273,18 +273,6 @@
           "stock": 6.0,
           "price_was": "2.99",
           "price_now": "0.90",
-          "expires": "2026-12-19"
-        },
-        {
-          "product_id": 533084,
-          "title": "AH Scharrel kip shoarma",
-          "brand": "AH",
-          "size": "400 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "5.79",
-          "price_now": "3.47",
           "expires": "2026-12-19"
         },
         {
@@ -691,7 +679,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 184,
+      "total_items": 183,
       "meat_items": [
         {
           "product_id": 620800,
@@ -1074,7 +1062,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 107,
+      "total_items": 108,
       "meat_items": [
         {
           "product_id": 495643,
