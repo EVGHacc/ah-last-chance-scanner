@@ -1,7 +1,7 @@
 {
-  "scheduled_at": "2026-12-19T18:35:00+01:00",
-  "started_at": "2026-12-19T18:36:14.988851+01:00",
-  "completed_at": "2026-12-19T18:36:17.849937+01:00",
+  "scheduled_at": "2026-12-19T18:40:00+01:00",
+  "started_at": "2026-12-19T18:41:14.974889+01:00",
+  "completed_at": "2026-12-19T18:41:17.353644+01:00",
   "delay_seconds": 74,
   "late": false,
   "status": "OK",
@@ -249,20 +249,8 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 124,
+      "total_items": 125,
       "meat_items": [
-        {
-          "product_id": 187604,
-          "title": "AH Varkensschnitzel gepaneerd",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 6.0,
-          "price_was": "3.69",
-          "price_now": "1.11",
-          "expires": "2026-12-19"
-        },
         {
           "product_id": 206970,
           "title": "AH Excellent Mini slavink",
@@ -273,6 +261,18 @@
           "stock": 6.0,
           "price_was": "2.99",
           "price_now": "0.90",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 187604,
+          "title": "AH Varkensschnitzel gepaneerd",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.69",
+          "price_now": "1.11",
           "expires": "2026-12-19"
         },
         {
@@ -422,18 +422,6 @@
       ],
       "meat70": [
         {
-          "product_id": 187604,
-          "title": "AH Varkensschnitzel gepaneerd",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 6.0,
-          "price_was": "3.69",
-          "price_now": "1.11",
-          "expires": "2026-12-19"
-        },
-        {
           "product_id": 206970,
           "title": "AH Excellent Mini slavink",
           "brand": "AH Excellent",
@@ -444,6 +432,18 @@
           "price_was": "2.99",
           "price_now": "0.90",
           "expires": "2026-12-19"
+        },
+        {
+          "product_id": 187604,
+          "title": "AH Varkensschnitzel gepaneerd",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.69",
+          "price_now": "1.11",
+          "expires": "2026-12-19"
         }
       ],
       "error": ""
@@ -452,7 +452,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 108,
+      "total_items": 109,
       "meat_items": [
         {
           "product_id": 594926,
@@ -1062,7 +1062,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 110,
+      "total_items": 113,
       "meat_items": [
         {
           "product_id": 495643,
