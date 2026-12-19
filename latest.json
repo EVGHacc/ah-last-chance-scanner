@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-19T19:40:00+01:00",
-  "started_at": "2026-12-19T19:41:22.776486+01:00",
-  "completed_at": "2026-12-19T19:41:26.466784+01:00",
-  "delay_seconds": 82,
+  "scheduled_at": "2026-12-19T19:45:00+01:00",
+  "started_at": "2026-12-19T19:46:20.193810+01:00",
+  "completed_at": "2026-12-19T19:46:23.866080+01:00",
+  "delay_seconds": 80,
   "late": false,
   "status": "OK",
   "stores": [
@@ -249,7 +249,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 123,
+      "total_items": 171,
       "meat_items": [
         {
           "product_id": 206970,
@@ -560,7 +560,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 103,
+      "total_items": 129,
       "meat_items": [
         {
           "product_id": 589120,
@@ -847,7 +847,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 175,
+      "total_items": 174,
       "meat_items": [
         {
           "product_id": 589120,
@@ -1266,7 +1266,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 143,
+      "total_items": 147,
       "meat_items": [
         {
           "product_id": 436917,
@@ -1461,6 +1461,18 @@
           "expires": "2026-12-20"
         },
         {
+          "product_id": 597949,
+          "title": "AH Speklapjes a la minute",
+          "brand": "AH",
+          "size": "ca. 350 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 6.0,
+          "price_was": "5.29",
+          "price_now": "3.97",
+          "expires": "2026-12-20"
+        },
+        {
           "product_id": 619306,
           "title": "AH Scharrel kipgehakt voordeel",
           "brand": "AH",
@@ -1518,6 +1530,18 @@
           "stock": 3.0,
           "price_was": "4.89",
           "price_now": "3.67",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 436754,
+          "title": "AH Biologisch Rundertartaar",
+          "brand": "AH Biologisch",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "4.99",
+          "price_now": "3.74",
           "expires": "2026-12-20"
         },
         {
@@ -1614,6 +1638,18 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.99",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 232421,
+          "title": "AH Speklap",
+          "brand": "AH",
+          "size": "ca. 500 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "5.69",
+          "price_now": "4.27",
           "expires": "2026-12-20"
         },
         {
