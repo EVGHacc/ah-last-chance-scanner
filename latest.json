@@ -1,7 +1,7 @@
 {
-  "scheduled_at": "2026-12-19T18:15:00+01:00",
-  "started_at": "2026-12-19T18:16:18.094475+01:00",
-  "completed_at": "2026-12-19T18:16:20.110616+01:00",
+  "scheduled_at": "2026-12-19T18:20:00+01:00",
+  "started_at": "2026-12-19T18:21:18.214786+01:00",
+  "completed_at": "2026-12-19T18:21:20.980334+01:00",
   "delay_seconds": 78,
   "late": false,
   "status": "OK",
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 104,
+      "total_items": 103,
       "meat_items": [
         {
           "product_id": 561333,
@@ -18,10 +18,10 @@
           "brand": "AH",
           "size": "500 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 7.0,
           "price_was": "4.59",
-          "price_now": "2.75",
+          "price_now": "1.38",
           "expires": "2026-12-19"
         },
         {
@@ -30,10 +30,10 @@
           "brand": "AH",
           "size": "300 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 4.0,
           "price_was": "2.99",
-          "price_now": "1.79",
+          "price_now": "0.90",
           "expires": "2026-12-19"
         },
         {
@@ -219,6 +219,30 @@
       ],
       "meat70": [
         {
+          "product_id": 561333,
+          "title": "AH Gemengd gehakt",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 7.0,
+          "price_was": "4.59",
+          "price_now": "1.38",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 619322,
+          "title": "AH Varkensgehakt",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "2.99",
+          "price_now": "0.90",
+          "expires": "2026-12-19"
+        },
+        {
           "product_id": 531853,
           "title": "AH Kipgehakt gekruid",
           "brand": "AH",
@@ -237,7 +261,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 124,
+      "total_items": 122,
       "meat_items": [
         {
           "product_id": 187604,
@@ -452,7 +476,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 108,
+      "total_items": 109,
       "meat_items": [
         {
           "product_id": 594926,
@@ -679,8 +703,44 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 187,
+      "total_items": 186,
       "meat_items": [
+        {
+          "product_id": 620800,
+          "title": "AH Ovenschotel gehaktballetjes tomatensaus",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 477730,
+          "title": "Wahid Kipdij doner",
+          "brand": "Wahid",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "5.99",
+          "price_now": "1.80",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 619323,
+          "title": "AH Burger spicy 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "0.90",
+          "expires": "2026-12-19"
+        },
         {
           "product_id": 589120,
           "title": "AH Kipgehakt naturel",
@@ -694,18 +754,6 @@
           "expires": "2026-12-19"
         },
         {
-          "product_id": 620800,
-          "title": "AH Ovenschotel gehaktballetjes tomatensaus",
-          "brand": "AH",
-          "size": "400 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "6.99",
-          "price_now": "4.19",
-          "expires": "2026-12-19"
-        },
-        {
           "product_id": 436917,
           "title": "AH Kipgehakt naturel",
           "brand": "AH",
@@ -715,30 +763,6 @@
           "stock": 2.0,
           "price_was": "3.99",
           "price_now": "2.39",
-          "expires": "2026-12-19"
-        },
-        {
-          "product_id": 477730,
-          "title": "Wahid Kipdij doner",
-          "brand": "Wahid",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "5.99",
-          "price_now": "3.59",
-          "expires": "2026-12-19"
-        },
-        {
-          "product_id": 619323,
-          "title": "AH Burger spicy 2 stuks",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "1.79",
           "expires": "2026-12-19"
         },
         {
@@ -1018,15 +1042,64 @@
           "expires": "2026-12-22"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 620800,
+          "title": "AH Ovenschotel gehaktballetjes tomatensaus",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 477730,
+          "title": "Wahid Kipdij doner",
+          "brand": "Wahid",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "5.99",
+          "price_now": "1.80",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 619323,
+          "title": "AH Burger spicy 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "0.90",
+          "expires": "2026-12-19"
+        }
+      ],
       "error": ""
     },
     {
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 102,
+      "total_items": 104,
       "meat_items": [
+        {
+          "product_id": 495643,
+          "title": "AH Gehaktschnitzel hongaarse stijl",
+          "brand": "AH",
+          "size": "4 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 5.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-19"
+        },
         {
           "product_id": 436917,
           "title": "AH Kipgehakt naturel",
@@ -1049,18 +1122,6 @@
           "stock": 5.0,
           "price_was": "10.39",
           "price_now": "6.23",
-          "expires": "2026-12-19"
-        },
-        {
-          "product_id": 495643,
-          "title": "AH Gehaktschnitzel hongaarse stijl",
-          "brand": "AH",
-          "size": "4 stuks",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 5.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
           "expires": "2026-12-19"
         },
         {
@@ -1196,7 +1257,20 @@
           "expires": "2026-12-24"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 495643,
+          "title": "AH Gehaktschnitzel hongaarse stijl",
+          "brand": "AH",
+          "size": "4 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 5.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-19"
+        }
+      ],
       "error": ""
     }
   ],
