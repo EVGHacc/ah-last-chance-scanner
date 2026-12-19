@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-19T19:10:00+01:00",
-  "started_at": "2026-12-19T19:11:25.615457+01:00",
-  "completed_at": "2026-12-19T19:11:28.642224+01:00",
-  "delay_seconds": 85,
+  "scheduled_at": "2026-12-19T19:15:00+01:00",
+  "started_at": "2026-12-19T19:16:22.838464+01:00",
+  "completed_at": "2026-12-19T19:16:25.929703+01:00",
+  "delay_seconds": 82,
   "late": false,
   "status": "OK",
   "stores": [
@@ -1266,7 +1266,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 123,
+      "total_items": 127,
       "meat_items": [
         {
           "product_id": 436917,
@@ -1413,6 +1413,30 @@
           "expires": "2026-12-19"
         },
         {
+          "product_id": 517083,
+          "title": "AH Biologisch Scharrel kipgehakt",
+          "brand": "AH Biologisch",
+          "size": "250 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 8.0,
+          "price_was": "5.99",
+          "price_now": "4.49",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 619306,
+          "title": "AH Scharrel kipgehakt voordeel",
+          "brand": "AH",
+          "size": "1000 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 4.0,
+          "price_was": "9.99",
+          "price_now": "7.49",
+          "expires": "2026-12-20"
+        },
+        {
           "product_id": 4004,
           "title": "AH Rundergehakt",
           "brand": "AH",
@@ -1425,6 +1449,18 @@
           "expires": "2026-12-20"
         },
         {
+          "product_id": 589120,
+          "title": "AH Kipgehakt naturel",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "6.49",
+          "price_now": "2.99",
+          "expires": "2026-12-20"
+        },
+        {
           "product_id": 436752,
           "title": "AH Biologisch Rundergehakt",
           "brand": "AH Biologisch",
@@ -1434,6 +1470,18 @@
           "stock": 1.0,
           "price_was": "4.99",
           "price_now": "3.74",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 561333,
+          "title": "AH Gemengd gehakt",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.59",
+          "price_now": "3.44",
           "expires": "2026-12-20"
         },
         {
