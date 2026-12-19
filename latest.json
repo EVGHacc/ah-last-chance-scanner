@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-19T17:50:00+01:00",
-  "started_at": "2026-12-19T17:51:31.300320+01:00",
-  "completed_at": "2026-12-19T17:51:34.386258+01:00",
-  "delay_seconds": 91,
+  "scheduled_at": "2026-12-19T17:55:00+01:00",
+  "started_at": "2026-12-19T17:56:21.685846+01:00",
+  "completed_at": "2026-12-19T17:56:23.732138+01:00",
+  "delay_seconds": 81,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 88,
+      "total_items": 90,
       "meat_items": [
         {
           "product_id": 561333,
@@ -47,6 +47,30 @@
           "price_was": "5.99",
           "price_now": "3.59",
           "expires": "2026-12-19"
+        },
+        {
+          "product_id": 607370,
+          "title": "AH Excellent Mini varkenshaas",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 7.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 620815,
+          "title": "AH Ovenschotel scharrel kip sate ajam",
+          "brand": "AH",
+          "size": "450 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "5.24",
+          "expires": "2026-12-20"
         },
         {
           "product_id": 531854,
@@ -104,7 +128,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 128,
+      "total_items": 127,
       "meat_items": [
         {
           "product_id": 187604,
@@ -497,7 +521,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 191,
+      "total_items": 190,
       "meat_items": [
         {
           "product_id": 589120,
@@ -843,7 +867,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 95,
+      "total_items": 97,
       "meat_items": [
         {
           "product_id": 436917,
