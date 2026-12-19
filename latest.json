@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-19T18:55:00+01:00",
-  "started_at": "2026-12-19T18:56:39.421719+01:00",
-  "completed_at": "2026-12-19T18:56:42.528080+01:00",
-  "delay_seconds": 99,
+  "scheduled_at": "2026-12-19T19:00:00+01:00",
+  "started_at": "2026-12-19T19:01:17.761536+01:00",
+  "completed_at": "2026-12-19T19:01:20.942833+01:00",
+  "delay_seconds": 77,
   "late": false,
   "status": "OK",
   "stores": [
@@ -249,7 +249,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 126,
+      "total_items": 125,
       "meat_items": [
         {
           "product_id": 206970,
@@ -281,10 +281,10 @@
           "brand": "AH",
           "size": "ca. 250 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 2.0,
           "price_was": "3.39",
-          "price_now": "2.03",
+          "price_now": "1.02",
           "expires": "2026-12-19"
         },
         {
@@ -293,10 +293,10 @@
           "brand": "AH Excellent",
           "size": "ca. 770 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "9.99",
-          "price_now": "4.80",
+          "price_now": "2.40",
           "expires": "2026-12-19"
         },
         {
@@ -305,10 +305,10 @@
           "brand": "AH",
           "size": "4 stuks",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "3.65",
-          "price_now": "2.19",
+          "price_now": "1.10",
           "expires": "2026-12-19"
         },
         {
@@ -317,10 +317,10 @@
           "brand": "AH",
           "size": "2 stuks",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "4.36",
-          "price_now": "2.62",
+          "price_now": "1.31",
           "expires": "2026-12-19"
         },
         {
@@ -329,10 +329,10 @@
           "brand": "AH",
           "size": "300 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "4.50",
-          "price_now": "2.70",
+          "price_now": "1.35",
           "expires": "2026-12-19"
         },
         {
@@ -341,10 +341,10 @@
           "brand": "AH",
           "size": "300 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "3.95",
-          "price_now": "2.37",
+          "price_now": "1.19",
           "expires": "2026-12-19"
         },
         {
@@ -353,10 +353,10 @@
           "brand": "AH",
           "size": "800 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "9.15",
-          "price_now": "5.49",
+          "price_now": "2.75",
           "expires": "2026-12-19"
         },
         {
@@ -365,10 +365,10 @@
           "brand": "AH Biologisch",
           "size": "ca. 250 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "4.49",
-          "price_now": "2.69",
+          "price_now": "1.35",
           "expires": "2026-12-19"
         },
         {
@@ -377,10 +377,10 @@
           "brand": "AH Biologisch",
           "size": "250 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "5.99",
-          "price_now": "3.59",
+          "price_now": "1.80",
           "expires": "2026-12-19"
         },
         {
@@ -444,6 +444,114 @@
           "price_was": "3.69",
           "price_now": "1.11",
           "expires": "2026-12-19"
+        },
+        {
+          "product_id": 238946,
+          "title": "AH Rundersoepballetjes",
+          "brand": "AH",
+          "size": "ca. 250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.39",
+          "price_now": "1.02",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 118056,
+          "title": "AH Excellent Filetrollade",
+          "brand": "AH Excellent",
+          "size": "ca. 770 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "9.99",
+          "price_now": "2.40",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 483907,
+          "title": "AH Varkensslavink 4 stuks",
+          "brand": "AH",
+          "size": "4 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.65",
+          "price_now": "1.10",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 187583,
+          "title": "AH Duitse biefstuk",
+          "brand": "AH",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.36",
+          "price_now": "1.31",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 531874,
+          "title": "AH Scharrel kipchipolata gekruid",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.50",
+          "price_now": "1.35",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 531853,
+          "title": "AH Kipgehakt gekruid",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.95",
+          "price_now": "1.19",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 531825,
+          "title": "AH Scharrel kipfilet",
+          "brand": "AH",
+          "size": "800 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "9.15",
+          "price_now": "2.75",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 118764,
+          "title": "AH Biologisch Rundersoepballetjes",
+          "brand": "AH Biologisch",
+          "size": "ca. 250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.49",
+          "price_now": "1.35",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 517083,
+          "title": "AH Biologisch Scharrel kipgehakt",
+          "brand": "AH Biologisch",
+          "size": "250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.99",
+          "price_now": "1.80",
+          "expires": "2026-12-19"
         }
       ],
       "error": ""
@@ -454,6 +562,90 @@
       "fetched": true,
       "total_items": 105,
       "meat_items": [
+        {
+          "product_id": 589120,
+          "title": "AH Kipgehakt naturel",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 8.0,
+          "price_was": "6.49",
+          "price_now": "1.20",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 232208,
+          "title": "AH Varkenshaas",
+          "brand": "AH",
+          "size": "ca. 480 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "6.49",
+          "price_now": "1.95",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 238946,
+          "title": "AH Rundersoepballetjes",
+          "brand": "AH",
+          "size": "ca. 250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.39",
+          "price_now": "1.02",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 436753,
+          "title": "AH Biologisch Rundergehakt 500g",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "8.99",
+          "price_now": "2.70",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 620815,
+          "title": "AH Ovenschotel scharrel kip sate ajam",
+          "brand": "AH",
+          "size": "450 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 507472,
+          "title": "Wahid Hamburgers",
+          "brand": "Wahid",
+          "size": "360 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.19",
+          "price_now": "1.86",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 531853,
+          "title": "AH Kipgehakt gekruid",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.95",
+          "price_now": "1.19",
+          "expires": "2026-12-19"
+        },
         {
           "product_id": 379268,
           "title": "AH Excellent Lamskotelet",
@@ -476,90 +668,6 @@
           "stock": 1.0,
           "price_was": "5.99",
           "price_now": "1.80",
-          "expires": "2026-12-19"
-        },
-        {
-          "product_id": 589120,
-          "title": "AH Kipgehakt naturel",
-          "brand": "AH",
-          "size": "500 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 8.0,
-          "price_was": "6.49",
-          "price_now": "2.39",
-          "expires": "2026-12-19"
-        },
-        {
-          "product_id": 232208,
-          "title": "AH Varkenshaas",
-          "brand": "AH",
-          "size": "ca. 480 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "6.49",
-          "price_now": "3.89",
-          "expires": "2026-12-19"
-        },
-        {
-          "product_id": 238946,
-          "title": "AH Rundersoepballetjes",
-          "brand": "AH",
-          "size": "ca. 250 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "3.39",
-          "price_now": "2.03",
-          "expires": "2026-12-19"
-        },
-        {
-          "product_id": 436753,
-          "title": "AH Biologisch Rundergehakt 500g",
-          "brand": "AH",
-          "size": "500 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "8.99",
-          "price_now": "5.39",
-          "expires": "2026-12-19"
-        },
-        {
-          "product_id": 620815,
-          "title": "AH Ovenschotel scharrel kip sate ajam",
-          "brand": "AH",
-          "size": "450 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "4.19",
-          "expires": "2026-12-19"
-        },
-        {
-          "product_id": 507472,
-          "title": "Wahid Hamburgers",
-          "brand": "Wahid",
-          "size": "360 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "6.19",
-          "price_now": "3.71",
-          "expires": "2026-12-19"
-        },
-        {
-          "product_id": 531853,
-          "title": "AH Kipgehakt gekruid",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.95",
-          "price_now": "2.37",
           "expires": "2026-12-19"
         },
         {
@@ -613,6 +721,90 @@
       ],
       "meat70": [
         {
+          "product_id": 589120,
+          "title": "AH Kipgehakt naturel",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 8.0,
+          "price_was": "6.49",
+          "price_now": "1.20",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 232208,
+          "title": "AH Varkenshaas",
+          "brand": "AH",
+          "size": "ca. 480 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "6.49",
+          "price_now": "1.95",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 238946,
+          "title": "AH Rundersoepballetjes",
+          "brand": "AH",
+          "size": "ca. 250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.39",
+          "price_now": "1.02",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 436753,
+          "title": "AH Biologisch Rundergehakt 500g",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "8.99",
+          "price_now": "2.70",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 620815,
+          "title": "AH Ovenschotel scharrel kip sate ajam",
+          "brand": "AH",
+          "size": "450 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 507472,
+          "title": "Wahid Hamburgers",
+          "brand": "Wahid",
+          "size": "360 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.19",
+          "price_now": "1.86",
+          "expires": "2026-12-19"
+        },
+        {
+          "product_id": 531853,
+          "title": "AH Kipgehakt gekruid",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.95",
+          "price_now": "1.19",
+          "expires": "2026-12-19"
+        },
+        {
           "product_id": 379268,
           "title": "AH Excellent Lamskotelet",
           "brand": "AH Excellent",
@@ -655,7 +847,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 179,
+      "total_items": 177,
       "meat_items": [
         {
           "product_id": 620800,
@@ -1047,7 +1239,7 @@
           "size": "300 g",
           "category": "Vlees",
           "discount_pct": 40.0,
-          "stock": 7.0,
+          "stock": 6.0,
           "price_was": "3.99",
           "price_now": "2.39",
           "expires": "2026-12-19"
