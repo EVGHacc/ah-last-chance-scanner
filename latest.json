@@ -1,9 +1,9 @@
 {
-  "scheduled_at": "2026-12-20T22:30:00+01:00",
-  "started_at": "2026-12-20T22:31:35.977625+01:00",
-  "completed_at": "2026-12-20T22:31:51.786948+01:00",
-  "delay_seconds": 95,
-  "late": false,
+  "scheduled_at": "2026-12-20T22:25:00+01:00",
+  "started_at": "2026-12-20T23:00:55.800847+01:00",
+  "completed_at": "2026-12-20T23:00:59.561608+01:00",
+  "delay_seconds": 2155,
+  "late": true,
   "status": "OK",
   "stores": [
     {
@@ -12,18 +12,6 @@
       "fetched": true,
       "total_items": 134,
       "meat_items": [
-        {
-          "product_id": 607370,
-          "title": "AH Excellent Mini varkenshaas",
-          "brand": "AH Excellent",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-20"
-        },
         {
           "product_id": 425152,
           "title": "AH Excellent Mini runder chipolataworstje",
@@ -37,10 +25,10 @@
           "expires": "2026-12-20"
         },
         {
-          "product_id": 206969,
-          "title": "AH Excellent Mini hamburger",
+          "product_id": 607370,
+          "title": "AH Excellent Mini varkenshaas",
           "brand": "AH Excellent",
-          "size": "8 stuks",
+          "size": "ca. 150 g",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 2.0,
@@ -82,6 +70,18 @@
           "stock": 1.0,
           "price_was": "3.49",
           "price_now": "1.05",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 206969,
+          "title": "AH Excellent Mini hamburger",
+          "brand": "AH Excellent",
+          "size": "8 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
           "expires": "2026-12-20"
         },
         {
@@ -195,18 +195,6 @@
       ],
       "meat70": [
         {
-          "product_id": 607370,
-          "title": "AH Excellent Mini varkenshaas",
-          "brand": "AH Excellent",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-20"
-        },
-        {
           "product_id": 425152,
           "title": "AH Excellent Mini runder chipolataworstje",
           "brand": "AH Excellent",
@@ -219,10 +207,10 @@
           "expires": "2026-12-20"
         },
         {
-          "product_id": 206969,
-          "title": "AH Excellent Mini hamburger",
+          "product_id": 607370,
+          "title": "AH Excellent Mini varkenshaas",
           "brand": "AH Excellent",
-          "size": "8 stuks",
+          "size": "ca. 150 g",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 2.0,
@@ -264,6 +252,18 @@
           "stock": 1.0,
           "price_was": "3.49",
           "price_now": "1.05",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 206969,
+          "title": "AH Excellent Mini hamburger",
+          "brand": "AH Excellent",
+          "size": "8 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
           "expires": "2026-12-20"
         },
         {
