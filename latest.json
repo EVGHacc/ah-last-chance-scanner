@@ -1,16 +1,16 @@
 {
-  "scheduled_at": "2026-12-20T17:50:00+01:00",
-  "started_at": "2026-12-20T18:08:54.405493+01:00",
-  "completed_at": "2026-12-20T18:08:58.696732+01:00",
-  "delay_seconds": 1134,
-  "late": true,
+  "scheduled_at": "2026-12-20T18:10:00+01:00",
+  "started_at": "2026-12-20T18:11:35.085178+01:00",
+  "completed_at": "2026-12-20T18:11:37.636933+01:00",
+  "delay_seconds": 95,
+  "late": false,
   "status": "OK",
   "stores": [
     {
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 111,
+      "total_items": 110,
       "meat_items": [
         {
           "product_id": 607370,
@@ -155,6 +155,30 @@
       "total_items": 153,
       "meat_items": [
         {
+          "product_id": 602108,
+          "title": "AH Excellent Mini gehaktschnitzel",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "2.49",
+          "price_now": "0.75",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 59703,
+          "title": "AH Excellent Vis gourmetschotel",
+          "brand": "AH Excellent",
+          "size": "ca. 320 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-20"
+        },
+        {
           "product_id": 589120,
           "title": "AH Kipgehakt naturel",
           "brand": "AH",
@@ -227,18 +251,6 @@
           "expires": "2026-12-20"
         },
         {
-          "product_id": 602108,
-          "title": "AH Excellent Mini gehaktschnitzel",
-          "brand": "AH Excellent",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "2.49",
-          "price_now": "1.49",
-          "expires": "2026-12-20"
-        },
-        {
           "product_id": 436749,
           "title": "AH Biologisch Rundertartaar",
           "brand": "AH Biologisch",
@@ -299,18 +311,6 @@
           "expires": "2026-12-20"
         },
         {
-          "product_id": 59703,
-          "title": "AH Excellent Vis gourmetschotel",
-          "brand": "AH Excellent",
-          "size": "ca. 320 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "4.19",
-          "expires": "2026-12-20"
-        },
-        {
           "product_id": 626382,
           "title": "AH Scharrel kipdijfilet",
           "brand": "AH",
@@ -359,7 +359,32 @@
           "expires": "2027-01-07"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 602108,
+          "title": "AH Excellent Mini gehaktschnitzel",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "2.49",
+          "price_now": "0.75",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 59703,
+          "title": "AH Excellent Vis gourmetschotel",
+          "brand": "AH Excellent",
+          "size": "ca. 320 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-20"
+        }
+      ],
       "error": ""
     },
     {
@@ -581,7 +606,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 149,
+      "total_items": 146,
       "meat_items": [
         {
           "product_id": 589124,
@@ -617,18 +642,6 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.39",
-          "expires": "2026-12-20"
-        },
-        {
-          "product_id": 620806,
-          "title": "AH Ovenschotel varkenshaas brie",
-          "brand": "AH",
-          "size": "290 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "4.19",
           "expires": "2026-12-20"
         },
         {
@@ -716,18 +729,6 @@
           "expires": "2026-12-21"
         },
         {
-          "product_id": 620811,
-          "title": "AH Ovenschotel kipfilet knoflook roomsaus",
-          "brand": "AH",
-          "size": "420 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "6.99",
-          "price_now": "5.24",
-          "expires": "2026-12-21"
-        },
-        {
           "product_id": 4011,
           "title": "AH Rundergehakt",
           "brand": "AH",
@@ -749,6 +750,18 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.99",
+          "expires": "2026-12-21"
+        },
+        {
+          "product_id": 620811,
+          "title": "AH Ovenschotel kipfilet knoflook roomsaus",
+          "brand": "AH",
+          "size": "420 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "5.24",
           "expires": "2026-12-21"
         },
         {
@@ -807,7 +820,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 134,
+      "total_items": 136,
       "meat_items": [
         {
           "product_id": 187604,
