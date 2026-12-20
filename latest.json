@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-20T19:00:00+01:00",
-  "started_at": "2026-12-20T19:01:21.107591+01:00",
-  "completed_at": "2026-12-20T19:01:24.278813+01:00",
-  "delay_seconds": 81,
+  "scheduled_at": "2026-12-20T19:05:00+01:00",
+  "started_at": "2026-12-20T19:06:34.663275+01:00",
+  "completed_at": "2026-12-20T19:06:37.976510+01:00",
+  "delay_seconds": 94,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 143,
+      "total_items": 148,
       "meat_items": [
         {
           "product_id": 607370,
@@ -103,7 +103,7 @@
           "size": "150 g",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 8.0,
+          "stock": 14.0,
           "price_was": "2.29",
           "price_now": "1.72",
           "expires": "2026-12-21"
@@ -118,6 +118,18 @@
           "stock": 4.0,
           "price_was": "6.49",
           "price_now": "4.87",
+          "expires": "2026-12-21"
+        },
+        {
+          "product_id": 619329,
+          "title": "AH Gegrilde halve kip naturel",
+          "brand": "AH",
+          "size": "ca. 650 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "8.70",
+          "price_now": "6.53",
           "expires": "2026-12-21"
         },
         {
@@ -189,7 +201,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 144,
+      "total_items": 142,
       "meat_items": [
         {
           "product_id": 561333,
