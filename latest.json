@@ -1,16 +1,16 @@
 {
-  "scheduled_at": "2026-12-20T18:55:00+01:00",
-  "started_at": "2026-12-20T18:56:35.690682+01:00",
-  "completed_at": "2026-12-20T18:56:38.441182+01:00",
-  "delay_seconds": 95,
-  "late": false,
+  "scheduled_at": "2026-12-20T18:35:00+01:00",
+  "started_at": "2026-12-20T18:58:57.903092+01:00",
+  "completed_at": "2026-12-20T18:59:00.676285+01:00",
+  "delay_seconds": 1437,
+  "late": true,
   "status": "OK",
   "stores": [
     {
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 142,
+      "total_items": 143,
       "meat_items": [
         {
           "product_id": 607370,
@@ -97,6 +97,18 @@
           "expires": "2026-12-20"
         },
         {
+          "product_id": 565727,
+          "title": "AH Excellent Mini scharrel kipburgers gekruid",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 8.0,
+          "price_was": "2.29",
+          "price_now": "1.72",
+          "expires": "2026-12-21"
+        },
+        {
           "product_id": 199389,
           "title": "Streeckgenoten Runderzuurvlees",
           "brand": "Streeckgenoten",
@@ -177,7 +189,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 146,
+      "total_items": 144,
       "meat_items": [
         {
           "product_id": 561333,
