@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-20T17:55:00+01:00",
-  "started_at": "2026-12-20T17:56:38.326784+01:00",
-  "completed_at": "2026-12-20T17:56:41.390331+01:00",
-  "delay_seconds": 98,
+  "scheduled_at": "2026-12-20T18:00:00+01:00",
+  "started_at": "2026-12-20T18:01:21.027815+01:00",
+  "completed_at": "2026-12-20T18:01:24.700762+01:00",
+  "delay_seconds": 81,
   "late": false,
   "status": "OK",
   "stores": [
@@ -152,20 +152,8 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 157,
+      "total_items": 155,
       "meat_items": [
-        {
-          "product_id": 364883,
-          "title": "AH Greenfields Hachee",
-          "brand": "AH Greenfields",
-          "size": "ca. 500 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "11.49",
-          "price_now": "3.45",
-          "expires": "2026-12-20"
-        },
         {
           "product_id": 589120,
           "title": "AH Kipgehakt naturel",
@@ -371,27 +359,14 @@
           "expires": "2027-01-07"
         }
       ],
-      "meat70": [
-        {
-          "product_id": 364883,
-          "title": "AH Greenfields Hachee",
-          "brand": "AH Greenfields",
-          "size": "ca. 500 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "11.49",
-          "price_now": "3.45",
-          "expires": "2026-12-20"
-        }
-      ],
+      "meat70": [],
       "error": ""
     },
     {
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 148,
+      "total_items": 151,
       "meat_items": [
         {
           "product_id": 531865,
@@ -526,18 +501,6 @@
           "expires": "2026-12-20"
         },
         {
-          "product_id": 379459,
-          "title": "AH Excellent Mini scharrel kiphaasjes gemarineerd",
-          "brand": "AH Excellent",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "4.39",
-          "price_now": "2.63",
-          "expires": "2026-12-20"
-        },
-        {
           "product_id": 531893,
           "title": "AH Scharrel gerookte kipfiletflakes",
           "brand": "AH",
@@ -618,7 +581,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 154,
+      "total_items": 153,
       "meat_items": [
         {
           "product_id": 589124,
@@ -810,18 +773,6 @@
           "stock": 1.0,
           "price_was": "4.57",
           "price_now": "3.43",
-          "expires": "2026-12-21"
-        },
-        {
-          "product_id": 436758,
-          "title": "AH Biologisch Duitse biefstuk",
-          "brand": "AH Biologisch",
-          "size": "2 stuks",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "5.49",
-          "price_now": "4.12",
           "expires": "2026-12-21"
         },
         {
