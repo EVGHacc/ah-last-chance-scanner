@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-20T18:20:00+01:00",
-  "started_at": "2026-12-20T18:21:17.190615+01:00",
-  "completed_at": "2026-12-20T18:21:20.124053+01:00",
-  "delay_seconds": 77,
+  "scheduled_at": "2026-12-20T18:25:00+01:00",
+  "started_at": "2026-12-20T18:26:36.586306+01:00",
+  "completed_at": "2026-12-20T18:26:40.277546+01:00",
+  "delay_seconds": 96,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 107,
+      "total_items": 116,
       "meat_items": [
         {
           "product_id": 607370,
@@ -152,7 +152,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 152,
+      "total_items": 150,
       "meat_items": [
         {
           "product_id": 59703,
@@ -367,8 +367,68 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 156,
+      "total_items": 164,
       "meat_items": [
+        {
+          "product_id": 206969,
+          "title": "AH Excellent Mini hamburger",
+          "brand": "AH Excellent",
+          "size": "8 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 5.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 364883,
+          "title": "AH Greenfields Hachee",
+          "brand": "AH Greenfields",
+          "size": "ca. 500 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "11.49",
+          "price_now": "3.45",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 607370,
+          "title": "AH Excellent Mini varkenshaas",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 620799,
+          "title": "AH Ovenschotel gehaktballetjes satesaus",
+          "brand": "AH",
+          "size": "375 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 619315,
+          "title": "AH Schnitzel 6 stuks",
+          "brand": "AH",
+          "size": "900 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "9.99",
+          "price_now": "3.00",
+          "expires": "2026-12-20"
+        },
         {
           "product_id": 531865,
           "title": "AH Scharrel kipfiletreepjes gerookt",
@@ -382,39 +442,15 @@
           "expires": "2026-12-20"
         },
         {
-          "product_id": 206969,
-          "title": "AH Excellent Mini hamburger",
+          "product_id": 59703,
+          "title": "AH Excellent Vis gourmetschotel",
           "brand": "AH Excellent",
-          "size": "8 stuks",
+          "size": "ca. 320 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 5.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
-          "expires": "2026-12-20"
-        },
-        {
-          "product_id": 364883,
-          "title": "AH Greenfields Hachee",
-          "brand": "AH Greenfields",
-          "size": "ca. 500 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 4.0,
-          "price_was": "11.49",
-          "price_now": "6.89",
-          "expires": "2026-12-20"
-        },
-        {
-          "product_id": 607370,
-          "title": "AH Excellent Mini varkenshaas",
-          "brand": "AH Excellent",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 3.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
           "expires": "2026-12-20"
         },
         {
@@ -442,30 +478,6 @@
           "expires": "2026-12-20"
         },
         {
-          "product_id": 620799,
-          "title": "AH Ovenschotel gehaktballetjes satesaus",
-          "brand": "AH",
-          "size": "375 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "4.19",
-          "expires": "2026-12-20"
-        },
-        {
-          "product_id": 619315,
-          "title": "AH Schnitzel 6 stuks",
-          "brand": "AH",
-          "size": "900 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "9.99",
-          "price_now": "5.99",
-          "expires": "2026-12-20"
-        },
-        {
           "product_id": 531850,
           "title": "AH Scharrel kipfiletblokjes Thais",
           "brand": "AH",
@@ -475,18 +487,6 @@
           "stock": 1.0,
           "price_was": "5.99",
           "price_now": "3.59",
-          "expires": "2026-12-20"
-        },
-        {
-          "product_id": 59703,
-          "title": "AH Excellent Vis gourmetschotel",
-          "brand": "AH Excellent",
-          "size": "ca. 320 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "4.19",
           "expires": "2026-12-20"
         },
         {
@@ -540,6 +540,66 @@
       ],
       "meat70": [
         {
+          "product_id": 206969,
+          "title": "AH Excellent Mini hamburger",
+          "brand": "AH Excellent",
+          "size": "8 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 5.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 364883,
+          "title": "AH Greenfields Hachee",
+          "brand": "AH Greenfields",
+          "size": "ca. 500 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "11.49",
+          "price_now": "3.45",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 607370,
+          "title": "AH Excellent Mini varkenshaas",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 620799,
+          "title": "AH Ovenschotel gehaktballetjes satesaus",
+          "brand": "AH",
+          "size": "375 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 619315,
+          "title": "AH Schnitzel 6 stuks",
+          "brand": "AH",
+          "size": "900 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "9.99",
+          "price_now": "3.00",
+          "expires": "2026-12-20"
+        },
+        {
           "product_id": 531865,
           "title": "AH Scharrel kipfiletreepjes gerookt",
           "brand": "AH",
@@ -549,6 +609,18 @@
           "stock": 1.0,
           "price_was": "5.49",
           "price_now": "1.65",
+          "expires": "2026-12-20"
+        },
+        {
+          "product_id": 59703,
+          "title": "AH Excellent Vis gourmetschotel",
+          "brand": "AH Excellent",
+          "size": "ca. 320 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
           "expires": "2026-12-20"
         },
         {
@@ -570,7 +642,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 142,
+      "total_items": 141,
       "meat_items": [
         {
           "product_id": 589124,
