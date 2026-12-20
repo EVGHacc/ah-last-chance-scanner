@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-20T19:15:00+01:00",
-  "started_at": "2026-12-20T19:16:18.035713+01:00",
-  "completed_at": "2026-12-20T19:16:21.307370+01:00",
-  "delay_seconds": 78,
+  "scheduled_at": "2026-12-20T19:20:00+01:00",
+  "started_at": "2026-12-20T19:21:22.300888+01:00",
+  "completed_at": "2026-12-20T19:21:26.240322+01:00",
+  "delay_seconds": 82,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 149,
+      "total_items": 150,
       "meat_items": [
         {
           "product_id": 607370,
@@ -116,6 +116,18 @@
           "category": "Vlees",
           "discount_pct": 25.0,
           "stock": 4.0,
+          "price_was": "6.49",
+          "price_now": "4.87",
+          "expires": "2026-12-21"
+        },
+        {
+          "product_id": 436877,
+          "title": "AH Biologisch Rundergehakt balletjes",
+          "brand": "AH Biologisch",
+          "size": "12 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
           "price_was": "6.49",
           "price_now": "4.87",
           "expires": "2026-12-21"
@@ -1062,7 +1074,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 136,
+      "total_items": 138,
       "meat_items": [
         {
           "product_id": 187604,
@@ -1233,6 +1245,18 @@
           "expires": "2026-12-21"
         },
         {
+          "product_id": 160750,
+          "title": "AH Krabbetjes",
+          "brand": "AH",
+          "size": "ca. 360 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 6.0,
+          "price_was": "3.96",
+          "price_now": "2.97",
+          "expires": "2026-12-21"
+        },
+        {
           "product_id": 619311,
           "title": "AH Stoofvlees",
           "brand": "AH",
@@ -1374,6 +1398,18 @@
           "stock": 1.0,
           "price_was": "2.99",
           "price_now": "1.91",
+          "expires": "2026-12-21"
+        },
+        {
+          "product_id": 425633,
+          "title": "AH Varkensribeye naturel",
+          "brand": "AH",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.49",
+          "price_now": "3.37",
           "expires": "2026-12-21"
         },
         {
