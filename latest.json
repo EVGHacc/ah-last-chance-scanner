@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-21T18:10:00+01:00",
-  "started_at": "2026-12-21T18:11:20.780623+01:00",
-  "completed_at": "2026-12-21T18:11:24.502771+01:00",
-  "delay_seconds": 80,
+  "scheduled_at": "2026-12-21T18:15:00+01:00",
+  "started_at": "2026-12-21T18:16:18.720927+01:00",
+  "completed_at": "2026-12-21T18:16:22.513439+01:00",
+  "delay_seconds": 78,
   "late": false,
   "status": "OK",
   "stores": [
@@ -116,8 +116,20 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 203,
+      "total_items": 200,
       "meat_items": [
+        {
+          "product_id": 598620,
+          "title": "AH Filetlapjes à la minute naturel",
+          "brand": "AH",
+          "size": "ca. 350 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "4.11",
+          "price_now": "1.23",
+          "expires": "2026-12-21"
+        },
         {
           "product_id": 562389,
           "title": "AH Rookworst XXL",
@@ -164,18 +176,6 @@
           "stock": 7.0,
           "price_was": "2.99",
           "price_now": "1.79",
-          "expires": "2026-12-21"
-        },
-        {
-          "product_id": 598620,
-          "title": "AH Filetlapjes à la minute naturel",
-          "brand": "AH",
-          "size": "ca. 350 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 3.0,
-          "price_was": "4.11",
-          "price_now": "2.47",
           "expires": "2026-12-21"
         },
         {
@@ -353,7 +353,7 @@
           "size": "300 g",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 5.0,
+          "stock": 4.0,
           "price_was": "3.99",
           "price_now": "2.99",
           "expires": "2026-12-22"
@@ -515,18 +515,6 @@
           "expires": "2026-12-22"
         },
         {
-          "product_id": 620808,
-          "title": "AH Ovenschotel kipfilet tomaat mozzarella",
-          "brand": "AH",
-          "size": "470 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "5.24",
-          "expires": "2026-12-22"
-        },
-        {
           "product_id": 620856,
           "title": "AH Biologisch Kipburger gepaneerd",
           "brand": "AH Biologisch",
@@ -613,6 +601,18 @@
       ],
       "meat70": [
         {
+          "product_id": 598620,
+          "title": "AH Filetlapjes à la minute naturel",
+          "brand": "AH",
+          "size": "ca. 350 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "4.11",
+          "price_now": "1.23",
+          "expires": "2026-12-21"
+        },
+        {
           "product_id": 562389,
           "title": "AH Rookworst XXL",
           "brand": "AH",
@@ -663,10 +663,10 @@
           "brand": "AH Greenfields",
           "size": "ca. 180 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 4.0,
           "price_was": "6.99",
-          "price_now": "4.19",
+          "price_now": "2.10",
           "expires": "2026-12-21"
         },
         {
@@ -675,10 +675,22 @@
           "brand": "AH",
           "size": "ca. 780 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 2.0,
           "price_was": "10.44",
-          "price_now": "6.26",
+          "price_now": "3.13",
+          "expires": "2026-12-21"
+        },
+        {
+          "product_id": 612613,
+          "title": "AH Scharrel kipburger 6 stuks",
+          "brand": "AH",
+          "size": "600 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "7.49",
+          "price_now": "2.25",
           "expires": "2026-12-21"
         },
         {
@@ -751,18 +763,6 @@
           "stock": 1.0,
           "price_was": "2.29",
           "price_now": "1.37",
-          "expires": "2026-12-21"
-        },
-        {
-          "product_id": 612613,
-          "title": "AH Scharrel kipburger 6 stuks",
-          "brand": "AH",
-          "size": "600 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "7.49",
-          "price_now": "4.49",
           "expires": "2026-12-21"
         },
         {
@@ -888,6 +888,42 @@
       ],
       "meat70": [
         {
+          "product_id": 619310,
+          "title": "AH Greenfields Greenfields flat iron steak",
+          "brand": "AH Greenfields",
+          "size": "ca. 180 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-21"
+        },
+        {
+          "product_id": 619330,
+          "title": "AH Gegrilde halve kip sweet chili",
+          "brand": "AH",
+          "size": "ca. 780 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "10.44",
+          "price_now": "3.13",
+          "expires": "2026-12-21"
+        },
+        {
+          "product_id": 612613,
+          "title": "AH Scharrel kipburger 6 stuks",
+          "brand": "AH",
+          "size": "600 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "7.49",
+          "price_now": "2.25",
+          "expires": "2026-12-21"
+        },
+        {
           "product_id": 608012,
           "title": "Unox Kiprookworst",
           "brand": "Unox",
@@ -906,7 +942,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 185,
+      "total_items": 181,
       "meat_items": [
         {
           "product_id": 597949,
@@ -1165,21 +1201,9 @@
           "size": "ca. 360 g",
           "category": "Vlees",
           "discount_pct": 40.0,
-          "stock": 4.0,
+          "stock": 2.0,
           "price_was": "3.96",
           "price_now": "2.38",
-          "expires": "2026-12-21"
-        },
-        {
-          "product_id": 619330,
-          "title": "AH Gegrilde halve kip sweet chili",
-          "brand": "AH",
-          "size": "ca. 780 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "10.44",
-          "price_now": "6.26",
           "expires": "2026-12-21"
         },
         {
@@ -1192,6 +1216,18 @@
           "stock": 1.0,
           "price_was": "8.29",
           "price_now": "4.97",
+          "expires": "2026-12-21"
+        },
+        {
+          "product_id": 619330,
+          "title": "AH Gegrilde halve kip sweet chili",
+          "brand": "AH",
+          "size": "ca. 780 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "10.44",
+          "price_now": "6.26",
           "expires": "2026-12-21"
         },
         {
@@ -1249,7 +1285,7 @@
           "size": "2 stuks",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 2.0,
+          "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.99",
           "expires": "2026-12-21"
@@ -1265,6 +1301,18 @@
           "price_was": "2.99",
           "price_now": "2.24",
           "expires": "2026-12-21"
+        },
+        {
+          "product_id": 59703,
+          "title": "AH Excellent Vis gourmetschotel",
+          "brand": "AH Excellent",
+          "size": "ca. 320 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "4.20",
+          "expires": "2026-12-22"
         },
         {
           "product_id": 477571,
