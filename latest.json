@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-21T19:10:00+01:00",
-  "started_at": "2026-12-21T19:11:20.731979+01:00",
-  "completed_at": "2026-12-21T19:11:26.019049+01:00",
-  "delay_seconds": 80,
+  "scheduled_at": "2026-12-21T19:15:00+01:00",
+  "started_at": "2026-12-21T19:16:16.819959+01:00",
+  "completed_at": "2026-12-21T19:16:20.538330+01:00",
+  "delay_seconds": 76,
   "late": false,
   "status": "OK",
   "stores": [
@@ -141,8 +141,20 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 191,
+      "total_items": 188,
       "meat_items": [
+        {
+          "product_id": 628368,
+          "title": "AH Excellent Mini scharrel kipshoarma",
+          "brand": "AH Excellent",
+          "size": "180 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 7.0,
+          "price_was": "2.99",
+          "price_now": "0.90",
+          "expires": "2026-12-21"
+        },
         {
           "product_id": 598620,
           "title": "AH Filetlapjes à la minute naturel",
@@ -165,6 +177,18 @@
           "stock": 2.0,
           "price_was": "4.49",
           "price_now": "1.35",
+          "expires": "2026-12-21"
+        },
+        {
+          "product_id": 206907,
+          "title": "AH Excellent Gourmschotel populair",
+          "brand": "AH Excellent",
+          "size": "750 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "8.99",
+          "price_now": "2.70",
           "expires": "2026-12-21"
         },
         {
@@ -228,18 +252,6 @@
           "expires": "2026-12-21"
         },
         {
-          "product_id": 628368,
-          "title": "AH Excellent Mini scharrel kipshoarma",
-          "brand": "AH Excellent",
-          "size": "180 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 7.0,
-          "price_was": "2.99",
-          "price_now": "1.79",
-          "expires": "2026-12-21"
-        },
-        {
           "product_id": 451171,
           "title": "AH Kipfiletreepjes",
           "brand": "AH",
@@ -261,18 +273,6 @@
           "stock": 2.0,
           "price_was": "6.79",
           "price_now": "4.07",
-          "expires": "2026-12-21"
-        },
-        {
-          "product_id": 206907,
-          "title": "AH Excellent Gourmschotel populair",
-          "brand": "AH Excellent",
-          "size": "750 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "8.99",
-          "price_now": "5.39",
           "expires": "2026-12-21"
         },
         {
@@ -578,6 +578,18 @@
       ],
       "meat70": [
         {
+          "product_id": 628368,
+          "title": "AH Excellent Mini scharrel kipshoarma",
+          "brand": "AH Excellent",
+          "size": "180 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 7.0,
+          "price_was": "2.99",
+          "price_now": "0.90",
+          "expires": "2026-12-21"
+        },
+        {
           "product_id": 598620,
           "title": "AH Filetlapjes à la minute naturel",
           "brand": "AH",
@@ -599,6 +611,18 @@
           "stock": 2.0,
           "price_was": "4.49",
           "price_now": "1.35",
+          "expires": "2026-12-21"
+        },
+        {
+          "product_id": 206907,
+          "title": "AH Excellent Gourmschotel populair",
+          "brand": "AH Excellent",
+          "size": "750 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "8.99",
+          "price_now": "2.70",
           "expires": "2026-12-21"
         },
         {
@@ -1063,7 +1087,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 171,
+      "total_items": 170,
       "meat_items": [
         {
           "product_id": 602025,
@@ -1338,7 +1362,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 99,
+      "total_items": 101,
       "meat_items": [
         {
           "product_id": 160750,
