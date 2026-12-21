@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-21T17:55:00+01:00",
-  "started_at": "2026-12-21T17:56:44.953953+01:00",
-  "completed_at": "2026-12-21T17:56:47.641364+01:00",
-  "delay_seconds": 104,
+  "scheduled_at": "2026-12-21T18:00:00+01:00",
+  "started_at": "2026-12-21T18:01:37.041451+01:00",
+  "completed_at": "2026-12-21T18:01:40.588026+01:00",
+  "delay_seconds": 97,
   "late": false,
   "status": "OK",
   "stores": [
@@ -128,6 +128,18 @@
           "stock": 2.0,
           "price_was": "4.49",
           "price_now": "1.35",
+          "expires": "2026-12-21"
+        },
+        {
+          "product_id": 531834,
+          "title": "AH Scharrel kipfilet à la minute paprika",
+          "brand": "AH",
+          "size": "ca. 330 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.08",
+          "price_now": "1.82",
           "expires": "2026-12-21"
         },
         {
@@ -260,18 +272,6 @@
           "stock": 1.0,
           "price_was": "2.69",
           "price_now": "1.61",
-          "expires": "2026-12-21"
-        },
-        {
-          "product_id": 531834,
-          "title": "AH Scharrel kipfilet à la minute paprika",
-          "brand": "AH",
-          "size": "ca. 330 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "6.08",
-          "price_now": "3.65",
           "expires": "2026-12-21"
         },
         {
@@ -625,6 +625,18 @@
           "expires": "2026-12-21"
         },
         {
+          "product_id": 531834,
+          "title": "AH Scharrel kipfilet à la minute paprika",
+          "brand": "AH",
+          "size": "ca. 330 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.08",
+          "price_now": "1.82",
+          "expires": "2026-12-21"
+        },
+        {
           "product_id": 556791,
           "title": "AH Scharrel kip provencaalse",
           "brand": "AH",
@@ -643,7 +655,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 153,
+      "total_items": 152,
       "meat_items": [
         {
           "product_id": 619310,
