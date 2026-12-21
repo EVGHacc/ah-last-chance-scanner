@@ -1,7 +1,7 @@
 {
-  "scheduled_at": "2026-12-21T20:00:00+01:00",
-  "started_at": "2026-12-21T20:01:19.423243+01:00",
-  "completed_at": "2026-12-21T20:01:23.888788+01:00",
+  "scheduled_at": "2026-12-21T20:05:00+01:00",
+  "started_at": "2026-12-21T20:06:19.448019+01:00",
+  "completed_at": "2026-12-21T20:06:23.735976+01:00",
   "delay_seconds": 79,
   "late": false,
   "status": "OK",
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 144,
+      "total_items": 147,
       "meat_items": [
         {
           "product_id": 565727,
@@ -1063,7 +1063,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 201,
+      "total_items": 200,
       "meat_items": [
         {
           "product_id": 602025,
@@ -1326,7 +1326,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 147,
+      "total_items": 150,
       "meat_items": [
         {
           "product_id": 160750,
@@ -1362,6 +1362,18 @@
           "stock": 1.0,
           "price_was": "10.44",
           "price_now": "3.13",
+          "expires": "2026-12-21"
+        },
+        {
+          "product_id": 160782,
+          "title": "AH Rookworst",
+          "brand": "AH",
+          "size": "250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "2.99",
+          "price_now": "0.90",
           "expires": "2026-12-21"
         },
         {
@@ -1410,18 +1422,6 @@
           "stock": 1.0,
           "price_was": "3.95",
           "price_now": "1.19",
-          "expires": "2026-12-21"
-        },
-        {
-          "product_id": 160782,
-          "title": "AH Rookworst",
-          "brand": "AH",
-          "size": "250 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "2.99",
-          "price_now": "1.79",
           "expires": "2026-12-21"
         },
         {
@@ -1616,6 +1616,18 @@
           "stock": 1.0,
           "price_was": "10.44",
           "price_now": "3.13",
+          "expires": "2026-12-21"
+        },
+        {
+          "product_id": 160782,
+          "title": "AH Rookworst",
+          "brand": "AH",
+          "size": "250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "2.99",
+          "price_now": "0.90",
           "expires": "2026-12-21"
         },
         {
