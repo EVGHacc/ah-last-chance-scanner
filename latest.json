@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-21T18:35:00+01:00",
-  "started_at": "2026-12-21T18:36:34.562206+01:00",
-  "completed_at": "2026-12-21T18:36:37.488474+01:00",
-  "delay_seconds": 94,
+  "scheduled_at": "2026-12-21T18:40:00+01:00",
+  "started_at": "2026-12-21T18:41:18.841413+01:00",
+  "completed_at": "2026-12-21T18:41:22.763468+01:00",
+  "delay_seconds": 78,
   "late": false,
   "status": "OK",
   "stores": [
@@ -619,7 +619,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 151,
+      "total_items": 155,
       "meat_items": [
         {
           "product_id": 619310,
@@ -667,18 +667,6 @@
           "stock": 2.0,
           "price_was": "2.85",
           "price_now": "1.71",
-          "expires": "2026-12-21"
-        },
-        {
-          "product_id": 123836,
-          "title": "AH Kogelbiefstuk",
-          "brand": "AH",
-          "size": "ca. 270 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "9.86",
-          "price_now": "5.92",
           "expires": "2026-12-21"
         },
         {
@@ -739,6 +727,18 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.39",
+          "expires": "2026-12-21"
+        },
+        {
+          "product_id": 123836,
+          "title": "AH Kogelbiefstuk",
+          "brand": "AH",
+          "size": "ca. 270 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "9.86",
+          "price_now": "5.92",
           "expires": "2026-12-21"
         },
         {
