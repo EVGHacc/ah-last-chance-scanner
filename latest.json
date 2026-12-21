@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-21T20:35:00+01:00",
-  "started_at": "2026-12-21T20:36:18.156927+01:00",
-  "completed_at": "2026-12-21T20:36:20.774279+01:00",
-  "delay_seconds": 78,
+  "scheduled_at": "2026-12-21T20:40:00+01:00",
+  "started_at": "2026-12-21T20:41:21.743970+01:00",
+  "completed_at": "2026-12-21T20:41:25.606336+01:00",
+  "delay_seconds": 81,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 169,
+      "total_items": 174,
       "meat_items": [
         {
           "product_id": 565727,
@@ -46,6 +46,30 @@
           "stock": 3.0,
           "price_was": "3.79",
           "price_now": "2.84",
+          "expires": "2026-12-22"
+        },
+        {
+          "product_id": 238947,
+          "title": "AH Biefstukpuntjes",
+          "brand": "AH",
+          "size": "ca. 300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "8.69",
+          "price_now": "6.52",
+          "expires": "2026-12-22"
+        },
+        {
+          "product_id": 121630,
+          "title": "AH Greenfields Biefstuk",
+          "brand": "AH Greenfields",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "12.99",
+          "price_now": "9.74",
           "expires": "2026-12-22"
         },
         {
@@ -719,18 +743,6 @@
           "expires": "2026-12-21"
         },
         {
-          "product_id": 533081,
-          "title": "AH Kipfilethaasjes",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "5.79",
-          "price_now": "1.74",
-          "expires": "2026-12-21"
-        },
-        {
           "product_id": 565727,
           "title": "AH Excellent Mini scharrel kipburgers gekruid",
           "brand": "AH Excellent",
@@ -812,6 +824,18 @@
           "stock": 1.0,
           "price_was": "5.99",
           "price_now": "1.80",
+          "expires": "2026-12-21"
+        },
+        {
+          "product_id": 533081,
+          "title": "AH Kipfilethaasjes",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.79",
+          "price_now": "1.74",
           "expires": "2026-12-21"
         },
         {
@@ -937,18 +961,6 @@
           "expires": "2026-12-21"
         },
         {
-          "product_id": 533081,
-          "title": "AH Kipfilethaasjes",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "5.79",
-          "price_now": "1.74",
-          "expires": "2026-12-21"
-        },
-        {
           "product_id": 565727,
           "title": "AH Excellent Mini scharrel kipburgers gekruid",
           "brand": "AH Excellent",
@@ -1030,6 +1042,18 @@
           "stock": 1.0,
           "price_was": "5.99",
           "price_now": "1.80",
+          "expires": "2026-12-21"
+        },
+        {
+          "product_id": 533081,
+          "title": "AH Kipfilethaasjes",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.79",
+          "price_now": "1.74",
           "expires": "2026-12-21"
         },
         {
@@ -1314,7 +1338,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 165,
+      "total_items": 166,
       "meat_items": [
         {
           "product_id": 160750,
