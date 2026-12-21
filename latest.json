@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-21T18:40:00+01:00",
-  "started_at": "2026-12-21T18:41:18.841413+01:00",
-  "completed_at": "2026-12-21T18:41:22.763468+01:00",
-  "delay_seconds": 78,
+  "scheduled_at": "2026-12-21T18:45:00+01:00",
+  "started_at": "2026-12-21T18:46:42.996960+01:00",
+  "completed_at": "2026-12-21T18:46:46.433463+01:00",
+  "delay_seconds": 102,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 87,
+      "total_items": 86,
       "meat_items": [
         {
           "product_id": 565727,
@@ -104,7 +104,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 192,
+      "total_items": 191,
       "meat_items": [
         {
           "product_id": 598620,
@@ -619,7 +619,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 155,
+      "total_items": 157,
       "meat_items": [
         {
           "product_id": 619310,
@@ -906,20 +906,8 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 177,
+      "total_items": 174,
       "meat_items": [
-        {
-          "product_id": 597949,
-          "title": "AH Speklapjes a la minute",
-          "brand": "AH",
-          "size": "ca. 350 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 3.0,
-          "price_was": "5.29",
-          "price_now": "3.17",
-          "expires": "2026-12-21"
-        },
         {
           "product_id": 602025,
           "title": "AH Excellent Mini wagyu biefstuk",
@@ -930,6 +918,18 @@
           "stock": 3.0,
           "price_was": "8.29",
           "price_now": "4.97",
+          "expires": "2026-12-21"
+        },
+        {
+          "product_id": 597949,
+          "title": "AH Speklapjes a la minute",
+          "brand": "AH",
+          "size": "ca. 350 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 2.0,
+          "price_was": "5.29",
+          "price_now": "3.17",
           "expires": "2026-12-21"
         },
         {
@@ -1123,18 +1123,6 @@
           "price_was": "3.69",
           "price_now": "2.77",
           "expires": "2026-12-24"
-        },
-        {
-          "product_id": 620854,
-          "title": "AH Scharrel kipflakes BBQ",
-          "brand": "AH",
-          "size": "225 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "2.99",
-          "expires": "2026-12-24"
         }
       ],
       "meat70": [],
@@ -1144,7 +1132,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 99,
+      "total_items": 97,
       "meat_items": [
         {
           "product_id": 160750,
@@ -1288,18 +1276,6 @@
           "stock": 3.0,
           "price_was": "8.99",
           "price_now": "6.06",
-          "expires": "2026-12-22"
-        },
-        {
-          "product_id": 589124,
-          "title": "AH Scharrel kipdijfiletblokjes",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "2.99",
           "expires": "2026-12-22"
         },
         {
