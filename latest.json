@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-21T21:05:00+01:00",
-  "started_at": "2026-12-21T21:06:22.764232+01:00",
-  "completed_at": "2026-12-21T21:06:26.309914+01:00",
-  "delay_seconds": 82,
+  "scheduled_at": "2026-12-21T21:10:00+01:00",
+  "started_at": "2026-12-21T21:11:20.813135+01:00",
+  "completed_at": "2026-12-21T21:11:24.615562+01:00",
+  "delay_seconds": 80,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 187,
+      "total_items": 192,
       "meat_items": [
         {
           "product_id": 565727,
@@ -178,6 +178,18 @@
           "stock": 2.0,
           "price_was": "8.69",
           "price_now": "6.52",
+          "expires": "2026-12-22"
+        },
+        {
+          "product_id": 619336,
+          "title": "AH Scharrel sticky chicken sweet en spicy",
+          "brand": "AH",
+          "size": "ca. 370 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.29",
+          "price_now": "2.10",
           "expires": "2026-12-22"
         },
         {
@@ -1530,7 +1542,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 174,
+      "total_items": 178,
       "meat_items": [
         {
           "product_id": 160750,
@@ -1725,6 +1737,18 @@
           "expires": "2026-12-22"
         },
         {
+          "product_id": 166284,
+          "title": "AH Excellent Hazenrugfilet",
+          "brand": "AH Excellent",
+          "size": "ca. 220 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "11.00",
+          "price_now": "7.42",
+          "expires": "2026-12-22"
+        },
+        {
           "product_id": 531855,
           "title": "AH Scharrel kippenbouten",
           "brand": "AH",
@@ -1794,6 +1818,18 @@
           "stock": 1.0,
           "price_was": "4.49",
           "price_now": "3.37",
+          "expires": "2026-12-22"
+        },
+        {
+          "product_id": 3975,
+          "title": "AH Greenfields Kogelbiefstuk",
+          "brand": "AH Greenfields",
+          "size": "per stuk",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "7.49",
+          "price_now": "5.62",
           "expires": "2026-12-22"
         },
         {
