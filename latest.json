@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-22T20:30:00+01:00",
-  "started_at": "2026-12-22T20:31:20.855755+01:00",
-  "completed_at": "2026-12-22T20:31:25.225035+01:00",
-  "delay_seconds": 80,
+  "scheduled_at": "2026-12-22T20:35:00+01:00",
+  "started_at": "2026-12-22T20:36:19.995971+01:00",
+  "completed_at": "2026-12-22T20:36:23.003898+01:00",
+  "delay_seconds": 79,
   "late": false,
   "status": "OK",
   "stores": [
@@ -968,7 +968,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 187,
+      "total_items": 184,
       "meat_items": [
         {
           "product_id": 206969,
@@ -977,7 +977,7 @@
           "size": "8 stuks",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 8.0,
+          "stock": 6.0,
           "price_was": "3.99",
           "price_now": "1.20",
           "expires": "2026-12-22"
@@ -1195,7 +1195,7 @@
           "size": "8 stuks",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 8.0,
+          "stock": 6.0,
           "price_was": "3.99",
           "price_now": "1.20",
           "expires": "2026-12-22"
@@ -1351,7 +1351,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 180,
+      "total_items": 179,
       "meat_items": [
         {
           "product_id": 531880,
@@ -1363,6 +1363,18 @@
           "stock": 2.0,
           "price_was": "6.69",
           "price_now": "1.81",
+          "expires": "2026-12-22"
+        },
+        {
+          "product_id": 477571,
+          "title": "AH Scharrel gebraden kipfilet caesar",
+          "brand": "AH",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.79",
+          "price_now": "1.14",
           "expires": "2026-12-22"
         },
         {
@@ -1387,18 +1399,6 @@
           "stock": 1.0,
           "price_was": "5.69",
           "price_now": "1.71",
-          "expires": "2026-12-22"
-        },
-        {
-          "product_id": 477571,
-          "title": "AH Scharrel gebraden kipfilet caesar",
-          "brand": "AH",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.79",
-          "price_now": "2.27",
           "expires": "2026-12-22"
         },
         {
@@ -1572,6 +1572,18 @@
           "expires": "2026-12-22"
         },
         {
+          "product_id": 477571,
+          "title": "AH Scharrel gebraden kipfilet caesar",
+          "brand": "AH",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.79",
+          "price_now": "1.14",
+          "expires": "2026-12-22"
+        },
+        {
           "product_id": 519409,
           "title": "Wahid Halal kipmerguez",
           "brand": "Wahid",
@@ -1602,7 +1614,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 164,
+      "total_items": 171,
       "meat_items": [
         {
           "product_id": 531855,
