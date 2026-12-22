@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-22T21:15:00+01:00",
-  "started_at": "2026-12-22T21:16:21.280030+01:00",
-  "completed_at": "2026-12-22T21:16:24.992529+01:00",
-  "delay_seconds": 81,
+  "scheduled_at": "2026-12-22T21:20:00+01:00",
+  "started_at": "2026-12-22T21:21:18.652785+01:00",
+  "completed_at": "2026-12-22T21:21:21.727179+01:00",
+  "delay_seconds": 78,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 182,
+      "total_items": 181,
       "meat_items": [
         {
           "product_id": 610029,
@@ -121,6 +121,18 @@
           "expires": "2026-12-22"
         },
         {
+          "product_id": 165535,
+          "title": "AH Scharrel kipfilet gerookt",
+          "brand": "AH",
+          "size": "ca. 140 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "2.88",
+          "price_now": "0.86",
+          "expires": "2026-12-22"
+        },
+        {
           "product_id": 199777,
           "title": "AH Catalaanse braadworst",
           "brand": "AH",
@@ -142,18 +154,6 @@
           "stock": 1.0,
           "price_was": "12.99",
           "price_now": "3.90",
-          "expires": "2026-12-22"
-        },
-        {
-          "product_id": 165535,
-          "title": "AH Scharrel kipfilet gerookt",
-          "brand": "AH",
-          "size": "ca. 140 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "2.88",
-          "price_now": "1.73",
           "expires": "2026-12-22"
         },
         {
@@ -443,6 +443,18 @@
           "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "2.85",
+          "price_now": "0.86",
+          "expires": "2026-12-22"
+        },
+        {
+          "product_id": 165535,
+          "title": "AH Scharrel kipfilet gerookt",
+          "brand": "AH",
+          "size": "ca. 140 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "2.88",
           "price_now": "0.86",
           "expires": "2026-12-22"
         },
@@ -1542,7 +1554,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 176,
+      "total_items": 177,
       "meat_items": [
         {
           "product_id": 531855,
