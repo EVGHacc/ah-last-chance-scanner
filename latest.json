@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-22T21:35:00+01:00",
-  "started_at": "2026-12-22T21:36:22.830226+01:00",
-  "completed_at": "2026-12-22T21:36:26.605712+01:00",
-  "delay_seconds": 82,
+  "scheduled_at": "2026-12-22T21:40:00+01:00",
+  "started_at": "2026-12-22T21:41:20.060868+01:00",
+  "completed_at": "2026-12-22T21:41:23.836941+01:00",
+  "delay_seconds": 80,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 156,
+      "total_items": 154,
       "meat_items": [
         {
           "product_id": 477571,
@@ -285,7 +285,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 233,
+      "total_items": 232,
       "meat_items": [
         {
           "product_id": 436917,
@@ -728,32 +728,8 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 180,
+      "total_items": 166,
       "meat_items": [
-        {
-          "product_id": 206969,
-          "title": "AH Excellent Mini hamburger",
-          "brand": "AH Excellent",
-          "size": "8 stuks",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 6.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-22"
-        },
-        {
-          "product_id": 583851,
-          "title": "AH Excellent Mini Scharrel kipfrietjes kaas",
-          "brand": "AH Excellent",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 4.0,
-          "price_was": "3.79",
-          "price_now": "1.14",
-          "expires": "2026-12-22"
-        },
         {
           "product_id": 602112,
           "title": "AH Excellent Mini kogelbiefstuk",
@@ -779,25 +755,13 @@
           "expires": "2026-12-22"
         },
         {
-          "product_id": 436917,
-          "title": "AH Kipgehakt naturel",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-22"
-        },
-        {
           "product_id": 619336,
           "title": "AH Scharrel sticky chicken sweet en spicy",
           "brand": "AH",
           "size": "ca. 370 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 2.0,
+          "stock": 1.0,
           "price_was": "3.29",
           "price_now": "0.84",
           "expires": "2026-12-22"
@@ -809,45 +773,9 @@
           "size": "300 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 2.0,
+          "stock": 1.0,
           "price_was": "2.99",
           "price_now": "0.90",
-          "expires": "2026-12-22"
-        },
-        {
-          "product_id": 560559,
-          "title": "AH Scharrel kipburger smokey 2 stuks",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "2.99",
-          "price_now": "0.90",
-          "expires": "2026-12-22"
-        },
-        {
-          "product_id": 620800,
-          "title": "AH Ovenschotel gehaktballetjes tomatensaus",
-          "brand": "AH",
-          "size": "400 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "2.10",
-          "expires": "2026-12-22"
-        },
-        {
-          "product_id": 561195,
-          "title": "AH Gemengd gehakt",
-          "brand": "AH",
-          "size": "175 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "2.19",
-          "price_now": "0.66",
           "expires": "2026-12-22"
         },
         {
@@ -949,30 +877,6 @@
       ],
       "meat70": [
         {
-          "product_id": 206969,
-          "title": "AH Excellent Mini hamburger",
-          "brand": "AH Excellent",
-          "size": "8 stuks",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 6.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-22"
-        },
-        {
-          "product_id": 583851,
-          "title": "AH Excellent Mini Scharrel kipfrietjes kaas",
-          "brand": "AH Excellent",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 4.0,
-          "price_was": "3.79",
-          "price_now": "1.14",
-          "expires": "2026-12-22"
-        },
-        {
           "product_id": 602112,
           "title": "AH Excellent Mini kogelbiefstuk",
           "brand": "AH Excellent",
@@ -997,25 +901,13 @@
           "expires": "2026-12-22"
         },
         {
-          "product_id": 436917,
-          "title": "AH Kipgehakt naturel",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-22"
-        },
-        {
           "product_id": 619336,
           "title": "AH Scharrel sticky chicken sweet en spicy",
           "brand": "AH",
           "size": "ca. 370 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 2.0,
+          "stock": 1.0,
           "price_was": "3.29",
           "price_now": "0.84",
           "expires": "2026-12-22"
@@ -1027,45 +919,9 @@
           "size": "300 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 2.0,
+          "stock": 1.0,
           "price_was": "2.99",
           "price_now": "0.90",
-          "expires": "2026-12-22"
-        },
-        {
-          "product_id": 560559,
-          "title": "AH Scharrel kipburger smokey 2 stuks",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "2.99",
-          "price_now": "0.90",
-          "expires": "2026-12-22"
-        },
-        {
-          "product_id": 620800,
-          "title": "AH Ovenschotel gehaktballetjes tomatensaus",
-          "brand": "AH",
-          "size": "400 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "2.10",
-          "expires": "2026-12-22"
-        },
-        {
-          "product_id": 561195,
-          "title": "AH Gemengd gehakt",
-          "brand": "AH",
-          "size": "175 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "2.19",
-          "price_now": "0.66",
           "expires": "2026-12-22"
         },
         {
@@ -1350,7 +1206,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 175,
+      "total_items": 174,
       "meat_items": [
         {
           "product_id": 531855,
