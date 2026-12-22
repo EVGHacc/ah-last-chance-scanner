@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-22T19:10:00+01:00",
-  "started_at": "2026-12-22T19:11:26.264069+01:00",
-  "completed_at": "2026-12-22T19:11:29.918726+01:00",
-  "delay_seconds": 86,
+  "scheduled_at": "2026-12-22T19:15:00+01:00",
+  "started_at": "2026-12-22T19:16:18.065396+01:00",
+  "completed_at": "2026-12-22T19:16:21.791568+01:00",
+  "delay_seconds": 78,
   "late": false,
   "status": "OK",
   "stores": [
@@ -82,6 +82,18 @@
           "stock": 2.0,
           "price_was": "2.99",
           "price_now": "0.90",
+          "expires": "2026-12-22"
+        },
+        {
+          "product_id": 436751,
+          "title": "AH Biologisch Runderbraadworst",
+          "brand": "AH Biologisch",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.99",
+          "price_now": "1.50",
           "expires": "2026-12-22"
         },
         {
@@ -166,18 +178,6 @@
           "stock": 1.0,
           "price_was": "9.99",
           "price_now": "4.80",
-          "expires": "2026-12-22"
-        },
-        {
-          "product_id": 436751,
-          "title": "AH Biologisch Runderbraadworst",
-          "brand": "AH Biologisch",
-          "size": "2 stuks",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "4.99",
-          "price_now": "2.99",
           "expires": "2026-12-22"
         },
         {
@@ -456,6 +456,18 @@
           "stock": 2.0,
           "price_was": "2.99",
           "price_now": "0.90",
+          "expires": "2026-12-22"
+        },
+        {
+          "product_id": 436751,
+          "title": "AH Biologisch Runderbraadworst",
+          "brand": "AH Biologisch",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.99",
+          "price_now": "1.50",
           "expires": "2026-12-22"
         },
         {
@@ -1435,20 +1447,8 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 161,
+      "total_items": 159,
       "meat_items": [
-        {
-          "product_id": 619325,
-          "title": "AH Rundergehakt Italiaanse stijl",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "4.99",
-          "price_now": "1.50",
-          "expires": "2026-12-22"
-        },
         {
           "product_id": 531880,
           "title": "AH Scharrel kipdrumsticks gemarineerd",
@@ -1462,15 +1462,15 @@
           "expires": "2026-12-22"
         },
         {
-          "product_id": 556724,
-          "title": "AH Scharrel kipburger jalapeño 2 stuks",
+          "product_id": 619325,
+          "title": "AH Rundergehakt Italiaanse stijl",
           "brand": "AH",
-          "size": "200 g",
+          "size": "300 g",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 1.0,
-          "price_was": "2.85",
-          "price_now": "0.86",
+          "price_was": "4.99",
+          "price_now": "1.50",
           "expires": "2026-12-22"
         },
         {
@@ -1668,18 +1668,6 @@
       ],
       "meat70": [
         {
-          "product_id": 619325,
-          "title": "AH Rundergehakt Italiaanse stijl",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "4.99",
-          "price_now": "1.50",
-          "expires": "2026-12-22"
-        },
-        {
           "product_id": 531880,
           "title": "AH Scharrel kipdrumsticks gemarineerd",
           "brand": "AH",
@@ -1692,15 +1680,15 @@
           "expires": "2026-12-22"
         },
         {
-          "product_id": 556724,
-          "title": "AH Scharrel kipburger jalapeño 2 stuks",
+          "product_id": 619325,
+          "title": "AH Rundergehakt Italiaanse stijl",
           "brand": "AH",
-          "size": "200 g",
+          "size": "300 g",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 1.0,
-          "price_was": "2.85",
-          "price_now": "0.86",
+          "price_was": "4.99",
+          "price_now": "1.50",
           "expires": "2026-12-22"
         }
       ],
@@ -1710,7 +1698,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 102,
+      "total_items": 101,
       "meat_items": [
         {
           "product_id": 531855,
