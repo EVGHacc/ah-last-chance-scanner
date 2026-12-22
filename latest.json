@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-22T20:05:00+01:00",
-  "started_at": "2026-12-22T20:06:54.978770+01:00",
-  "completed_at": "2026-12-22T20:06:58.576168+01:00",
-  "delay_seconds": 114,
+  "scheduled_at": "2026-12-22T20:10:00+01:00",
+  "started_at": "2026-12-22T20:11:17.453791+01:00",
+  "completed_at": "2026-12-22T20:11:21.479279+01:00",
+  "delay_seconds": 77,
   "late": false,
   "status": "OK",
   "stores": [
@@ -537,7 +537,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 238,
+      "total_items": 236,
       "meat_items": [
         {
           "product_id": 436917,
@@ -657,18 +657,6 @@
           "stock": 1.0,
           "price_was": "5.49",
           "price_now": "1.65",
-          "expires": "2026-12-22"
-        },
-        {
-          "product_id": 232208,
-          "title": "AH Varkenshaas",
-          "brand": "AH",
-          "size": "ca. 480 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "6.49",
-          "price_now": "1.95",
           "expires": "2026-12-22"
         },
         {
@@ -959,18 +947,6 @@
           "stock": 1.0,
           "price_was": "5.49",
           "price_now": "1.65",
-          "expires": "2026-12-22"
-        },
-        {
-          "product_id": 232208,
-          "title": "AH Varkenshaas",
-          "brand": "AH",
-          "size": "ca. 480 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "6.49",
-          "price_now": "1.95",
           "expires": "2026-12-22"
         },
         {
@@ -1638,7 +1614,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 156,
+      "total_items": 157,
       "meat_items": [
         {
           "product_id": 531855,
@@ -1746,6 +1722,18 @@
           "stock": 2.0,
           "price_was": "3.79",
           "price_now": "2.84",
+          "expires": "2026-12-23"
+        },
+        {
+          "product_id": 169422,
+          "title": "AH Varkensbraadworst",
+          "brand": "AH",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "2.35",
+          "price_now": "1.76",
           "expires": "2026-12-23"
         },
         {
