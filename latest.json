@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-22T17:50:00+01:00",
-  "started_at": "2026-12-22T17:51:16.156665+01:00",
-  "completed_at": "2026-12-22T17:51:19.317333+01:00",
-  "delay_seconds": 76,
+  "scheduled_at": "2026-12-22T17:55:00+01:00",
+  "started_at": "2026-12-22T17:56:17.144822+01:00",
+  "completed_at": "2026-12-22T17:56:20.955823+01:00",
+  "delay_seconds": 77,
   "late": false,
   "status": "OK",
   "stores": [
@@ -212,7 +212,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 210,
+      "total_items": 207,
       "meat_items": [
         {
           "product_id": 436917,
@@ -503,18 +503,6 @@
           "expires": "2026-12-23"
         },
         {
-          "product_id": 169172,
-          "title": "AH Rundertartaar",
-          "brand": "AH",
-          "size": "2 stuks",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "3.99",
-          "price_now": "2.99",
-          "expires": "2026-12-23"
-        },
-        {
           "product_id": 531850,
           "title": "AH Scharrel kipfiletblokjes Thais",
           "brand": "AH",
@@ -551,22 +539,22 @@
           "expires": "2026-12-23"
         },
         {
-          "product_id": 620795,
-          "title": "AH Ovenschotel kipdijfilet Aziatische stijl",
-          "brand": "AH",
-          "size": "355 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "5.24",
-          "expires": "2026-12-23"
-        },
-        {
           "product_id": 619320,
           "title": "AH Biologisch Gemengd gehakt",
           "brand": "AH Biologisch",
           "size": "250 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
+          "expires": "2026-12-23"
+        },
+        {
+          "product_id": 169172,
+          "title": "AH Rundertartaar",
+          "brand": "AH",
+          "size": "2 stuks",
           "category": "Vlees",
           "discount_pct": 25.0,
           "stock": 1.0,
