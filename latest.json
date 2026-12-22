@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-22T18:20:00+01:00",
-  "started_at": "2026-12-22T18:21:16.227207+01:00",
-  "completed_at": "2026-12-22T18:21:18.875014+01:00",
-  "delay_seconds": 76,
+  "scheduled_at": "2026-12-22T18:25:00+01:00",
+  "started_at": "2026-12-22T18:26:18.007204+01:00",
+  "completed_at": "2026-12-22T18:26:20.984993+01:00",
+  "delay_seconds": 78,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 131,
+      "total_items": 137,
       "meat_items": [
         {
           "product_id": 622556,
@@ -237,7 +237,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 204,
+      "total_items": 203,
       "meat_items": [
         {
           "product_id": 436917,
@@ -552,18 +552,6 @@
           "expires": "2026-12-23"
         },
         {
-          "product_id": 619320,
-          "title": "AH Biologisch Gemengd gehakt",
-          "brand": "AH Biologisch",
-          "size": "250 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "2.99",
-          "expires": "2026-12-23"
-        },
-        {
           "product_id": 169172,
           "title": "AH Rundertartaar",
           "brand": "AH",
@@ -704,7 +692,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 139,
+      "total_items": 138,
       "meat_items": [
         {
           "product_id": 560559,
@@ -1242,7 +1230,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 88,
+      "total_items": 91,
       "meat_items": [
         {
           "product_id": 531855,
@@ -1326,6 +1314,18 @@
           "stock": 3.0,
           "price_was": "3.79",
           "price_now": "2.84",
+          "expires": "2026-12-23"
+        },
+        {
+          "product_id": 409252,
+          "title": "AH Excellent Mini zalmblokjes",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "5.19",
+          "price_now": "3.89",
           "expires": "2026-12-23"
         },
         {
