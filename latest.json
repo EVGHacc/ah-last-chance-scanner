@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-22T18:00:00+01:00",
-  "started_at": "2026-12-22T18:01:25.145943+01:00",
-  "completed_at": "2026-12-22T18:01:28.223335+01:00",
-  "delay_seconds": 85,
+  "scheduled_at": "2026-12-22T18:05:00+01:00",
+  "started_at": "2026-12-22T18:06:39.907988+01:00",
+  "completed_at": "2026-12-22T18:06:42.696750+01:00",
+  "delay_seconds": 99,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 114,
+      "total_items": 115,
       "meat_items": [
         {
           "product_id": 610029,
@@ -467,18 +467,6 @@
           "expires": "2026-12-23"
         },
         {
-          "product_id": 531825,
-          "title": "AH Scharrel kipfilet",
-          "brand": "AH",
-          "size": "800 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 3.0,
-          "price_was": "9.15",
-          "price_now": "6.86",
-          "expires": "2026-12-23"
-        },
-        {
           "product_id": 436756,
           "title": "AH Biologisch Hamburger 2 stuks",
           "brand": "AH Biologisch",
@@ -512,6 +500,18 @@
           "stock": 2.0,
           "price_was": "5.99",
           "price_now": "4.49",
+          "expires": "2026-12-23"
+        },
+        {
+          "product_id": 531825,
+          "title": "AH Scharrel kipfilet",
+          "brand": "AH",
+          "size": "800 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "9.15",
+          "price_now": "6.86",
           "expires": "2026-12-23"
         },
         {
@@ -857,20 +857,8 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 172,
+      "total_items": 169,
       "meat_items": [
-        {
-          "product_id": 569380,
-          "title": "Cucina Kipshoarma",
-          "brand": "Cucina",
-          "size": "ca. 400 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "14.98",
-          "price_now": "4.49",
-          "expires": "2026-12-22"
-        },
         {
           "product_id": 619325,
           "title": "AH Rundergehakt Italiaanse stijl",
@@ -1124,27 +1112,14 @@
           "expires": "2026-12-25"
         }
       ],
-      "meat70": [
-        {
-          "product_id": 569380,
-          "title": "Cucina Kipshoarma",
-          "brand": "Cucina",
-          "size": "ca. 400 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "14.98",
-          "price_now": "4.49",
-          "expires": "2026-12-22"
-        }
-      ],
+      "meat70": [],
       "error": ""
     },
     {
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 85,
+      "total_items": 86,
       "meat_items": [
         {
           "product_id": 531855,
