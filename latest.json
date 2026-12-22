@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-22T19:35:00+01:00",
-  "started_at": "2026-12-22T19:36:46.843864+01:00",
-  "completed_at": "2026-12-22T19:36:49.485289+01:00",
-  "delay_seconds": 106,
+  "scheduled_at": "2026-12-22T19:40:00+01:00",
+  "started_at": "2026-12-22T19:41:20.787498+01:00",
+  "completed_at": "2026-12-22T19:41:24.281155+01:00",
+  "delay_seconds": 80,
   "late": false,
   "status": "OK",
   "stores": [
@@ -561,7 +561,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 189,
+      "total_items": 188,
       "meat_items": [
         {
           "product_id": 436917,
@@ -1698,7 +1698,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 114,
+      "total_items": 116,
       "meat_items": [
         {
           "product_id": 531855,
@@ -1779,7 +1779,7 @@
           "size": "ca. 200 g",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 3.0,
+          "stock": 2.0,
           "price_was": "3.79",
           "price_now": "2.84",
           "expires": "2026-12-23"
@@ -1806,6 +1806,18 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.99",
+          "expires": "2026-12-23"
+        },
+        {
+          "product_id": 4041,
+          "title": "AH Schouderkarbonade",
+          "brand": "AH",
+          "size": "ca. 427 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.57",
+          "price_now": "3.43",
           "expires": "2026-12-23"
         },
         {
@@ -1866,6 +1878,18 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "5.24",
+          "expires": "2026-12-23"
+        },
+        {
+          "product_id": 212143,
+          "title": "AH Runderreepjes naturel",
+          "brand": "AH",
+          "size": "350 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "8.75",
+          "price_now": "6.56",
           "expires": "2026-12-23"
         },
         {
