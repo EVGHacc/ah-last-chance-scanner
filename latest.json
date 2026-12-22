@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-22T18:15:00+01:00",
-  "started_at": "2026-12-22T18:16:43.783148+01:00",
-  "completed_at": "2026-12-22T18:16:47.433850+01:00",
-  "delay_seconds": 103,
+  "scheduled_at": "2026-12-22T18:20:00+01:00",
+  "started_at": "2026-12-22T18:21:16.227207+01:00",
+  "completed_at": "2026-12-22T18:21:18.875014+01:00",
+  "delay_seconds": 76,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 130,
+      "total_items": 131,
       "meat_items": [
         {
           "product_id": 622556,
@@ -22,6 +22,18 @@
           "stock": 3.0,
           "price_was": "4.99",
           "price_now": "1.50",
+          "expires": "2026-12-22"
+        },
+        {
+          "product_id": 477571,
+          "title": "AH Scharrel gebraden kipfilet caesar",
+          "brand": "AH",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.79",
+          "price_now": "1.14",
           "expires": "2026-12-22"
         },
         {
@@ -70,18 +82,6 @@
           "stock": 2.0,
           "price_was": "2.99",
           "price_now": "1.79",
-          "expires": "2026-12-22"
-        },
-        {
-          "product_id": 477571,
-          "title": "AH Scharrel gebraden kipfilet caesar",
-          "brand": "AH",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "3.79",
-          "price_now": "2.27",
           "expires": "2026-12-22"
         },
         {
@@ -217,6 +217,18 @@
           "price_was": "4.99",
           "price_now": "1.50",
           "expires": "2026-12-22"
+        },
+        {
+          "product_id": 477571,
+          "title": "AH Scharrel gebraden kipfilet caesar",
+          "brand": "AH",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.79",
+          "price_now": "1.14",
+          "expires": "2026-12-22"
         }
       ],
       "error": ""
@@ -225,7 +237,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 205,
+      "total_items": 204,
       "meat_items": [
         {
           "product_id": 436917,
@@ -441,18 +453,6 @@
           "stock": 6.0,
           "price_was": "5.49",
           "price_now": "1.65",
-          "expires": "2026-12-23"
-        },
-        {
-          "product_id": 620797,
-          "title": "AH Ovenschotel kipfilet tomaat mascarpone",
-          "brand": "AH",
-          "size": "420 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "4.19",
           "expires": "2026-12-23"
         },
         {
@@ -704,7 +704,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 140,
+      "total_items": 139,
       "meat_items": [
         {
           "product_id": 560559,
@@ -728,18 +728,6 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "2.10",
-          "expires": "2026-12-22"
-        },
-        {
-          "product_id": 370827,
-          "title": "AH Gehaktballen",
-          "brand": "AH",
-          "size": "8 stuks",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "8.49",
-          "price_now": "2.55",
           "expires": "2026-12-22"
         },
         {
@@ -973,18 +961,6 @@
           "expires": "2026-12-22"
         },
         {
-          "product_id": 370827,
-          "title": "AH Gehaktballen",
-          "brand": "AH",
-          "size": "8 stuks",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "8.49",
-          "price_now": "2.55",
-          "expires": "2026-12-22"
-        },
-        {
           "product_id": 608012,
           "title": "Unox Kiprookworst",
           "brand": "Unox",
@@ -1003,7 +979,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 169,
+      "total_items": 167,
       "meat_items": [
         {
           "product_id": 619325,
@@ -1011,10 +987,10 @@
           "brand": "AH",
           "size": "300 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 3.0,
           "price_was": "4.99",
-          "price_now": "2.99",
+          "price_now": "1.50",
           "expires": "2026-12-22"
         },
         {
@@ -1222,18 +1198,6 @@
           "expires": "2026-12-23"
         },
         {
-          "product_id": 531834,
-          "title": "AH Scharrel kipfilet à la minute paprika",
-          "brand": "AH",
-          "size": "ca. 330 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "6.08",
-          "price_now": "4.56",
-          "expires": "2026-12-23"
-        },
-        {
           "product_id": 531864,
           "title": "AH Scharrel kipfilet plakjes gerookt",
           "brand": "AH",
@@ -1258,7 +1222,20 @@
           "expires": "2026-12-25"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 619325,
+          "title": "AH Rundergehakt Italiaanse stijl",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "4.99",
+          "price_now": "1.50",
+          "expires": "2026-12-22"
+        }
+      ],
       "error": ""
     },
     {
@@ -1273,10 +1250,10 @@
           "brand": "AH",
           "size": "ca. 1500 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 11.0,
           "price_was": "8.99",
-          "price_now": "4.85",
+          "price_now": "2.43",
           "expires": "2026-12-22"
         },
         {
@@ -1412,7 +1389,20 @@
           "expires": "2026-12-24"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 531855,
+          "title": "AH Scharrel kippenbouten",
+          "brand": "AH",
+          "size": "ca. 1500 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 11.0,
+          "price_was": "8.99",
+          "price_now": "2.43",
+          "expires": "2026-12-22"
+        }
+      ],
       "error": ""
     }
   ],
