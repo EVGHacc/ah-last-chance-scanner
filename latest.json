@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-23T19:50:00+01:00",
-  "started_at": "2026-12-23T19:51:19.673628+01:00",
-  "completed_at": "2026-12-23T19:51:23.231855+01:00",
-  "delay_seconds": 79,
+  "scheduled_at": "2026-12-23T19:55:00+01:00",
+  "started_at": "2026-12-23T19:56:28.329078+01:00",
+  "completed_at": "2026-12-23T19:56:31.514577+01:00",
+  "delay_seconds": 88,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 147,
+      "total_items": 148,
       "meat_items": [
         {
           "product_id": 160750,
@@ -145,6 +145,18 @@
           "expires": "2026-12-24"
         },
         {
+          "product_id": 192045,
+          "title": "AH Varkens chipolataworstjes",
+          "brand": "AH",
+          "size": "8 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.29",
+          "price_now": "2.47",
+          "expires": "2026-12-24"
+        },
+        {
           "product_id": 206954,
           "title": "AH Excellent Gourmschotel feestelijk",
           "brand": "AH Excellent",
@@ -261,7 +273,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 191,
+      "total_items": 187,
       "meat_items": [
         {
           "product_id": 118764,
@@ -404,7 +416,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 152,
+      "total_items": 151,
       "meat_items": [
         {
           "product_id": 589120,
@@ -643,7 +655,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 173,
+      "total_items": 172,
       "meat_items": [
         {
           "product_id": 477571,
@@ -667,18 +679,6 @@
           "stock": 1.0,
           "price_was": "6.29",
           "price_now": "1.89",
-          "expires": "2026-12-23"
-        },
-        {
-          "product_id": 119764,
-          "title": "AH Varkensschnitzel",
-          "brand": "AH",
-          "size": "ca. 285 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "3.94",
-          "price_now": "1.18",
           "expires": "2026-12-23"
         },
         {
@@ -828,18 +828,6 @@
           "expires": "2026-12-23"
         },
         {
-          "product_id": 119764,
-          "title": "AH Varkensschnitzel",
-          "brand": "AH",
-          "size": "ca. 285 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "3.94",
-          "price_now": "1.18",
-          "expires": "2026-12-23"
-        },
-        {
           "product_id": 238946,
           "title": "AH Rundersoepballetjes",
           "brand": "AH",
@@ -870,7 +858,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 174,
+      "total_items": 175,
       "meat_items": [
         {
           "product_id": 477571,
