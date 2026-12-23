@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-23T19:30:00+01:00",
-  "started_at": "2026-12-23T19:31:20.104939+01:00",
-  "completed_at": "2026-12-23T19:31:22.666444+01:00",
-  "delay_seconds": 80,
+  "scheduled_at": "2026-12-23T19:35:00+01:00",
+  "started_at": "2026-12-23T19:36:23.620043+01:00",
+  "completed_at": "2026-12-23T19:36:26.355322+01:00",
+  "delay_seconds": 83,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 108,
+      "total_items": 110,
       "meat_items": [
         {
           "product_id": 160750,
@@ -930,7 +930,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 122,
+      "total_items": 123,
       "meat_items": [
         {
           "product_id": 477571,
@@ -1158,6 +1158,18 @@
           "stock": 1.0,
           "price_was": "4.99",
           "price_now": "3.74",
+          "expires": "2026-12-24"
+        },
+        {
+          "product_id": 192050,
+          "title": "AH Greenfields Rundergehakt",
+          "brand": "AH Greenfields",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "5.99",
+          "price_now": "4.49",
           "expires": "2026-12-24"
         },
         {
