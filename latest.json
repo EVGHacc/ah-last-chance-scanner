@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-23T18:10:00+01:00",
-  "started_at": "2026-12-23T18:11:16.221709+01:00",
-  "completed_at": "2026-12-23T18:11:18.983651+01:00",
-  "delay_seconds": 76,
+  "scheduled_at": "2026-12-23T18:15:00+01:00",
+  "started_at": "2026-12-23T18:16:35.093691+01:00",
+  "completed_at": "2026-12-23T18:16:38.286318+01:00",
+  "delay_seconds": 95,
   "late": false,
   "status": "OK",
   "stores": [
@@ -18,10 +18,22 @@
           "brand": "AH",
           "size": "ca. 360 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 4.0,
           "price_was": "3.96",
-          "price_now": "2.38",
+          "price_now": "1.19",
+          "expires": "2026-12-23"
+        },
+        {
+          "product_id": 477571,
+          "title": "AH Scharrel gebraden kipfilet caesar",
+          "brand": "AH",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.79",
+          "price_now": "1.14",
           "expires": "2026-12-23"
         },
         {
@@ -34,18 +46,6 @@
           "stock": 4.0,
           "price_was": "3.45",
           "price_now": "2.07",
-          "expires": "2026-12-23"
-        },
-        {
-          "product_id": 477571,
-          "title": "AH Scharrel gebraden kipfilet caesar",
-          "brand": "AH",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "3.79",
-          "price_now": "2.27",
           "expires": "2026-12-23"
         },
         {
@@ -133,7 +133,32 @@
           "expires": "2026-12-24"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 160750,
+          "title": "AH Krabbetjes",
+          "brand": "AH",
+          "size": "ca. 360 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "3.96",
+          "price_now": "1.19",
+          "expires": "2026-12-23"
+        },
+        {
+          "product_id": 477571,
+          "title": "AH Scharrel gebraden kipfilet caesar",
+          "brand": "AH",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.79",
+          "price_now": "1.14",
+          "expires": "2026-12-23"
+        }
+      ],
       "error": ""
     },
     {
@@ -142,6 +167,18 @@
       "fetched": true,
       "total_items": 175,
       "meat_items": [
+        {
+          "product_id": 531850,
+          "title": "AH Scharrel kipfiletblokjes Thais",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "5.99",
+          "price_now": "1.80",
+          "expires": "2026-12-23"
+        },
         {
           "product_id": 540556,
           "title": "AH Excellent Mini scharrel krokante kipburger",
@@ -164,18 +201,6 @@
           "stock": 2.0,
           "price_was": "4.39",
           "price_now": "2.63",
-          "expires": "2026-12-23"
-        },
-        {
-          "product_id": 531850,
-          "title": "AH Scharrel kipfiletblokjes Thais",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "5.99",
-          "price_now": "3.59",
           "expires": "2026-12-23"
         },
         {
@@ -203,6 +228,18 @@
           "expires": "2026-12-23"
         },
         {
+          "product_id": 531872,
+          "title": "AH Scharrel kipburger gepaneerd 4 stuks",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "5.49",
+          "price_now": "3.29",
+          "expires": "2026-12-23"
+        },
+        {
           "product_id": 118764,
           "title": "AH Biologisch Rundersoepballetjes",
           "brand": "AH Biologisch",
@@ -212,18 +249,6 @@
           "stock": 1.0,
           "price_was": "4.49",
           "price_now": "2.69",
-          "expires": "2026-12-23"
-        },
-        {
-          "product_id": 531872,
-          "title": "AH Scharrel kipburger gepaneerd 4 stuks",
-          "brand": "AH",
-          "size": "400 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "5.49",
-          "price_now": "4.12",
           "expires": "2026-12-23"
         },
         {
@@ -335,7 +360,20 @@
           "expires": "2027-01-07"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 531850,
+          "title": "AH Scharrel kipfiletblokjes Thais",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "5.99",
+          "price_now": "1.80",
+          "expires": "2026-12-23"
+        }
+      ],
       "error": ""
     },
     {
@@ -344,6 +382,30 @@
       "fetched": true,
       "total_items": 130,
       "meat_items": [
+        {
+          "product_id": 620799,
+          "title": "AH Ovenschotel gehaktballetjes satesaus",
+          "brand": "AH",
+          "size": "375 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-23"
+        },
+        {
+          "product_id": 517083,
+          "title": "AH Biologisch Scharrel kipgehakt",
+          "brand": "AH Biologisch",
+          "size": "250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.99",
+          "price_now": "1.80",
+          "expires": "2026-12-23"
+        },
         {
           "product_id": 589120,
           "title": "AH Kipgehakt naturel",
@@ -381,18 +443,6 @@
           "expires": "2026-12-23"
         },
         {
-          "product_id": 620799,
-          "title": "AH Ovenschotel gehaktballetjes satesaus",
-          "brand": "AH",
-          "size": "375 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "4.19",
-          "expires": "2026-12-23"
-        },
-        {
           "product_id": 477571,
           "title": "AH Scharrel gebraden kipfilet caesar",
           "brand": "AH",
@@ -414,18 +464,6 @@
           "stock": 1.0,
           "price_was": "8.75",
           "price_now": "5.25",
-          "expires": "2026-12-23"
-        },
-        {
-          "product_id": 517083,
-          "title": "AH Biologisch Scharrel kipgehakt",
-          "brand": "AH Biologisch",
-          "size": "250 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "5.99",
-          "price_now": "3.59",
           "expires": "2026-12-23"
         },
         {
@@ -538,6 +576,30 @@
         }
       ],
       "meat70": [
+        {
+          "product_id": 620799,
+          "title": "AH Ovenschotel gehaktballetjes satesaus",
+          "brand": "AH",
+          "size": "375 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-23"
+        },
+        {
+          "product_id": 517083,
+          "title": "AH Biologisch Scharrel kipgehakt",
+          "brand": "AH Biologisch",
+          "size": "250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.99",
+          "price_now": "1.80",
+          "expires": "2026-12-23"
+        },
         {
           "product_id": 608012,
           "title": "Unox Kiprookworst",
@@ -759,7 +821,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 117,
+      "total_items": 122,
       "meat_items": [
         {
           "product_id": 619304,
