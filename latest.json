@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-23T19:10:00+01:00",
-  "started_at": "2026-12-23T19:11:19.329309+01:00",
-  "completed_at": "2026-12-23T19:11:22.951868+01:00",
-  "delay_seconds": 79,
+  "scheduled_at": "2026-12-23T19:15:00+01:00",
+  "started_at": "2026-12-23T19:16:16.124381+01:00",
+  "completed_at": "2026-12-23T19:16:19.181974+01:00",
+  "delay_seconds": 76,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 100,
+      "total_items": 104,
       "meat_items": [
         {
           "product_id": 160750,
@@ -978,7 +978,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 115,
+      "total_items": 116,
       "meat_items": [
         {
           "product_id": 477571,
@@ -1086,6 +1086,18 @@
           "stock": 2.0,
           "price_was": "4.49",
           "price_now": "3.37",
+          "expires": "2026-12-24"
+        },
+        {
+          "product_id": 436749,
+          "title": "AH Biologisch Rundertartaar",
+          "brand": "AH Biologisch",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "6.49",
+          "price_now": "4.87",
           "expires": "2026-12-24"
         },
         {
