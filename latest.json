@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-23T19:20:00+01:00",
-  "started_at": "2026-12-23T19:21:18.769225+01:00",
-  "completed_at": "2026-12-23T19:21:21.529696+01:00",
-  "delay_seconds": 78,
+  "scheduled_at": "2026-12-23T19:25:00+01:00",
+  "started_at": "2026-12-23T19:26:15.531660+01:00",
+  "completed_at": "2026-12-23T19:26:18.238517+01:00",
+  "delay_seconds": 75,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 106,
+      "total_items": 108,
       "meat_items": [
         {
           "product_id": 160750,
@@ -225,7 +225,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 168,
+      "total_items": 167,
       "meat_items": [
         {
           "product_id": 540556,
@@ -488,7 +488,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 126,
+      "total_items": 125,
       "meat_items": [
         {
           "product_id": 589120,
@@ -751,20 +751,8 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 142,
+      "total_items": 141,
       "meat_items": [
-        {
-          "product_id": 620813,
-          "title": "AH Ovenschotel kipdrumsticks sweet chili",
-          "brand": "AH",
-          "size": "600 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "6.29",
-          "price_now": "1.89",
-          "expires": "2026-12-23"
-        },
         {
           "product_id": 477571,
           "title": "AH Scharrel gebraden kipfilet caesar",
@@ -775,6 +763,18 @@
           "stock": 2.0,
           "price_was": "3.79",
           "price_now": "1.14",
+          "expires": "2026-12-23"
+        },
+        {
+          "product_id": 620813,
+          "title": "AH Ovenschotel kipdrumsticks sweet chili",
+          "brand": "AH",
+          "size": "600 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.29",
+          "price_now": "1.89",
           "expires": "2026-12-23"
         },
         {
@@ -790,18 +790,6 @@
           "expires": "2026-12-23"
         },
         {
-          "product_id": 540556,
-          "title": "AH Excellent Mini scharrel krokante kipburger",
-          "brand": "AH Excellent",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "2.29",
-          "price_now": "0.69",
-          "expires": "2026-12-23"
-        },
-        {
           "product_id": 238946,
           "title": "AH Rundersoepballetjes",
           "brand": "AH",
@@ -812,6 +800,18 @@
           "price_was": "3.39",
           "price_now": "1.02",
           "expires": "2026-12-23"
+        },
+        {
+          "product_id": 540556,
+          "title": "AH Excellent Mini scharrel krokante kipburger",
+          "brand": "AH Excellent",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "2.29",
+          "price_now": "0.69",
+          "expires": "2026-12-24"
         },
         {
           "product_id": 602130,
@@ -912,18 +912,6 @@
       ],
       "meat70": [
         {
-          "product_id": 620813,
-          "title": "AH Ovenschotel kipdrumsticks sweet chili",
-          "brand": "AH",
-          "size": "600 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "6.29",
-          "price_now": "1.89",
-          "expires": "2026-12-23"
-        },
-        {
           "product_id": 477571,
           "title": "AH Scharrel gebraden kipfilet caesar",
           "brand": "AH",
@@ -933,6 +921,18 @@
           "stock": 2.0,
           "price_was": "3.79",
           "price_now": "1.14",
+          "expires": "2026-12-23"
+        },
+        {
+          "product_id": 620813,
+          "title": "AH Ovenschotel kipdrumsticks sweet chili",
+          "brand": "AH",
+          "size": "600 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.29",
+          "price_now": "1.89",
           "expires": "2026-12-23"
         },
         {
@@ -948,18 +948,6 @@
           "expires": "2026-12-23"
         },
         {
-          "product_id": 540556,
-          "title": "AH Excellent Mini scharrel krokante kipburger",
-          "brand": "AH Excellent",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "2.29",
-          "price_now": "0.69",
-          "expires": "2026-12-23"
-        },
-        {
           "product_id": 238946,
           "title": "AH Rundersoepballetjes",
           "brand": "AH",
@@ -970,6 +958,18 @@
           "price_was": "3.39",
           "price_now": "1.02",
           "expires": "2026-12-23"
+        },
+        {
+          "product_id": 540556,
+          "title": "AH Excellent Mini scharrel krokante kipburger",
+          "brand": "AH Excellent",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "2.29",
+          "price_now": "0.69",
+          "expires": "2026-12-24"
         }
       ],
       "error": ""
@@ -978,7 +978,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 121,
+      "total_items": 120,
       "meat_items": [
         {
           "product_id": 477571,
@@ -1039,6 +1039,18 @@
           "price_was": "5.19",
           "price_now": "1.56",
           "expires": "2026-12-23"
+        },
+        {
+          "product_id": 531872,
+          "title": "AH Scharrel kipburger gepaneerd 4 stuks",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 6.0,
+          "price_was": "5.49",
+          "price_now": "3.29",
+          "expires": "2026-12-24"
         },
         {
           "product_id": 608012,
