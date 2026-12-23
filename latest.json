@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-23T18:00:00+01:00",
-  "started_at": "2026-12-23T18:01:20.224675+01:00",
-  "completed_at": "2026-12-23T18:01:23.010960+01:00",
-  "delay_seconds": 80,
+  "scheduled_at": "2026-12-23T18:05:00+01:00",
+  "started_at": "2026-12-23T18:06:33.129238+01:00",
+  "completed_at": "2026-12-23T18:06:36.480074+01:00",
+  "delay_seconds": 93,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 99,
+      "total_items": 98,
       "meat_items": [
         {
           "product_id": 160750,
@@ -342,7 +342,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 130,
+      "total_items": 129,
       "meat_items": [
         {
           "product_id": 589120,
@@ -390,18 +390,6 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "4.19",
-          "expires": "2026-12-23"
-        },
-        {
-          "product_id": 540556,
-          "title": "AH Excellent Mini scharrel krokante kipburger",
-          "brand": "AH Excellent",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "2.29",
-          "price_now": "1.37",
           "expires": "2026-12-23"
         },
         {
@@ -644,18 +632,6 @@
           "expires": "2026-12-23"
         },
         {
-          "product_id": 436755,
-          "title": "AH Biologisch Rundervink",
-          "brand": "AH Biologisch",
-          "size": "2 stuks",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "4.99",
-          "price_now": "3.74",
-          "expires": "2026-12-24"
-        },
-        {
           "product_id": 169238,
           "title": "AH Runderhamburger 2st",
           "brand": "AH",
@@ -701,6 +677,18 @@
           "stock": 1.0,
           "price_was": "3.69",
           "price_now": "2.77",
+          "expires": "2026-12-24"
+        },
+        {
+          "product_id": 436755,
+          "title": "AH Biologisch Rundervink",
+          "brand": "AH Biologisch",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.99",
+          "price_now": "3.74",
           "expires": "2026-12-24"
         },
         {
@@ -771,7 +759,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 106,
+      "total_items": 115,
       "meat_items": [
         {
           "product_id": 619304,
