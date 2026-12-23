@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-23T20:10:00+01:00",
-  "started_at": "2026-12-23T20:11:17.471731+01:00",
-  "completed_at": "2026-12-23T20:11:22.109791+01:00",
-  "delay_seconds": 77,
+  "scheduled_at": "2026-12-23T20:15:00+01:00",
+  "started_at": "2026-12-23T20:16:20.963781+01:00",
+  "completed_at": "2026-12-23T20:16:24.359661+01:00",
+  "delay_seconds": 80,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 156,
+      "total_items": 163,
       "meat_items": [
         {
           "product_id": 160750,
@@ -214,6 +214,18 @@
           "stock": 1.0,
           "price_was": "4.49",
           "price_now": "3.37",
+          "expires": "2026-12-24"
+        },
+        {
+          "product_id": 602130,
+          "title": "AH Excellent Mini garnalen thaise stijl",
+          "brand": "AH Excellent",
+          "size": "120 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.69",
+          "price_now": "2.77",
           "expires": "2026-12-24"
         },
         {
@@ -966,7 +978,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 178,
+      "total_items": 182,
       "meat_items": [
         {
           "product_id": 477571,
