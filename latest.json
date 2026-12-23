@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-23T17:35:00+01:00",
-  "started_at": "2026-12-23T17:36:16.531286+01:00",
-  "completed_at": "2026-12-23T17:36:19.758415+01:00",
-  "delay_seconds": 76,
+  "scheduled_at": "2026-12-23T17:40:00+01:00",
+  "started_at": "2026-12-23T17:41:19.448693+01:00",
+  "completed_at": "2026-12-23T17:41:22.129304+01:00",
+  "delay_seconds": 79,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,20 +10,8 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 101,
+      "total_items": 99,
       "meat_items": [
-        {
-          "product_id": 169238,
-          "title": "AH Runderhamburger 2st",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 6.0,
-          "price_was": "3.45",
-          "price_now": "2.07",
-          "expires": "2026-12-23"
-        },
         {
           "product_id": 160750,
           "title": "AH Krabbetjes",
@@ -34,6 +22,18 @@
           "stock": 4.0,
           "price_was": "3.96",
           "price_now": "2.38",
+          "expires": "2026-12-23"
+        },
+        {
+          "product_id": 169238,
+          "title": "AH Runderhamburger 2st",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 4.0,
+          "price_was": "3.45",
+          "price_now": "2.07",
           "expires": "2026-12-23"
         },
         {
@@ -140,7 +140,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 192,
+      "total_items": 187,
       "meat_items": [
         {
           "product_id": 540556,
@@ -212,18 +212,6 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.39",
-          "expires": "2026-12-23"
-        },
-        {
-          "product_id": 533082,
-          "title": "AH Scharrel kipschnitzel 2 stuks",
-          "brand": "AH",
-          "size": "205 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.39",
-          "price_now": "2.03",
           "expires": "2026-12-23"
         },
         {
@@ -605,7 +593,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 156,
+      "total_items": 154,
       "meat_items": [
         {
           "product_id": 620813,
@@ -674,7 +662,7 @@
           "size": "2 stuks",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 3.0,
+          "stock": 2.0,
           "price_was": "4.99",
           "price_now": "3.74",
           "expires": "2026-12-24"
@@ -795,7 +783,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 96,
+      "total_items": 95,
       "meat_items": [
         {
           "product_id": 619304,
