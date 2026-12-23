@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-23T19:05:00+01:00",
-  "started_at": "2026-12-23T19:06:15.970018+01:00",
-  "completed_at": "2026-12-23T19:06:21.024890+01:00",
-  "delay_seconds": 75,
+  "scheduled_at": "2026-12-23T19:10:00+01:00",
+  "started_at": "2026-12-23T19:11:19.329309+01:00",
+  "completed_at": "2026-12-23T19:11:22.951868+01:00",
+  "delay_seconds": 79,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 99,
+      "total_items": 100,
       "meat_items": [
         {
           "product_id": 160750,
@@ -225,7 +225,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 169,
+      "total_items": 168,
       "meat_items": [
         {
           "product_id": 540556,
@@ -751,7 +751,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 143,
+      "total_items": 142,
       "meat_items": [
         {
           "product_id": 620813,
@@ -812,18 +812,6 @@
           "price_was": "3.39",
           "price_now": "1.02",
           "expires": "2026-12-23"
-        },
-        {
-          "product_id": 602030,
-          "title": "AH Excellent Mini ossenhaaspuntjes",
-          "brand": "AH Excellent",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "8.29",
-          "price_now": "6.22",
-          "expires": "2026-12-24"
         },
         {
           "product_id": 602130,
@@ -990,7 +978,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 116,
+      "total_items": 115,
       "meat_items": [
         {
           "product_id": 477571,
@@ -1062,6 +1050,18 @@
           "stock": 4.0,
           "price_was": "2.19",
           "price_now": "1.31",
+          "expires": "2026-12-24"
+        },
+        {
+          "product_id": 540556,
+          "title": "AH Excellent Mini scharrel krokante kipburger",
+          "brand": "AH Excellent",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 4.0,
+          "price_was": "2.29",
+          "price_now": "1.72",
           "expires": "2026-12-24"
         },
         {
