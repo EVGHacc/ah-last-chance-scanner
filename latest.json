@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-23T22:20:00+01:00",
-  "started_at": "2026-12-23T22:21:34.972405+01:00",
-  "completed_at": "2026-12-23T22:21:37.962153+01:00",
-  "delay_seconds": 94,
+  "scheduled_at": "2026-12-23T22:25:00+01:00",
+  "started_at": "2026-12-23T22:26:21.839402+01:00",
+  "completed_at": "2026-12-23T22:26:24.661019+01:00",
+  "delay_seconds": 81,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,20 +10,8 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 183,
+      "total_items": 172,
       "meat_items": [
-        {
-          "product_id": 160750,
-          "title": "AH Krabbetjes",
-          "brand": "AH",
-          "size": "ca. 360 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 4.0,
-          "price_was": "3.96",
-          "price_now": "1.19",
-          "expires": "2026-12-23"
-        },
         {
           "product_id": 169238,
           "title": "AH Runderhamburger 2st",
@@ -31,7 +19,7 @@
           "size": "200 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 4.0,
+          "stock": 2.0,
           "price_was": "3.45",
           "price_now": "1.04",
           "expires": "2026-12-23"
@@ -46,18 +34,6 @@
           "stock": 2.0,
           "price_was": "3.79",
           "price_now": "1.14",
-          "expires": "2026-12-23"
-        },
-        {
-          "product_id": 549766,
-          "title": "AH Rundergehakt",
-          "brand": "AH",
-          "size": "175 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "2.99",
-          "price_now": "0.90",
           "expires": "2026-12-23"
         },
         {
@@ -82,18 +58,6 @@
           "stock": 1.0,
           "price_was": "8.69",
           "price_now": "2.61",
-          "expires": "2026-12-23"
-        },
-        {
-          "product_id": 238948,
-          "title": "AH Nasi bami vlees",
-          "brand": "AH",
-          "size": "ca. 300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "3.69",
-          "price_now": "1.11",
           "expires": "2026-12-23"
         },
         {
@@ -303,25 +267,13 @@
       ],
       "meat70": [
         {
-          "product_id": 160750,
-          "title": "AH Krabbetjes",
-          "brand": "AH",
-          "size": "ca. 360 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 4.0,
-          "price_was": "3.96",
-          "price_now": "1.19",
-          "expires": "2026-12-23"
-        },
-        {
           "product_id": 169238,
           "title": "AH Runderhamburger 2st",
           "brand": "AH",
           "size": "200 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 4.0,
+          "stock": 2.0,
           "price_was": "3.45",
           "price_now": "1.04",
           "expires": "2026-12-23"
@@ -336,18 +288,6 @@
           "stock": 2.0,
           "price_was": "3.79",
           "price_now": "1.14",
-          "expires": "2026-12-23"
-        },
-        {
-          "product_id": 549766,
-          "title": "AH Rundergehakt",
-          "brand": "AH",
-          "size": "175 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "2.99",
-          "price_now": "0.90",
           "expires": "2026-12-23"
         },
         {
@@ -372,18 +312,6 @@
           "stock": 1.0,
           "price_was": "8.69",
           "price_now": "2.61",
-          "expires": "2026-12-23"
-        },
-        {
-          "product_id": 238948,
-          "title": "AH Nasi bami vlees",
-          "brand": "AH",
-          "size": "ca. 300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "3.69",
-          "price_now": "1.11",
           "expires": "2026-12-23"
         }
       ],
