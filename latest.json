@@ -1,7 +1,7 @@
 {
-  "scheduled_at": "2026-12-24T18:40:00+01:00",
-  "started_at": "2026-12-24T18:41:19.127086+01:00",
-  "completed_at": "2026-12-24T18:41:22.077866+01:00",
+  "scheduled_at": "2026-12-24T18:45:00+01:00",
+  "started_at": "2026-12-24T18:46:19.827986+01:00",
+  "completed_at": "2026-12-24T18:46:22.163299+01:00",
   "delay_seconds": 79,
   "late": false,
   "status": "OK",
@@ -1038,32 +1038,8 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 153,
+      "total_items": 146,
       "meat_items": [
-        {
-          "product_id": 397576,
-          "title": "AH Runderrookworst",
-          "brand": "AH",
-          "size": "250 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "4.49",
-          "price_now": "1.35",
-          "expires": "2026-12-24"
-        },
-        {
-          "product_id": 165535,
-          "title": "AH Scharrel kipfilet gerookt",
-          "brand": "AH",
-          "size": "ca. 140 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "2.88",
-          "price_now": "1.73",
-          "expires": "2026-12-24"
-        },
         {
           "product_id": 436755,
           "title": "AH Biologisch Rundervink",
@@ -1086,18 +1062,6 @@
           "stock": 1.0,
           "price_was": "5.69",
           "price_now": "3.41",
-          "expires": "2026-12-24"
-        },
-        {
-          "product_id": 531864,
-          "title": "AH Scharrel kipfilet plakjes gerookt",
-          "brand": "AH",
-          "size": "ca. 155 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.69",
-          "price_now": "2.21",
           "expires": "2026-12-24"
         },
         {
@@ -1197,6 +1161,30 @@
           "expires": "2026-12-25"
         },
         {
+          "product_id": 165535,
+          "title": "AH Scharrel kipfilet gerookt",
+          "brand": "AH",
+          "size": "ca. 140 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 8.0,
+          "price_was": "2.88",
+          "price_now": "1.73",
+          "expires": "2026-12-26"
+        },
+        {
+          "product_id": 531864,
+          "title": "AH Scharrel kipfilet plakjes gerookt",
+          "brand": "AH",
+          "size": "ca. 155 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 4.0,
+          "price_was": "3.69",
+          "price_now": "2.21",
+          "expires": "2026-12-26"
+        },
+        {
           "product_id": 620854,
           "title": "AH Scharrel kipflakes BBQ",
           "brand": "AH",
@@ -1221,20 +1209,7 @@
           "expires": "2026-12-27"
         }
       ],
-      "meat70": [
-        {
-          "product_id": 397576,
-          "title": "AH Runderrookworst",
-          "brand": "AH",
-          "size": "250 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "4.49",
-          "price_now": "1.35",
-          "expires": "2026-12-24"
-        }
-      ],
+      "meat70": [],
       "error": ""
     }
   ],
