@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-24T18:25:00+01:00",
-  "started_at": "2026-12-24T18:26:43.883784+01:00",
-  "completed_at": "2026-12-24T18:26:46.591322+01:00",
-  "delay_seconds": 103,
+  "scheduled_at": "2026-12-24T18:30:00+01:00",
+  "started_at": "2026-12-24T18:31:20.534463+01:00",
+  "completed_at": "2026-12-24T18:31:22.766262+01:00",
+  "delay_seconds": 80,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 176,
+      "total_items": 163,
       "meat_items": [
         {
           "product_id": 619325,
@@ -46,6 +46,18 @@
           "stock": 4.0,
           "price_was": "6.49",
           "price_now": "1.95",
+          "expires": "2026-12-24"
+        },
+        {
+          "product_id": 187604,
+          "title": "AH Varkensschnitzel gepaneerd",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "3.89",
+          "price_now": "1.17",
           "expires": "2026-12-24"
         },
         {
@@ -94,18 +106,6 @@
           "stock": 4.0,
           "price_was": "7.49",
           "price_now": "4.49",
-          "expires": "2026-12-24"
-        },
-        {
-          "product_id": 187604,
-          "title": "AH Varkensschnitzel gepaneerd",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 4.0,
-          "price_was": "3.89",
-          "price_now": "2.33",
           "expires": "2026-12-24"
         },
         {
@@ -336,6 +336,18 @@
           "stock": 4.0,
           "price_was": "6.49",
           "price_now": "1.95",
+          "expires": "2026-12-24"
+        },
+        {
+          "product_id": 187604,
+          "title": "AH Varkensschnitzel gepaneerd",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "3.89",
+          "price_now": "1.17",
           "expires": "2026-12-24"
         },
         {
@@ -608,7 +620,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 118,
+      "total_items": 115,
       "meat_items": [
         {
           "product_id": 608012,
@@ -1026,7 +1038,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 183,
+      "total_items": 179,
       "meat_items": [
         {
           "product_id": 608012,
@@ -1242,18 +1254,6 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.99",
-          "expires": "2026-12-25"
-        },
-        {
-          "product_id": 470442,
-          "title": "AH Excellent Mini ultimate burger",
-          "brand": "AH Excellent",
-          "size": "6 stuks",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "4.49",
-          "price_now": "3.37",
           "expires": "2026-12-25"
         },
         {
