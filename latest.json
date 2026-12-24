@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-24T18:00:00+01:00",
-  "started_at": "2026-12-24T18:01:41.720841+01:00",
-  "completed_at": "2026-12-24T18:01:44.087483+01:00",
-  "delay_seconds": 101,
+  "scheduled_at": "2026-12-24T18:05:00+01:00",
+  "started_at": "2026-12-24T18:06:16.435444+01:00",
+  "completed_at": "2026-12-24T18:06:19.471825+01:00",
+  "delay_seconds": 76,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 176,
+      "total_items": 173,
       "meat_items": [
         {
           "product_id": 531864,
@@ -754,18 +754,6 @@
           "expires": "2026-12-25"
         },
         {
-          "product_id": 620812,
-          "title": "AH Ovenschotel scharrel kipfilet Koreaans",
-          "brand": "AH",
-          "size": "440 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 3.0,
-          "price_was": "6.49",
-          "price_now": "4.87",
-          "expires": "2026-12-25"
-        },
-        {
           "product_id": 187593,
           "title": "AH Greenfields Beefburger jalapeno 2 stuks",
           "brand": "AH Greenfields",
@@ -775,6 +763,18 @@
           "stock": 3.0,
           "price_was": "4.99",
           "price_now": "3.74",
+          "expires": "2026-12-25"
+        },
+        {
+          "product_id": 620812,
+          "title": "AH Ovenschotel scharrel kipfilet Koreaans",
+          "brand": "AH",
+          "size": "440 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "6.49",
+          "price_now": "4.87",
           "expires": "2026-12-25"
         },
         {
@@ -906,7 +906,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 185,
+      "total_items": 184,
       "meat_items": [
         {
           "product_id": 608012,
