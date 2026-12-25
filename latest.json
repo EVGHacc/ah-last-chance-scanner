@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-25T17:30:00+01:00",
-  "started_at": "2026-12-25T17:31:21.326022+01:00",
-  "completed_at": "2026-12-25T17:31:24.298931+01:00",
-  "delay_seconds": 81,
+  "scheduled_at": "2026-12-25T17:35:00+01:00",
+  "started_at": "2026-12-25T17:36:15.841883+01:00",
+  "completed_at": "2026-12-25T17:36:19.257941+01:00",
+  "delay_seconds": 75,
   "late": false,
   "status": "OK",
   "stores": [
@@ -12,6 +12,18 @@
       "fetched": true,
       "total_items": 162,
       "meat_items": [
+        {
+          "product_id": 620854,
+          "title": "AH Scharrel kipflakes BBQ",
+          "brand": "AH",
+          "size": "225 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-26"
+        },
         {
           "product_id": 436917,
           "title": "AH Kipgehakt naturel",
@@ -82,18 +94,6 @@
           "stock": 2.0,
           "price_was": "3.69",
           "price_now": "2.21",
-          "expires": "2026-12-26"
-        },
-        {
-          "product_id": 620854,
-          "title": "AH Scharrel kipflakes BBQ",
-          "brand": "AH",
-          "size": "225 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
           "expires": "2026-12-26"
         },
         {
@@ -241,7 +241,20 @@
           "expires": "2026-12-27"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 620854,
+          "title": "AH Scharrel kipflakes BBQ",
+          "brand": "AH",
+          "size": "225 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-26"
+        }
+      ],
       "error": ""
     },
     {
@@ -415,7 +428,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 125,
+      "total_items": 130,
       "meat_items": [
         {
           "product_id": 397576,
@@ -741,6 +754,18 @@
           "expires": "2026-12-25"
         },
         {
+          "product_id": 165535,
+          "title": "AH Scharrel kipfilet gerookt",
+          "brand": "AH",
+          "size": "ca. 140 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "2.88",
+          "price_now": "1.73",
+          "expires": "2026-12-25"
+        },
+        {
           "product_id": 531835,
           "title": "AH Scharrel kipfilet blokjes",
           "brand": "AH",
@@ -774,18 +799,6 @@
           "stock": 1.0,
           "price_was": "7.99",
           "price_now": "4.79",
-          "expires": "2026-12-25"
-        },
-        {
-          "product_id": 165535,
-          "title": "AH Scharrel kipfilet gerookt",
-          "brand": "AH",
-          "size": "ca. 140 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "2.88",
-          "price_now": "2.16",
           "expires": "2026-12-25"
         },
         {
@@ -1015,6 +1028,18 @@
           "expires": "2026-12-25"
         },
         {
+          "product_id": 597950,
+          "title": "AH Biologisch Hamburger 4 stuks",
+          "brand": "AH Biologisch",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "4.19",
+          "expires": "2026-12-25"
+        },
+        {
           "product_id": 477567,
           "title": "AH Biologisch Krokante kipfiletschnitzel",
           "brand": "AH Biologisch",
@@ -1024,18 +1049,6 @@
           "stock": 1.0,
           "price_was": "5.99",
           "price_now": "3.59",
-          "expires": "2026-12-25"
-        },
-        {
-          "product_id": 597950,
-          "title": "AH Biologisch Hamburger 4 stuks",
-          "brand": "AH Biologisch",
-          "size": "400 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "5.24",
           "expires": "2026-12-25"
         },
         {
