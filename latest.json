@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-25T19:50:00+01:00",
-  "started_at": "2026-12-25T19:51:16.555446+01:00",
-  "completed_at": "2026-12-25T19:51:19.565856+01:00",
-  "delay_seconds": 76,
+  "scheduled_at": "2026-12-25T19:55:00+01:00",
+  "started_at": "2026-12-25T19:56:22.548055+01:00",
+  "completed_at": "2026-12-25T19:56:26.161217+01:00",
+  "delay_seconds": 82,
   "late": false,
   "status": "OK",
   "stores": [
@@ -1038,32 +1038,8 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 197,
+      "total_items": 180,
       "meat_items": [
-        {
-          "product_id": 199703,
-          "title": "AH Rundergehaktbal",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 15.0,
-          "price_was": "6.49",
-          "price_now": "1.95",
-          "expires": "2026-12-25"
-        },
-        {
-          "product_id": 4011,
-          "title": "AH Rundergehakt",
-          "brand": "AH",
-          "size": "500 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 8.0,
-          "price_was": "5.29",
-          "price_now": "1.59",
-          "expires": "2026-12-25"
-        },
         {
           "product_id": 160750,
           "title": "AH Krabbetjes",
@@ -1074,18 +1050,6 @@
           "stock": 2.0,
           "price_was": "3.96",
           "price_now": "1.19",
-          "expires": "2026-12-25"
-        },
-        {
-          "product_id": 436750,
-          "title": "AH Biologisch Mager rundergehakt",
-          "brand": "AH Biologisch",
-          "size": "250 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "5.49",
-          "price_now": "1.65",
           "expires": "2026-12-25"
         },
         {
@@ -1110,19 +1074,7 @@
           "stock": 1.0,
           "price_was": "5.99",
           "price_now": "1.80",
-          "expires": "2026-12-25"
-        },
-        {
-          "product_id": 597950,
-          "title": "AH Biologisch Hamburger 4 stuks",
-          "brand": "AH Biologisch",
-          "size": "400 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "4.19",
-          "expires": "2026-12-25"
+          "expires": "2026-12-26"
         },
         {
           "product_id": 165535,
@@ -1146,6 +1098,18 @@
           "stock": 5.0,
           "price_was": "3.99",
           "price_now": "2.39",
+          "expires": "2026-12-26"
+        },
+        {
+          "product_id": 597950,
+          "title": "AH Biologisch Hamburger 4 stuks",
+          "brand": "AH Biologisch",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 4.0,
+          "price_was": "6.99",
+          "price_now": "4.19",
           "expires": "2026-12-26"
         },
         {
@@ -1367,30 +1331,6 @@
       ],
       "meat70": [
         {
-          "product_id": 199703,
-          "title": "AH Rundergehaktbal",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 15.0,
-          "price_was": "6.49",
-          "price_now": "1.95",
-          "expires": "2026-12-25"
-        },
-        {
-          "product_id": 4011,
-          "title": "AH Rundergehakt",
-          "brand": "AH",
-          "size": "500 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 8.0,
-          "price_was": "5.29",
-          "price_now": "1.59",
-          "expires": "2026-12-25"
-        },
-        {
           "product_id": 160750,
           "title": "AH Krabbetjes",
           "brand": "AH",
@@ -1400,18 +1340,6 @@
           "stock": 2.0,
           "price_was": "3.96",
           "price_now": "1.19",
-          "expires": "2026-12-25"
-        },
-        {
-          "product_id": 436750,
-          "title": "AH Biologisch Mager rundergehakt",
-          "brand": "AH Biologisch",
-          "size": "250 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "5.49",
-          "price_now": "1.65",
           "expires": "2026-12-25"
         },
         {
@@ -1436,7 +1364,7 @@
           "stock": 1.0,
           "price_was": "5.99",
           "price_now": "1.80",
-          "expires": "2026-12-25"
+          "expires": "2026-12-26"
         }
       ],
       "error": ""
