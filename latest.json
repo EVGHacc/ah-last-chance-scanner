@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-25T18:55:00+01:00",
-  "started_at": "2026-12-25T18:56:32.203591+01:00",
-  "completed_at": "2026-12-25T18:56:35.723486+01:00",
-  "delay_seconds": 92,
+  "scheduled_at": "2026-12-25T19:00:00+01:00",
+  "started_at": "2026-12-25T19:01:20.909571+01:00",
+  "completed_at": "2026-12-25T19:01:26.666345+01:00",
+  "delay_seconds": 80,
   "late": false,
   "status": "OK",
   "stores": [
@@ -527,6 +527,30 @@
           "expires": "2026-12-25"
         },
         {
+          "product_id": 187594,
+          "title": "AH Greenfields Beefburger naturel 2 stuks",
+          "brand": "AH Greenfields",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "4.99",
+          "price_now": "1.50",
+          "expires": "2026-12-25"
+        },
+        {
+          "product_id": 436756,
+          "title": "AH Biologisch Hamburger 2 stuks",
+          "brand": "AH Biologisch",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.39",
+          "price_now": "1.32",
+          "expires": "2026-12-25"
+        },
+        {
           "product_id": 620854,
           "title": "AH Scharrel kipflakes BBQ",
           "brand": "AH",
@@ -563,6 +587,18 @@
           "expires": "2026-12-25"
         },
         {
+          "product_id": 118764,
+          "title": "AH Biologisch Rundersoepballetjes",
+          "brand": "AH Biologisch",
+          "size": "ca. 250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.49",
+          "price_now": "1.35",
+          "expires": "2026-12-25"
+        },
+        {
           "product_id": 370827,
           "title": "AH Gehaktballen",
           "brand": "AH",
@@ -572,42 +608,6 @@
           "stock": 1.0,
           "price_was": "8.49",
           "price_now": "2.55",
-          "expires": "2026-12-25"
-        },
-        {
-          "product_id": 187594,
-          "title": "AH Greenfields Beefburger naturel 2 stuks",
-          "brand": "AH Greenfields",
-          "size": "2 stuks",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "4.99",
-          "price_now": "2.99",
-          "expires": "2026-12-25"
-        },
-        {
-          "product_id": 436756,
-          "title": "AH Biologisch Hamburger 2 stuks",
-          "brand": "AH Biologisch",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "4.39",
-          "price_now": "2.63",
-          "expires": "2026-12-25"
-        },
-        {
-          "product_id": 118764,
-          "title": "AH Biologisch Rundersoepballetjes",
-          "brand": "AH Biologisch",
-          "size": "ca. 250 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "4.49",
-          "price_now": "2.69",
           "expires": "2026-12-25"
         },
         {
@@ -709,6 +709,30 @@
           "expires": "2026-12-25"
         },
         {
+          "product_id": 187594,
+          "title": "AH Greenfields Beefburger naturel 2 stuks",
+          "brand": "AH Greenfields",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "4.99",
+          "price_now": "1.50",
+          "expires": "2026-12-25"
+        },
+        {
+          "product_id": 436756,
+          "title": "AH Biologisch Hamburger 2 stuks",
+          "brand": "AH Biologisch",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.39",
+          "price_now": "1.32",
+          "expires": "2026-12-25"
+        },
+        {
           "product_id": 620854,
           "title": "AH Scharrel kipflakes BBQ",
           "brand": "AH",
@@ -742,6 +766,18 @@
           "stock": 1.0,
           "price_was": "3.59",
           "price_now": "1.08",
+          "expires": "2026-12-25"
+        },
+        {
+          "product_id": 118764,
+          "title": "AH Biologisch Rundersoepballetjes",
+          "brand": "AH Biologisch",
+          "size": "ca. 250 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.49",
+          "price_now": "1.35",
           "expires": "2026-12-25"
         },
         {
@@ -1098,7 +1134,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 197,
+      "total_items": 201,
       "meat_items": [
         {
           "product_id": 199703,
