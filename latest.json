@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-25T18:25:00+01:00",
-  "started_at": "2026-12-25T18:26:15.855769+01:00",
-  "completed_at": "2026-12-25T18:26:18.585895+01:00",
-  "delay_seconds": 75,
+  "scheduled_at": "2026-12-25T18:30:00+01:00",
+  "started_at": "2026-12-25T18:31:14.859241+01:00",
+  "completed_at": "2026-12-25T18:31:17.280585+01:00",
+  "delay_seconds": 74,
   "late": false,
   "status": "OK",
   "stores": [
@@ -512,7 +512,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 159,
+      "total_items": 158,
       "meat_items": [
         {
           "product_id": 397576,
@@ -1098,7 +1098,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 169,
+      "total_items": 174,
       "meat_items": [
         {
           "product_id": 199703,
@@ -1185,6 +1185,18 @@
           "expires": "2026-12-25"
         },
         {
+          "product_id": 619324,
+          "title": "AH Burger smokey 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 5.0,
+          "price_was": "3.99",
+          "price_now": "2.39",
+          "expires": "2026-12-26"
+        },
+        {
           "product_id": 531864,
           "title": "AH Scharrel kipfilet plakjes gerookt",
           "brand": "AH",
@@ -1206,6 +1218,18 @@
           "stock": 8.0,
           "price_was": "2.88",
           "price_now": "2.16",
+          "expires": "2026-12-26"
+        },
+        {
+          "product_id": 187594,
+          "title": "AH Greenfields Beefburger naturel 2 stuks",
+          "brand": "AH Greenfields",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 3.0,
+          "price_was": "4.99",
+          "price_now": "3.74",
           "expires": "2026-12-26"
         },
         {
