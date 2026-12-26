@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-26T20:00:00+01:00",
-  "started_at": "2026-12-26T20:01:39.057750+01:00",
-  "completed_at": "2026-12-26T20:01:44.282669+01:00",
-  "delay_seconds": 99,
+  "scheduled_at": "2026-12-26T20:05:00+01:00",
+  "started_at": "2026-12-26T20:06:36.031573+01:00",
+  "completed_at": "2026-12-26T20:06:38.365276+01:00",
+  "delay_seconds": 96,
   "late": false,
   "status": "OK",
   "stores": [
@@ -465,7 +465,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 211,
+      "total_items": 212,
       "meat_items": [
         {
           "product_id": 626381,
@@ -1219,7 +1219,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 210,
+      "total_items": 208,
       "meat_items": [
         {
           "product_id": 622556,
@@ -1746,7 +1746,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 273,
+      "total_items": 271,
       "meat_items": [
         {
           "product_id": 165535,
@@ -1770,6 +1770,18 @@
           "stock": 5.0,
           "price_was": "3.99",
           "price_now": "1.20",
+          "expires": "2026-12-26"
+        },
+        {
+          "product_id": 597950,
+          "title": "AH Biologisch Hamburger 4 stuks",
+          "brand": "AH Biologisch",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
           "expires": "2026-12-26"
         },
         {
@@ -1866,18 +1878,6 @@
           "stock": 1.0,
           "price_was": "6.49",
           "price_now": "1.95",
-          "expires": "2026-12-26"
-        },
-        {
-          "product_id": 597950,
-          "title": "AH Biologisch Hamburger 4 stuks",
-          "brand": "AH Biologisch",
-          "size": "400 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 3.0,
-          "price_was": "6.99",
-          "price_now": "4.19",
           "expires": "2026-12-26"
         },
         {
@@ -2288,6 +2288,18 @@
           "stock": 5.0,
           "price_was": "3.99",
           "price_now": "1.20",
+          "expires": "2026-12-26"
+        },
+        {
+          "product_id": 597950,
+          "title": "AH Biologisch Hamburger 4 stuks",
+          "brand": "AH Biologisch",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
           "expires": "2026-12-26"
         },
         {
