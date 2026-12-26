@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-26T17:35:00+01:00",
-  "started_at": "2026-12-26T17:36:16.491078+01:00",
-  "completed_at": "2026-12-26T17:36:22.511618+01:00",
-  "delay_seconds": 76,
+  "scheduled_at": "2026-12-26T17:40:00+01:00",
+  "started_at": "2026-12-26T17:41:21.038750+01:00",
+  "completed_at": "2026-12-26T17:41:24.321830+01:00",
+  "delay_seconds": 81,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 197,
+      "total_items": 199,
       "meat_items": [
         {
           "product_id": 436917,
@@ -214,6 +214,30 @@
           "stock": 3.0,
           "price_was": "3.99",
           "price_now": "2.39",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 425152,
+          "title": "AH Excellent Mini runder chipolataworstje",
+          "brand": "AH Excellent",
+          "size": "7 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 9.0,
+          "price_was": "3.49",
+          "price_now": "2.62",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 607370,
+          "title": "AH Excellent Mini varkenshaas",
+          "brand": "AH Excellent",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 3.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
           "expires": "2026-12-27"
         },
         {
@@ -1076,7 +1100,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 138,
+      "total_items": 141,
       "meat_items": [
         {
           "product_id": 580671,
@@ -1710,7 +1734,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 186,
+      "total_items": 188,
       "meat_items": [
         {
           "product_id": 165535,
@@ -1863,7 +1887,7 @@
           "size": "300 g",
           "category": "Vlees",
           "discount_pct": 40.0,
-          "stock": 2.0,
+          "stock": 1.0,
           "price_was": "3.69",
           "price_now": "2.21",
           "expires": "2026-12-27"
