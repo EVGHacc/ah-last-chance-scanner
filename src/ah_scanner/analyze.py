@@ -22,7 +22,7 @@ from datetime import date
 from html import escape
 from pathlib import Path
 
-from ah_scanner import export
+from ah_scanner import export, filters
 from ah_scanner.quality import FOUR_PERSON_GRAMS, grams_of, popular_kind
 
 COMPLETE_START_BY = "17:45"  # eerste scan van de dag uiterlijk hier, anders onvolledige start
@@ -83,6 +83,12 @@ class Analysis:
     sources: dict[str, int] = field(default_factory=dict)  # bron -> aantal scanrijen
 
 
+def _is_meat_category(category: object) -> bool:
+    """Alleen Vlees in het weekrapport, vergelijkbaar met eerdere weken (leeg = oude data)."""
+    text = str(category or "").strip().casefold()
+    return text in ("", filters.CATEGORY.casefold())
+
+
 def build(data_root: Path) -> Analysis:
     scans_by_day, items_by_day, skipped = export.load_rows(data_root)
     result = Analysis(skipped=skipped)
@@ -101,7 +107,7 @@ def build(data_root: Path) -> Analysis:
         start = result.days.get(day, {}).get("start", "")
         groups: dict[tuple, list[dict]] = defaultdict(list)
         for row in rows:
-            if row["is_70"] and row["scheduled_slot"]:
+            if row["is_70"] and row["scheduled_slot"] and _is_meat_category(row.get("category")):
                 key = (row["store_id"], row["product_id"], row["expires"])
                 groups[key].append(row)
         for (store_id, product_id, expires), hits in groups.items():

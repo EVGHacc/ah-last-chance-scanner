@@ -77,7 +77,7 @@ def test_ok_en_late_met_echte_tijd():
 
 
 def test_ok_zero_rows():
-    assert _scan(lambda s, a: ok_payload(row("Bakkerij"))).status == OK_ZERO_ROWS
+    assert _scan(lambda s, a: ok_payload(row("Kaas"))).status == OK_ZERO_ROWS
 
 
 def test_incomplete_bij_uitgevallen_winkel():

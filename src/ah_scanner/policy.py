@@ -16,6 +16,7 @@ from pathlib import Path
 ALLOWED_WORKFLOWS = frozenset(
     {
         "auth-check.yml",
+        "bakkerij.yml",
         "ci.yml",
         "engineering-quality.yml",
         "export.yml",

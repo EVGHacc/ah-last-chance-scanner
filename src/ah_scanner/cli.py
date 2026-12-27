@@ -10,7 +10,18 @@ from collections.abc import Callable
 from datetime import datetime
 from pathlib import Path
 
-from ah_scanner import analyze, auth, client, enrich, export, notify, slots, storage, watchdog
+from ah_scanner import (
+    analyze,
+    auth,
+    bakery,
+    client,
+    enrich,
+    export,
+    notify,
+    slots,
+    storage,
+    watchdog,
+)
 
 EXIT_OK, EXIT_REAUTH, EXIT_TRANSIENT, EXIT_SCAN_INVALID, EXIT_NOTIFY_FAILED = 0, 2, 3, 4, 5
 EXIT_STALLED = 6  # watchdog: scans ontbreken
@@ -188,6 +199,20 @@ def watchdog_check(
     return EXIT_STALLED  # de workflow wordt rood, zodat ook GitHub zelf meldt
 
 
+def bakery_decision(data_root: Path, product_id: str, decision: str, title: str) -> int:
+    """Vastleggen van een klik op een Ja/Nee-knop (workflow ``bakkerij.yml``)."""
+    if not product_id.isdigit():
+        print("BAKERY_REJECTED reason=productnummer")
+        return EXIT_SCAN_INVALID
+    try:
+        bakery.record(data_root, int(product_id), decision, title)
+    except ValueError as exc:
+        print(f"BAKERY_REJECTED reason={exc}")
+        return EXIT_SCAN_INVALID
+    print(f"BAKERY_RECORDED product={product_id} decision={decision}")
+    return EXIT_OK
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="ah_scanner")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -210,7 +235,14 @@ def main(argv: list[str] | None = None) -> int:
     scan_cmd.add_argument("--scheduled-at", required=True)
     scan_cmd.add_argument("--state", type=Path, required=True)
     scan_cmd.add_argument("--data-root", type=Path, required=True)
+    bake_cmd = sub.add_parser("bakery-decision", help="Leg ja/nee vast voor een Bakkerij-product")
+    bake_cmd.add_argument("--data-root", type=Path, required=True)
+    bake_cmd.add_argument("--product-id", required=True)
+    bake_cmd.add_argument("--decision", required=True)
+    bake_cmd.add_argument("--title", default="")
     args = parser.parse_args(argv)
+    if args.command == "bakery-decision":
+        return bakery_decision(args.data_root, args.product_id, args.decision, args.title)
     if args.command == "report":
         return report(args.data_root, args.out, args.mail)
     if args.command == "export":

@@ -1,6 +1,6 @@
 # AH Laatste Kans scanner (v2)
 
-Haalt dagelijks de AH Laatste Kans-aanbiedingen op, vooral **Vlees met >= 70% korting**, en mailt
+Haalt dagelijks de AH Laatste Kans-aanbiedingen op, **Vlees, vis en brood met >= 70% korting**, en mailt
 nieuwe treffers via Resend. `main` bevat alleen code; alle data staat op de branch `data`.
 
 ## Hoe het werkt
@@ -10,8 +10,10 @@ nieuwe treffers via Resend. `main` bevat alleen code; alle data staat op de bran
    tweede cron start om 22:45 Amsterdam de dagelijkse export (`export.yml`), een derde cron elke
    zondag om 23:15 Amsterdam het weekrapport (`report.yml`).
 2. De Worker start `.github/workflows/scan.yml` via `workflow_dispatch` met `scheduled_at`.
-3. `python -m ah_scanner.cli scan` haalt **5 winkels** op, filtert categorie exact `Vlees`
-   (niet `Vleeswaren`) met korting >= 70%, slaat het resultaat op en mailt nieuwe treffers.
+3. `python -m ah_scanner.cli scan` haalt **5 winkels** op, filtert de categorieën exact `Vlees`
+   (niet `Vleeswaren`) en `Vis`, plus `Bakkerij` vanaf 70%, met korting >= 70%, slaat het
+   resultaat op en mailt nieuwe treffers. Of een Bakkerij-product in de mail komt, beslis je per
+   product (zie **Bakkerij** hieronder).
 
 | Winkel | ID |
 | --- | --- |
@@ -23,7 +25,7 @@ nieuwe treffers via Resend. `main` bevat alleen code; alle data staat op de bran
 
 ## Mail
 
-Een mail bevat **alle op dat moment geldende Vlees-aanbiedingen van 70% of meer, per filiaal**
+Een mail bevat **alle op dat moment geldende aanbiedingen (Vlees, vis en brood) van 70% of meer, per filiaal**
 (ook filialen zonder aanbod). Binnen een filiaal staat de aanbieding met de **hoogste voorraad
 eerst** (bij gelijke voorraad op titel). Een nieuwe mail volgt zodra de stand verschilt van de vorige mail:
 een aanbieding erbij of eraf. Een ongewijzigde stand geeft geen mail.
@@ -43,6 +45,21 @@ een aanbieding erbij of eraf. Een ongewijzigde stand geeft geen mail.
   niet falen en wordt gelogd als `ENRICH_ERROR`.
 - Invriesbaar wordt afgeleid met trefwoorden uit de bewaartekst; zinnen over *opnieuw* invriezen
   van ontdooid product tellen niet mee. De ruwe tekst blijft zichtbaar zodat je de regel kunt toetsen.
+
+
+## Bakkerij: per product ja of nee
+
+- `bakkerij.json` op de branch `data` bevat per AH-productnummer `ja` of `nee`; de eerste
+  antwoorden staan in `src/ah_scanner/bakery_seed.py` (het bestand gaat voor).
+- `ja`: het product staat gewoon in de mail. `nee`: het product komt nooit meer in de mail.
+- Onbekend product: apart onderaan de mail onder "Nieuw in Bakkerij" met de knoppen **Ja** en
+  **Nee**. Een knop opent de Worker (`/bakkerij`), die eerst een bevestigingspagina toont (zodat
+  linkscanners van mailprogramma's niets starten). Na **Bevestig** controleert de Worker de
+  handtekening en start `bakkerij.yml`, dat de keuze in `bakkerij.json` zet. Het antwoord geldt
+  vanaf de volgende scan.
+- Instellen (eenmalig): een gedeeld geheim `BAKERY_LINK_SECRET` als GitHub-secret én als
+  Worker-secret, de Worker-URL als GitHub-variabele `BAKERY_URL`, en `wrangler deploy`
+  (`workers_dev: true`). Zonder deze instellingen toont de mail de vraag zonder knoppen.
 
 ## Statussen
 
@@ -66,11 +83,12 @@ Alle scans staan op de `data`-branch: v2 in `scans/*.jsonl`, de oude v1-data in 
 analyse is er een tabel-export (CSV, UTF-8 met BOM zodat Excel hem goed opent):
 
 - `analysis/scans/<dag>.csv`: een rij per scan en winkel (gelukt, aantallen, status, vertraging).
-- `analysis/items/<dag>.csv`: een rij per scan, winkel en Vlees-aanbieding (alle percentages,
+- `analysis/items/<dag>.csv`: een rij per scan, winkel en gevolgde aanbieding (alle percentages,
   `is_70` markeert >= 70%). Dezelfde kolommen voor v1 (`source=v1`) en v2 (`source=v2`).
 - `canonical_5min` markeert scans op het 5-minutenraster (17:30, 17:35, ...). V1-scans liggen
   1 tot 3 minuten uit elkaar; filter hierop om v1 en v2 te vergelijken.
-- Beperkingen: alleen de categorie Vlees; de vroegste v1-bestanden hebben geen producten
+- Beperkingen: tot de uitbreiding van eind december 2026 alleen de categorie Vlees (vis en brood daarna, zie
+  de kolom `category`); het weekrapport telt alleen Vlees, zodat weken vergelijkbaar blijven; de vroegste v1-bestanden hebben geen producten
   (alleen of het ophalen lukte); er zit een gat van 4 t/m 14 november (storing).
 
 Maken: de Worker start **AH export** elke avond om 22:45 Amsterdam automatisch (tweede cron

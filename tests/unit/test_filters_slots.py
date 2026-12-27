@@ -5,9 +5,9 @@ import pytest
 from ah_scanner import filters, slots
 
 
-def row(cat="Vlees", pct=70, stock=1):
+def row(cat="Vlees", pct=70, stock=1, title="x"):
     return {
-        "product": {"id": 1, "title": "x", "brand": "AH", "salesUnitSize": "1 kg"},
+        "product": {"id": 1, "title": title, "brand": "AH", "salesUnitSize": "1 kg"},
         "categoryTitle": cat,
         "markdown": {"markdownPercentage": pct, "markdownExpirationDate": "2026-11-15"},
         "stock": stock,
@@ -21,8 +21,18 @@ def test_69_nee_70_ja():
 
 
 def test_vlees_exact_niet_vleeswaren():
-    rows = [row("Vlees"), row("Vleeswaren"), row("Bakkerij"), row(" vlees ")]
+    rows = [row("Vlees"), row("Vleeswaren"), row("Kaas"), row(" vlees ")]
     assert len(filters.meat_items(rows)) == 2
+
+
+def test_vis_telt_mee():
+    rows = [row("Vis", title="AH Zalmfilet"), row(" vis ", title="AH Pangasiusfilet")]
+    assert [i.category for i in filters.meat_items(rows)] == ["Vis", " vis "]
+
+
+def test_bakkerij_alleen_vanaf_70_procent():
+    rows = [row("Bakkerij", pct=69, title="AH Brood"), row("Bakkerij", pct=70, title="AH Koek")]
+    assert [i.title for i in filters.meat_items(rows)] == ["AH Koek"]  # keuze per product: bakery
 
 
 def test_onleesbare_korting_telt_als_nul():

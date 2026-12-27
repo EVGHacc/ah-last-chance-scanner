@@ -59,7 +59,8 @@ def test_eerste_aanbod_geeft_mail_met_alle_winkels_gegroepeerd(tmp_path):
     assert text.index("AH Blekersvaartweg (1)") < text.index("AH Zandvoortselaan (1)")
     assert "AH Westergracht (0)" in text and "Geen 70%-aanbiedingen" in text
     assert "NIEUW" in html and "<h3" in html
-    assert m.sent[0]["subject"] == "AH Laatste Kans: 2 aanbiedingen Vlees >= 70% (+2 / -0)"
+    expected = "AH Laatste Kans: 2 aanbiedingen Vlees, vis en brood >= 70% (+2 / -0)"
+    assert m.sent[0]["subject"] == expected
 
 
 def test_ongewijzigde_stand_geeft_geen_tweede_mail(tmp_path):
@@ -284,3 +285,55 @@ def test_cli_haalt_het_token_maar_een_keer_op_per_scan(env):  # noqa: F811
         lambda q, v: (200, {"data": {"product": {"imagePack": []}}}),
     )
     assert code == 0 and len(posts) == 1
+
+
+def bread(pid, title):
+    return Item(pid, title, "AH", "800 g", "Bakkerij", 70.0, 2, "3.00", "0.90", "2026-11-16")
+
+
+KAISER = 458903  # "ja" in de seed (AH Kaiserbroodjes)
+KOEK = 168249  # 'nee' in de seed (AH Roze koeken)
+
+
+def test_bakkerij_ja_in_lijst_nee_weg_onbekend_apart(tmp_path, monkeypatch):
+    monkeypatch.delenv("BAKERY_URL", raising=False)
+    m = Mailer()
+    sc = scan({1348: [bread(KAISER, "AH Kaiserbroodjes"), bread(KOEK, "AH Roze koeken"),
+                      bread(999, "AH Tijger wit heel")]})  # fmt: skip
+    assert run(sc, tmp_path, m) == "sent"
+    text = m.sent[0]["text"]
+    assert "AH Zandvoortselaan (1)" in text and "AH Kaiserbroodjes" in text
+    assert "Roze koeken" not in text
+    review = text[text.index("Nieuw in Bakkerij") :]
+    assert "AH Tijger wit heel" in review and "Ja" not in review.split("\n")[1]
+    assert m.sent[0]["subject"].startswith("AH Laatste Kans: 1 aanbiedingen")
+    assert "(+1 / -0)" in m.sent[0]["subject"]  # het te beoordelen product telt niet als nieuw
+    assert "1 nieuw" in text and "1 te beoordelen" in text
+
+
+def test_alleen_nee_bakkerij_geeft_geen_mail(tmp_path):
+    m = Mailer()
+    assert run(scan({1348: [bread(KOEK, "AH Roze koeken")]}), tmp_path, m) == "none"
+
+
+def test_na_nee_verdwijnt_product_zonder_verdwenen_melding(tmp_path):
+    from ah_scanner import bakery
+
+    m = Mailer()
+    sc = scan({1348: [item(1, "Kip"), bread(999, "AH Tijger wit heel")]})
+    run(sc, tmp_path, m)
+    bakery.record(tmp_path, 999, "nee", "AH Tijger wit heel")
+    sc2 = scan({1348: [item(1, "Kip"), item(2, "Rund"), bread(999, "AH Tijger wit heel")]})
+    run(sc2, tmp_path, m)
+    text = m.sent[1]["text"]
+    assert "Tijger" not in text  # niet in de lijst, niet bij 'verdwenen', niet ter beoordeling
+
+
+def test_knoppen_met_ondertekende_links(tmp_path, monkeypatch):
+    monkeypatch.setenv("BAKERY_URL", "https://w.example")
+    monkeypatch.setenv("BAKERY_LINK_SECRET", "geheim")
+    m = Mailer()
+    run(scan({1348: [bread(999, "AH Tijger wit heel")]}), tmp_path, m)
+    html = m.sent[0]["html"]
+    assert html.count("https://w.example/bakkerij?") == 2 and "d=ja" in html and "d=nee" in html
+    assert ">Ja<" in html and ">Nee<" in html

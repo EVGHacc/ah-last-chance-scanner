@@ -2,7 +2,9 @@
   "name": "ah-scan-trigger",
   "main": "src/index.js",
   "compatibility_date": "2026-11-15",
-  "workers_dev": false,
+  // Publieke URL (https://ah-scan-trigger.<subdomein>.workers.dev) alleen voor /bakkerij:
+  // de Ja/Nee-knoppen in de mail. Elke link is ondertekend (BAKERY_LINK_SECRET).
+  "workers_dev": true,
   "triggers": {
     // UTC. Dekt 17:30-22:30 Europe/Amsterdam in zomer- en wintertijd; de exacte
     // Amsterdamse tijd wordt in de code gefilterd (zie src/slots.js).
@@ -15,8 +17,9 @@
     "WORKFLOW_FILE": "scan.yml",
     "EXPORT_WORKFLOW_FILE": "export.yml",
     "REPORT_WORKFLOW_FILE": "report.yml",
+    "BAKERY_WORKFLOW_FILE": "bakkerij.yml",
     "GITHUB_REF": "main"
   },
   "observability": { "enabled": true, "traces": { "enabled": true } }
-  // Secret (niet hier): GITHUB_TOKEN, via `wrangler secret put GITHUB_TOKEN`
+  // Secrets (niet hier): GITHUB_TOKEN en BAKERY_LINK_SECRET, via `wrangler secret put <naam>`
 }

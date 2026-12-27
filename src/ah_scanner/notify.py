@@ -1,4 +1,4 @@
-"""Mail via Resend bij Vlees >= 70%, met deduplicatie per product/winkel/dag."""
+"""Mail via Resend bij Vlees, vis en brood >= 70%, met deduplicatie per product/winkel/dag."""
 
 from __future__ import annotations
 
@@ -9,7 +9,7 @@ from collections.abc import Callable
 from datetime import date
 from pathlib import Path
 
-from ah_scanner import offers, render
+from ah_scanner import bakery, offers, render
 from ah_scanner.enrich import Enrichment
 from ah_scanner.models import Item, ScanResult
 
@@ -45,14 +45,17 @@ def build_payload(
     sender: str,
     to: str,
     info: dict[int, Enrichment] | None = None,
+    review: set[int] | None = None,
 ) -> dict:
-    info = info or {}
+    info, review = info or {}, review or set()
+    main, _ = render.split_review(current, review)
+    main_added, _ = render.split_review(added, review)
     return {
         "from": sender,
         "to": [to],
-        "subject": render.subject(len(current), added, removed),
-        "text": render.render_text(current, added, removed, unread, scan, info),
-        "html": render.render_html(current, added, removed, unread, scan, info),
+        "subject": render.subject(len(main), main_added, removed),
+        "text": render.render_text(current, added, removed, unread, scan, info, review),
+        "html": render.render_html(current, added, removed, unread, scan, info, review),
     }
 
 
@@ -96,6 +99,16 @@ def resend_send(api_key: str) -> MailFn:
 EnrichFn = Callable[[list[Item]], dict[int, Enrichment]]
 
 
+def _without_rejected(previous: offers.Snapshot, decisions: dict[int, str]) -> offers.Snapshot:
+    def rejected(entry: dict) -> bool:
+        item = entry.get("item") or {}
+        return bakery.is_bakery(str(item.get("category") or "")) and (
+            decisions.get(item.get("product_id")) == "nee"
+        )
+
+    return {key: entry for key, entry in previous.items() if not rejected(entry)}
+
+
 def notify(
     scan: ScanResult,
     day: date,
@@ -116,6 +129,9 @@ def notify(
     state = load_state(root)
     previous = state.get("items", {}) if state.get("day") == day.isoformat() else {}
     current, unread = offers.build_current(scan, previous)
+    decisions = bakery.load_decisions(root)
+    current, review = bakery.classify(current, decisions)
+    previous = _without_rejected(previous, decisions)  # afgewezen: niet als 'verdwenen' melden
     added, removed = offers.diff(current, previous)
     if not added and not removed:
         return "none"
@@ -126,7 +142,7 @@ def notify(
             info = enrich([o.item for o in current])
         except Exception as exc:  # noqa: BLE001 - verrijking mag de mail nooit blokkeren
             print(f"ENRICH_FAILED type={type(exc).__name__}")
-    if not send(build_payload(current, added, removed, unread, scan, sender, to, info)):
+    if not send(build_payload(current, added, removed, unread, scan, sender, to, info, review)):
         return "failed"
     save_state(root, day, offers.snapshot_of(current))
     return "sent"

@@ -39,7 +39,10 @@ class ScanWorkflowContractTests(unittest.TestCase):
 class WorkerConfigContractTests(unittest.TestCase):
     def setUp(self):
         self.config = (ROOT / "worker/wrangler.jsonc").read_text(encoding="utf-8")
-        self.code = (ROOT / "worker/src/index.js").read_text(encoding="utf-8")
+        src = ROOT / "worker/src"
+        self.code = "".join(
+            (src / name).read_text(encoding="utf-8") for name in ("index.js", "dispatch.js")
+        )
 
     def test_cron_covers_dst_window_in_utc(self):
         self.assertIn('"*/5 15-21 * * *"', self.config)
