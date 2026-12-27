@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-27T20:50:00+01:00",
-  "started_at": "2026-12-27T20:51:20.970270+01:00",
-  "completed_at": "2026-12-27T20:51:24.134607+01:00",
-  "delay_seconds": 80,
+  "scheduled_at": "2026-12-27T20:55:00+01:00",
+  "started_at": "2026-12-27T20:56:22.215540+01:00",
+  "completed_at": "2026-12-27T20:56:26.393435+01:00",
+  "delay_seconds": 82,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,44 +10,8 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 215,
+      "total_items": 208,
       "meat_items": [
-        {
-          "product_id": 561195,
-          "title": "AH Gemengd gehakt",
-          "brand": "AH",
-          "size": "175 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 7.0,
-          "price_was": "2.19",
-          "price_now": "0.66",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 607370,
-          "title": "AH Excellent Mini varkenshaas",
-          "brand": "AH Excellent",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 620809,
-          "title": "AH Ovenschotel scharrel kiphaasjes tandoori",
-          "brand": "AH",
-          "size": "370 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "6.99",
-          "price_now": "2.10",
-          "expires": "2026-12-27"
-        },
         {
           "product_id": 132227,
           "title": "AH Kipreepjes",
@@ -58,18 +22,6 @@
           "stock": 2.0,
           "price_was": "3.99",
           "price_now": "1.20",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 510345,
-          "title": "AH Excellent Mini zalmspies",
-          "brand": "AH Excellent",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "5.29",
-          "price_now": "1.59",
           "expires": "2026-12-27"
         },
         {
@@ -97,15 +49,27 @@
           "expires": "2026-12-27"
         },
         {
-          "product_id": 3975,
-          "title": "AH Greenfields Kogelbiefstuk",
-          "brand": "AH Greenfields",
-          "size": "per stuk",
+          "product_id": 561195,
+          "title": "AH Gemengd gehakt",
+          "brand": "AH",
+          "size": "175 g",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 1.0,
-          "price_was": "7.49",
-          "price_now": "2.25",
+          "price_was": "2.19",
+          "price_now": "0.66",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 510345,
+          "title": "AH Excellent Mini zalmspies",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.29",
+          "price_now": "1.59",
           "expires": "2026-12-27"
         },
         {
@@ -351,42 +315,6 @@
       ],
       "meat70": [
         {
-          "product_id": 561195,
-          "title": "AH Gemengd gehakt",
-          "brand": "AH",
-          "size": "175 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 7.0,
-          "price_was": "2.19",
-          "price_now": "0.66",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 607370,
-          "title": "AH Excellent Mini varkenshaas",
-          "brand": "AH Excellent",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 620809,
-          "title": "AH Ovenschotel scharrel kiphaasjes tandoori",
-          "brand": "AH",
-          "size": "370 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "6.99",
-          "price_now": "2.10",
-          "expires": "2026-12-27"
-        },
-        {
           "product_id": 132227,
           "title": "AH Kipreepjes",
           "brand": "AH",
@@ -396,18 +324,6 @@
           "stock": 2.0,
           "price_was": "3.99",
           "price_now": "1.20",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 510345,
-          "title": "AH Excellent Mini zalmspies",
-          "brand": "AH Excellent",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "5.29",
-          "price_now": "1.59",
           "expires": "2026-12-27"
         },
         {
@@ -435,15 +351,27 @@
           "expires": "2026-12-27"
         },
         {
-          "product_id": 3975,
-          "title": "AH Greenfields Kogelbiefstuk",
-          "brand": "AH Greenfields",
-          "size": "per stuk",
+          "product_id": 561195,
+          "title": "AH Gemengd gehakt",
+          "brand": "AH",
+          "size": "175 g",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 1.0,
-          "price_was": "7.49",
-          "price_now": "2.25",
+          "price_was": "2.19",
+          "price_now": "0.66",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 510345,
+          "title": "AH Excellent Mini zalmspies",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.29",
+          "price_now": "1.59",
           "expires": "2026-12-27"
         }
       ],
@@ -1362,7 +1290,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 188,
+      "total_items": 192,
       "meat_items": [
         {
           "product_id": 169238,
