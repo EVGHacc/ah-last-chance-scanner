@@ -21,7 +21,7 @@ def test_69_nee_70_ja():
 
 
 def test_vlees_exact_niet_vleeswaren():
-    rows = [row("Vlees"), row("Vleeswaren"), row("Bakkerij"), row(" vlees ")]
+    rows = [row("Vlees"), row("Vleeswaren"), row("Kaas"), row(" vlees ")]
     assert len(filters.meat_items(rows)) == 2
 
 
@@ -30,32 +30,9 @@ def test_vis_telt_mee():
     assert [i.category for i in filters.meat_items(rows)] == ["Vis", " vis "]
 
 
-# Echte Bakkerij-titels uit de scandata (okt-nov 2026).
-BROOD = [
-    "AH Eiwitrijke broodjes", "AH Focaccia pepperoni", "AH Gevouwen flatbread harissa",
-    "AH Kaiserbroodjes", "AH Rond volkoren half", "AH Rond volkoren heel", "AH Turks broodje",
-    "AH Vloer waldkorn heel", "AH Desem stokbrood", "AH Krentenbollen",
-]  # fmt: skip
-GEEN_BROOD = [
-    "AH Bitterkoeken", "AH Eierkoeken volkoren", "AH Kaasstengel", "AH Mix voor hartige taart",
-    "AH Pensee koek", "AH Pistache croissant", "AH Roomboter cakeplakjes naturel",
-    "AH Roze koeken", "Abdij Speltbroodmix meergranen met gist",
-    "Dr. Oetker Basismix biscuittaart",
-]  # fmt: skip
-
-
-@pytest.mark.parametrize("title", BROOD)
-def test_bakkerij_brood_telt_mee(title):
-    assert len(filters.meat_items([row("Bakkerij", title=title)])) == 1
-
-
-@pytest.mark.parametrize("title", GEEN_BROOD)
-def test_bakkerij_zonder_brood_telt_niet_mee(title):
-    assert filters.meat_items([row("Bakkerij", title=title)]) == []
-
-
-def test_broodwoord_buiten_bakkerij_telt_niet_mee():
-    assert filters.meat_items([row("Ontbijtgranen, beleg", title="AH Brood beleg")]) == []
+def test_bakkerij_alleen_vanaf_70_procent():
+    rows = [row("Bakkerij", pct=69, title="AH Brood"), row("Bakkerij", pct=70, title="AH Koek")]
+    assert [i.title for i in filters.meat_items(rows)] == ["AH Koek"]  # keuze per product: bakery
 
 
 def test_onleesbare_korting_telt_als_nul():

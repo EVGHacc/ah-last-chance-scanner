@@ -5,6 +5,7 @@ ROOT = Path(__file__).resolve().parents[1]
 WORKFLOWS = ROOT / ".github/workflows"
 ALLOWED = {
     "auth-check.yml",
+    "bakkerij.yml",
     "ci.yml",
     "engineering-quality.yml",
     "export.yml",

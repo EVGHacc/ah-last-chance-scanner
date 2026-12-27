@@ -5,6 +5,7 @@ from __future__ import annotations
 from datetime import datetime
 from html import escape
 
+from ah_scanner import bakery
 from ah_scanner.enrich import JA, NEE, Enrichment
 from ah_scanner.models import Item, ScanResult
 from ah_scanner.offers import Offer
@@ -57,8 +58,29 @@ def _info(info: dict[int, Enrichment], item: Item) -> Enrichment | None:
 SCOPE = "Vlees, vis en brood"
 
 
-def summary_line(total: int, added: list[Offer], removed: list[Offer]) -> str:
-    return f"Nu {total} aanbiedingen {SCOPE} ≥ 70% · {len(added)} nieuw · {len(removed)} verdwenen"
+def summary_line(total: int, added: list[Offer], removed: list[Offer], review: int = 0) -> str:
+    line = f"Nu {total} aanbiedingen {SCOPE} ≥ 70% · {len(added)} nieuw · {len(removed)} verdwenen"
+    return line + (f" · {review} te beoordelen" if review else "")
+
+
+def split_review(offers: list[Offer], review: set[int]) -> tuple[list[Offer], list[Offer]]:
+    """(gewone aanbiedingen, één aanbieding per Bakkerij-product dat nog beoordeeld moet worden)."""
+    main: list[Offer] = []
+    pending: dict[int, Offer] = {}
+    for offer in offers:
+        pid = offer.item.product_id
+        if bakery.is_bakery(offer.item.category) and pid in review:
+            pending.setdefault(pid, offer)
+        else:
+            main.append(offer)
+    return main, list(pending.values())
+
+
+def _review_stores(offers: list[Offer], pid: int) -> str:
+    return ", ".join(sorted({o.store for o in offers if o.item.product_id == pid}))
+
+
+REVIEW_TITLE = "Nieuw in Bakkerij: moet dit in de scanner?"
 
 
 def subject(total: int, added: list[Offer], removed: list[Offer]) -> str:
@@ -122,8 +144,12 @@ def render_text(
     unread: list[str],
     scan: ScanResult,
     info: dict[int, Enrichment],
+    review: set[int] | None = None,
 ) -> str:
-    lines = [summary_line(len(offers), added, removed)]
+    everything = offers
+    offers, pending = split_review(offers, review or set())
+    added = split_review(added, review or set())[0]  # 'nieuw' telt alleen de gewone lijst
+    lines = [summary_line(len(offers), added, removed, len(pending))]
     if removed:
         lines += ["", "Verdwenen sinds de vorige mail:"]
         lines += [f"  - {o.store}: {o.item.title} ({o.item.size})" for o in removed]
@@ -131,6 +157,17 @@ def render_text(
         mine = [o for o in offers if o.store_id == store.store_id]
         lines += ["", f"{store.store} ({len(mine)})"]
         lines += [_offer_line(o, info, scan_day(scan)) for o in mine] or ["  Geen 70%-aanbiedingen"]
+    if pending:
+        lines += ["", REVIEW_TITLE]
+        for o in pending:
+            pid = o.item.product_id
+            lines.append(
+                f"  - {o.item.title} ({o.item.size}), {eur(o.item.price_now)}, "
+                f"{_review_stores(everything, pid)}"
+            )
+            choice = bakery.links(pid, o.item.title)
+            if choice:
+                lines += [f"    Ja: {choice[0]}", f"    Nee: {choice[1]}"]
     return "\n".join(lines) + _notes_text(scan, unread)
 
 
@@ -212,6 +249,44 @@ def _card(offer: Offer, info: Enrichment | None, today: str | None) -> str:
     )
 
 
+BUTTON = (
+    "display:inline-block;padding:8px 18px;border-radius:8px;color:#fff;"
+    "font-weight:700;text-decoration:none;margin-right:8px"
+)
+
+
+def _review_html(
+    pending: list[Offer], everything: list[Offer], info: dict[int, Enrichment], today: str | None
+) -> str:
+    e = escape
+    parts = [
+        '<div style="background:#f9f5ff;border-radius:12px;padding:8px 12px;margin:16px 0">',
+        f'<h3 style="margin:8px 0">{e(REVIEW_TITLE)}</h3>',
+        '<p style="font-size:13px;color:#475467;margin:0 0 8px">Je antwoord geldt vanaf de '
+        "volgende scan.</p>",
+    ]
+    for offer in pending:
+        pid = offer.item.product_id
+        parts.append(_card(offer, _info(info, offer.item), today))
+        stores = _review_stores(everything, pid)
+        parts.append(f'<div style="font-size:13px;margin:-6px 0 6px">Bij: {e(stores)}</div>')
+        choice = bakery.links(pid, offer.item.title)
+        if choice:
+            parts.append(
+                '<div style="margin:0 0 16px">'
+                f'<a href="{e(choice[0], quote=True)}" style="{BUTTON};background:#1a7f37">Ja</a>'
+                f'<a href="{e(choice[1], quote=True)}" style="{BUTTON};background:#b42318">Nee</a>'
+                "</div>"
+            )
+        else:
+            parts.append(
+                '<div style="font-size:13px;color:#667085;margin:0 0 16px">'
+                "Knoppen nog niet ingesteld: geef je antwoord aan Claude.</div>"
+            )
+    parts.append("</div>")
+    return "".join(parts)
+
+
 def render_html(
     offers: list[Offer],
     added: list[Offer],
@@ -219,11 +294,16 @@ def render_html(
     unread: list[str],
     scan: ScanResult,
     info: dict[int, Enrichment],
+    review: set[int] | None = None,
 ) -> str:
     e = escape
+    everything = offers
+    offers, pending = split_review(offers, review or set())
+    added = split_review(added, review or set())[0]  # 'nieuw' telt alleen de gewone lijst
+    summary = summary_line(len(offers), added, removed, len(pending))
     parts = [
         '<div style="font-family:-apple-system,Segoe UI,Arial,sans-serif;max-width:640px">',
-        f'<h2 style="margin:0 0 8px">{e(summary_line(len(offers), added, removed))}</h2>',
+        f'<h2 style="margin:0 0 8px">{e(summary)}</h2>',
     ]
     if removed:
         items = "".join(
@@ -239,6 +319,8 @@ def render_html(
         parts += [_card(o, _info(info, o.item), scan_day(scan)) for o in mine] or [
             '<p style="color:#667085;margin:0 0 12px">Geen 70%-aanbiedingen</p>'
         ]
+    if pending:
+        parts.append(_review_html(pending, everything, info, scan_day(scan)))
     notes = e(_notes_text(scan, unread).strip()).replace("\n", "<br>")
     if notes:
         parts.append(f'<p style="color:#b42318;font-size:13px">{notes}</p>')

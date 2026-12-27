@@ -11,10 +11,9 @@ nieuwe treffers via Resend. `main` bevat alleen code; alle data staat op de bran
    zondag om 23:15 Amsterdam het weekrapport (`report.yml`).
 2. De Worker start `.github/workflows/scan.yml` via `workflow_dispatch` met `scheduled_at`.
 3. `python -m ah_scanner.cli scan` haalt **5 winkels** op, filtert de categorieën exact `Vlees`
-   (niet `Vleeswaren`) en `Vis`, plus brood uit `Bakkerij`, met korting >= 70%, slaat het
-   resultaat op en mailt nieuwe treffers. Brood = Bakkerij-titel met een broodwoord (brood, bol,
-   volkoren, focaccia, ...) en zonder snack-, mix- of taartwoord (koek, cake, croissant, stengel,
-   mix, ...); zie `filters.py`.
+   (niet `Vleeswaren`) en `Vis`, plus `Bakkerij` vanaf 70%, met korting >= 70%, slaat het
+   resultaat op en mailt nieuwe treffers. Of een Bakkerij-product in de mail komt, beslis je per
+   product (zie **Bakkerij** hieronder).
 
 | Winkel | ID |
 | --- | --- |
@@ -46,6 +45,21 @@ een aanbieding erbij of eraf. Een ongewijzigde stand geeft geen mail.
   niet falen en wordt gelogd als `ENRICH_ERROR`.
 - Invriesbaar wordt afgeleid met trefwoorden uit de bewaartekst; zinnen over *opnieuw* invriezen
   van ontdooid product tellen niet mee. De ruwe tekst blijft zichtbaar zodat je de regel kunt toetsen.
+
+
+## Bakkerij: per product ja of nee
+
+- `bakkerij.json` op de branch `data` bevat per AH-productnummer `ja` of `nee`; de eerste
+  antwoorden staan in `src/ah_scanner/bakery_seed.py` (het bestand gaat voor).
+- `ja`: het product staat gewoon in de mail. `nee`: het product komt nooit meer in de mail.
+- Onbekend product: apart onderaan de mail onder "Nieuw in Bakkerij" met de knoppen **Ja** en
+  **Nee**. Een knop opent de Worker (`/bakkerij`), die eerst een bevestigingspagina toont (zodat
+  linkscanners van mailprogramma's niets starten). Na **Bevestig** controleert de Worker de
+  handtekening en start `bakkerij.yml`, dat de keuze in `bakkerij.json` zet. Het antwoord geldt
+  vanaf de volgende scan.
+- Instellen (eenmalig): een gedeeld geheim `BAKERY_LINK_SECRET` als GitHub-secret én als
+  Worker-secret, de Worker-URL als GitHub-variabele `BAKERY_URL`, en `wrangler deploy`
+  (`workers_dev: true`). Zonder deze instellingen toont de mail de vraag zonder knoppen.
 
 ## Statussen
 
