@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-27T18:25:00+01:00",
-  "started_at": "2026-12-27T18:26:36.442898+01:00",
-  "completed_at": "2026-12-27T18:26:39.243867+01:00",
-  "delay_seconds": 96,
+  "scheduled_at": "2026-12-27T18:30:00+01:00",
+  "started_at": "2026-12-27T18:31:18.903045+01:00",
+  "completed_at": "2026-12-27T18:31:21.967667+01:00",
+  "delay_seconds": 78,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 187,
+      "total_items": 185,
       "meat_items": [
         {
           "product_id": 561195,
@@ -249,7 +249,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 223,
+      "total_items": 219,
       "meat_items": [
         {
           "product_id": 510278,
@@ -1006,18 +1006,6 @@
           "expires": "2026-12-28"
         },
         {
-          "product_id": 169238,
-          "title": "AH Runderhamburger 2st",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 4.0,
-          "price_was": "3.45",
-          "price_now": "2.59",
-          "expires": "2026-12-28"
-        },
-        {
           "product_id": 199712,
           "title": "AH Rundervink 2 stuks",
           "brand": "AH",
@@ -1063,6 +1051,18 @@
           "stock": 2.0,
           "price_was": "2.99",
           "price_now": "2.24",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 169238,
+          "title": "AH Runderhamburger 2st",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "3.45",
+          "price_now": "2.59",
           "expires": "2026-12-28"
         },
         {
