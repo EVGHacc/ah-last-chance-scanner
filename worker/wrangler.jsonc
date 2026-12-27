@@ -5,6 +5,8 @@
   // Publieke URL (https://ah-scan-trigger.<subdomein>.workers.dev) alleen voor /bakkerij:
   // de Ja/Nee-knoppen in de mail. Elke link is ondertekend (BAKERY_LINK_SECRET).
   "workers_dev": true,
+  // Geen extra versie-URL's: alleen het vaste workers.dev-adres is nodig.
+  "preview_urls": false,
   "triggers": {
     // UTC. Dekt 17:30-22:30 Europe/Amsterdam in zomer- en wintertijd; de exacte
     // Amsterdamse tijd wordt in de code gefilterd (zie src/slots.js).
