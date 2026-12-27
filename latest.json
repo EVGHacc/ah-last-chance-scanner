@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-27T18:05:00+01:00",
-  "started_at": "2026-12-27T18:06:19.024181+01:00",
-  "completed_at": "2026-12-27T18:06:22.291607+01:00",
-  "delay_seconds": 79,
+  "scheduled_at": "2026-12-27T18:10:00+01:00",
+  "started_at": "2026-12-27T18:11:21.237430+01:00",
+  "completed_at": "2026-12-27T18:11:24.573364+01:00",
+  "delay_seconds": 81,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 169,
+      "total_items": 166,
       "meat_items": [
         {
           "product_id": 132227,
@@ -213,7 +213,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 223,
+      "total_items": 222,
       "meat_items": [
         {
           "product_id": 477571,
@@ -558,7 +558,7 @@
           "size": "100 g",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 4.0,
+          "stock": 3.0,
           "price_was": "2.49",
           "price_now": "1.87",
           "expires": "2027-01-07"
@@ -1061,7 +1061,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 117,
+      "total_items": 115,
       "meat_items": [
         {
           "product_id": 169238,
@@ -1097,18 +1097,6 @@
           "stock": 2.0,
           "price_was": "3.79",
           "price_now": "2.27",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 531827,
-          "title": "AH Scharrel kipfilet stukjes roerbak",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "5.49",
-          "price_now": "3.29",
           "expires": "2026-12-27"
         },
         {
@@ -1205,6 +1193,18 @@
           "stock": 1.0,
           "price_was": "8.49",
           "price_now": "5.09",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 531827,
+          "title": "AH Scharrel kipfilet stukjes roerbak",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "5.49",
+          "price_now": "3.29",
           "expires": "2026-12-27"
         },
         {
