@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-27T20:30:00+01:00",
-  "started_at": "2026-12-27T20:31:20.139825+01:00",
-  "completed_at": "2026-12-27T20:31:23.303284+01:00",
-  "delay_seconds": 80,
+  "scheduled_at": "2026-12-27T20:35:00+01:00",
+  "started_at": "2026-12-27T20:36:21.288431+01:00",
+  "completed_at": "2026-12-27T20:36:24.396827+01:00",
+  "delay_seconds": 81,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 186,
+      "total_items": 195,
       "meat_items": [
         {
           "product_id": 561195,
@@ -107,6 +107,102 @@
           "price_was": "7.49",
           "price_now": "2.25",
           "expires": "2026-12-27"
+        },
+        {
+          "product_id": 187593,
+          "title": "AH Greenfields Beefburger jalapeno 2 stuks",
+          "brand": "AH Greenfields",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 6.0,
+          "price_was": "4.99",
+          "price_now": "3.74",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 212143,
+          "title": "AH Runderreepjes naturel",
+          "brand": "AH",
+          "size": "350 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 4.0,
+          "price_was": "8.75",
+          "price_now": "6.56",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 238946,
+          "title": "AH Rundersoepballetjes",
+          "brand": "AH",
+          "size": "ca. 250 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 4.0,
+          "price_was": "3.39",
+          "price_now": "2.54",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 199712,
+          "title": "AH Rundervink 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 3.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 598621,
+          "title": "AH Filetlapjes à la minute gemarineerd",
+          "brand": "AH",
+          "size": "ca. 350 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 199330,
+          "title": "AH Runderhart",
+          "brand": "AH",
+          "size": "ca. 240 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.49",
+          "price_now": "3.37",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 483908,
+          "title": "AH Rundervink",
+          "brand": "AH",
+          "size": "4 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "5.99",
+          "price_now": "4.49",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 187586,
+          "title": "AH Chipolata worstjes 8 stuks",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "5.19",
+          "price_now": "3.89",
+          "expires": "2026-12-28"
         },
         {
           "product_id": 477571,
@@ -838,6 +934,18 @@
       "total_items": 218,
       "meat_items": [
         {
+          "product_id": 589120,
+          "title": "AH Kipgehakt naturel",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "6.49",
+          "price_now": "1.95",
+          "expires": "2026-12-27"
+        },
+        {
           "product_id": 477571,
           "title": "AH Scharrel gebraden kipfilet caesar",
           "brand": "AH",
@@ -847,18 +955,6 @@
           "stock": 1.0,
           "price_was": "3.79",
           "price_now": "1.14",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 589120,
-          "title": "AH Kipgehakt naturel",
-          "brand": "AH",
-          "size": "500 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "6.49",
-          "price_now": "3.89",
           "expires": "2026-12-27"
         },
         {
@@ -1116,6 +1212,18 @@
       ],
       "meat70": [
         {
+          "product_id": 589120,
+          "title": "AH Kipgehakt naturel",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "6.49",
+          "price_now": "1.95",
+          "expires": "2026-12-27"
+        },
+        {
           "product_id": 477571,
           "title": "AH Scharrel gebraden kipfilet caesar",
           "brand": "AH",
@@ -1134,7 +1242,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 175,
+      "total_items": 182,
       "meat_items": [
         {
           "product_id": 169238,
