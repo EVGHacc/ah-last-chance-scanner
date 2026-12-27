@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-27T20:00:00+01:00",
-  "started_at": "2026-12-27T20:01:32.831722+01:00",
-  "completed_at": "2026-12-27T20:01:36.097894+01:00",
-  "delay_seconds": 92,
+  "scheduled_at": "2026-12-27T20:05:00+01:00",
+  "started_at": "2026-12-27T20:06:28.231565+01:00",
+  "completed_at": "2026-12-27T20:06:32.844063+01:00",
+  "delay_seconds": 88,
   "late": false,
   "status": "OK",
   "stores": [
@@ -237,7 +237,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 203,
+      "total_items": 201,
       "meat_items": [
         {
           "product_id": 565730,
@@ -1134,7 +1134,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 152,
+      "total_items": 154,
       "meat_items": [
         {
           "product_id": 169238,
@@ -1314,6 +1314,18 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.99",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 219828,
+          "title": "AH Biologisch Kipfiletblokjes",
+          "brand": "AH Biologisch",
+          "size": "ca. 250 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "7.99",
+          "price_now": "5.99",
           "expires": "2026-12-28"
         }
       ],
