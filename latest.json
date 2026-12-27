@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-27T19:10:00+01:00",
-  "started_at": "2026-12-27T19:11:26.236709+01:00",
-  "completed_at": "2026-12-27T19:11:28.772784+01:00",
-  "delay_seconds": 86,
+  "scheduled_at": "2026-12-27T19:15:00+01:00",
+  "started_at": "2026-12-27T19:16:23.264576+01:00",
+  "completed_at": "2026-12-27T19:16:27.352371+01:00",
+  "delay_seconds": 83,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 218,
+      "total_items": 216,
       "meat_items": [
         {
           "product_id": 561195,
@@ -357,7 +357,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 214,
+      "total_items": 215,
       "meat_items": [
         {
           "product_id": 510278,
@@ -612,18 +612,6 @@
           "expires": "2026-12-27"
         },
         {
-          "product_id": 510345,
-          "title": "AH Excellent Mini zalmspies",
-          "brand": "AH Excellent",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 4.0,
-          "price_was": "5.29",
-          "price_now": "3.17",
-          "expires": "2026-12-28"
-        },
-        {
           "product_id": 531864,
           "title": "AH Scharrel kipfilet plakjes gerookt",
           "brand": "AH",
@@ -633,6 +621,18 @@
           "stock": 3.0,
           "price_was": "3.69",
           "price_now": "2.21",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 510345,
+          "title": "AH Excellent Mini zalmspies",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 2.0,
+          "price_was": "5.29",
+          "price_now": "3.17",
           "expires": "2026-12-28"
         },
         {
@@ -1222,18 +1222,6 @@
           "expires": "2026-12-28"
         },
         {
-          "product_id": 620796,
-          "title": "AH Ovenschotel kipfilet champignon room",
-          "brand": "AH",
-          "size": "430 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "6.99",
-          "price_now": "5.24",
-          "expires": "2026-12-28"
-        },
-        {
           "product_id": 160782,
           "title": "AH Rookworst",
           "brand": "AH",
@@ -1291,6 +1279,18 @@
           "stock": 1.0,
           "price_was": "3.55",
           "price_now": "2.66",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 620796,
+          "title": "AH Ovenschotel kipfilet champignon room",
+          "brand": "AH",
+          "size": "430 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "5.24",
           "expires": "2026-12-28"
         },
         {
@@ -1398,7 +1398,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 112,
+      "total_items": 111,
       "meat_items": [
         {
           "product_id": 169238,
