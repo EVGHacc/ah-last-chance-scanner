@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-27T20:40:00+01:00",
-  "started_at": "2026-12-27T20:41:23.246169+01:00",
-  "completed_at": "2026-12-27T20:41:27.450697+01:00",
-  "delay_seconds": 83,
+  "scheduled_at": "2026-12-27T20:45:00+01:00",
+  "started_at": "2026-12-27T20:46:21.966830+01:00",
+  "completed_at": "2026-12-27T20:46:24.853330+01:00",
+  "delay_seconds": 81,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 203,
+      "total_items": 209,
       "meat_items": [
         {
           "product_id": 561195,
@@ -181,6 +181,18 @@
           "expires": "2026-12-28"
         },
         {
+          "product_id": 510278,
+          "title": "AH Excellent Mini pangasiusreepjes",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 3.0,
+          "price_was": "2.99",
+          "price_now": "2.24",
+          "expires": "2026-12-28"
+        },
+        {
           "product_id": 199712,
           "title": "AH Rundervink 2 stuks",
           "brand": "AH",
@@ -250,6 +262,18 @@
           "stock": 1.0,
           "price_was": "6.79",
           "price_now": "5.09",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 620799,
+          "title": "AH Ovenschotel gehaktballetjes satesaus",
+          "brand": "AH",
+          "size": "375 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "5.24",
           "expires": "2026-12-28"
         },
         {
@@ -1338,7 +1362,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 184,
+      "total_items": 187,
       "meat_items": [
         {
           "product_id": 169238,
