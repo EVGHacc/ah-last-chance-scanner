@@ -1,4 +1,4 @@
-"""Mail via Resend bij Vlees >= 70%, met deduplicatie per product/winkel/dag."""
+"""Mail via Resend bij Vlees, vis en brood >= 70%, met deduplicatie per product/winkel/dag."""
 
 from __future__ import annotations
 

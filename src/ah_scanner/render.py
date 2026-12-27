@@ -54,12 +54,16 @@ def _info(info: dict[int, Enrichment], item: Item) -> Enrichment | None:
     return info.get(item.product_id) if isinstance(item.product_id, int) else None
 
 
+SCOPE = "Vlees, vis en brood"
+
+
 def summary_line(total: int, added: list[Offer], removed: list[Offer]) -> str:
-    return f"Nu {total} aanbiedingen Vlees ≥ 70% · {len(added)} nieuw · {len(removed)} verdwenen"
+    return f"Nu {total} aanbiedingen {SCOPE} ≥ 70% · {len(added)} nieuw · {len(removed)} verdwenen"
 
 
 def subject(total: int, added: list[Offer], removed: list[Offer]) -> str:
-    return f"AH Laatste Kans: {total} aanbiedingen Vlees >= 70% (+{len(added)} / -{len(removed)})"
+    counts = f"(+{len(added)} / -{len(removed)})"
+    return f"AH Laatste Kans: {total} aanbiedingen {SCOPE} >= 70% {counts}"
 
 
 def _gram(value: float) -> str:

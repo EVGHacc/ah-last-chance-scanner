@@ -59,7 +59,8 @@ def test_eerste_aanbod_geeft_mail_met_alle_winkels_gegroepeerd(tmp_path):
     assert text.index("AH Blekersvaartweg (1)") < text.index("AH Zandvoortselaan (1)")
     assert "AH Westergracht (0)" in text and "Geen 70%-aanbiedingen" in text
     assert "NIEUW" in html and "<h3" in html
-    assert m.sent[0]["subject"] == "AH Laatste Kans: 2 aanbiedingen Vlees >= 70% (+2 / -0)"
+    expected = "AH Laatste Kans: 2 aanbiedingen Vlees, vis en brood >= 70% (+2 / -0)"
+    assert m.sent[0]["subject"] == expected
 
 
 def test_ongewijzigde_stand_geeft_geen_tweede_mail(tmp_path):

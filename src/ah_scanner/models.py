@@ -36,8 +36,8 @@ class StoreResult:
     store: str
     fetched: bool
     total_items: int = 0
-    meat_items: tuple[Item, ...] = ()  # alle Vlees-items
-    meat70: tuple[Item, ...] = ()  # Vlees met korting >= 70%
+    meat_items: tuple[Item, ...] = ()  # alle gevolgde items (Vlees, Vis, brood)
+    meat70: tuple[Item, ...] = ()  # gevolgde items met korting >= 70%
     error: str = ""  # stabiele code, nooit een response-body
 
 

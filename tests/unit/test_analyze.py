@@ -25,9 +25,9 @@ def test_grams_of(size, expected):
     assert analyze.grams_of(size) == expected
 
 
-def item(pid, title="Kip", size="300 g", pct=70.0, stock=1.0, expires="2026-11-16"):
+def item(pid, title="Kip", size="300 g", pct=70.0, stock=1.0, expires="2026-11-16", cat="Vlees"):
     return {
-        "product_id": pid, "title": title, "brand": "AH", "size": size, "category": "Vlees",
+        "product_id": pid, "title": title, "brand": "AH", "size": size, "category": cat,
         "discount_pct": pct, "stock": stock, "price_was": "5.00", "price_now": "1.50",
         "expires": expires,
     }  # fmt: skip
@@ -57,6 +57,13 @@ def full_day(root, day, hits, store_id=1463, store="AH Test"):
     slots = sorted({"17:30", "22:30", *hits})
     records = [scan(day, s, hits.get(s, []), store_id, store) for s in slots]
     write_day(root, day, records)
+
+
+def test_weekrapport_blijft_bij_vlees(tmp_path):
+    # Vis en brood gaan wel in de mail, maar het weekrapport blijft vergelijkbaar met eerdere weken.
+    hits = [item(1), item(2, "AH Zalm", cat="Vis"), item(3, "AH Turks broodje", cat="Bakkerij")]
+    full_day(tmp_path, "2026-11-16", {"19:00": hits})
+    assert [o.title for o in analyze.build(tmp_path).offers] == ["Kip"]
 
 
 def test_offer_eerste_moment_stock_en_vier_personen(tmp_path):
