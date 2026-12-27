@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-27T20:20:00+01:00",
-  "started_at": "2026-12-27T20:21:22.711413+01:00",
-  "completed_at": "2026-12-27T20:21:25.658838+01:00",
-  "delay_seconds": 82,
+  "scheduled_at": "2026-12-27T20:25:00+01:00",
+  "started_at": "2026-12-27T20:26:23.296356+01:00",
+  "completed_at": "2026-12-27T20:26:27.218643+01:00",
+  "delay_seconds": 83,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 197,
+      "total_items": 186,
       "meat_items": [
         {
           "product_id": 561195,
@@ -922,18 +922,6 @@
           "expires": "2026-12-28"
         },
         {
-          "product_id": 556724,
-          "title": "AH Scharrel kipburger jalapeño 2 stuks",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 4.0,
-          "price_was": "2.85",
-          "price_now": "2.14",
-          "expires": "2026-12-28"
-        },
-        {
           "product_id": 199712,
           "title": "AH Rundervink 2 stuks",
           "brand": "AH",
@@ -943,6 +931,18 @@
           "stock": 4.0,
           "price_was": "3.99",
           "price_now": "2.99",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 556724,
+          "title": "AH Scharrel kipburger jalapeño 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 3.0,
+          "price_was": "2.85",
+          "price_now": "2.14",
           "expires": "2026-12-28"
         },
         {
@@ -1134,7 +1134,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 166,
+      "total_items": 175,
       "meat_items": [
         {
           "product_id": 169238,
