@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-27T18:15:00+01:00",
-  "started_at": "2026-12-27T18:16:37.630898+01:00",
-  "completed_at": "2026-12-27T18:16:40.867586+01:00",
-  "delay_seconds": 97,
+  "scheduled_at": "2026-12-27T18:20:00+01:00",
+  "started_at": "2026-12-27T18:21:28.603497+01:00",
+  "completed_at": "2026-12-27T18:21:31.581852+01:00",
+  "delay_seconds": 88,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,8 +10,20 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 168,
+      "total_items": 175,
       "meat_items": [
+        {
+          "product_id": 561195,
+          "title": "AH Gemengd gehakt",
+          "brand": "AH",
+          "size": "175 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 7.0,
+          "price_was": "2.19",
+          "price_now": "0.66",
+          "expires": "2026-12-27"
+        },
         {
           "product_id": 132227,
           "title": "AH Kipreepjes",
@@ -25,15 +37,27 @@
           "expires": "2026-12-27"
         },
         {
-          "product_id": 561195,
-          "title": "AH Gemengd gehakt",
+          "product_id": 619306,
+          "title": "AH Scharrel kipgehakt voordeel",
           "brand": "AH",
-          "size": "175 g",
+          "size": "1000 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 7.0,
-          "price_was": "2.19",
-          "price_now": "1.31",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "9.99",
+          "price_now": "3.00",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 454769,
+          "title": "AH Scharrel kipreepjes Italiaans gebraden",
+          "brand": "AH",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
           "expires": "2026-12-27"
         },
         {
@@ -58,18 +82,6 @@
           "stock": 2.0,
           "price_was": "6.99",
           "price_now": "4.19",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 619306,
-          "title": "AH Scharrel kipgehakt voordeel",
-          "brand": "AH",
-          "size": "1000 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "9.99",
-          "price_now": "5.99",
           "expires": "2026-12-27"
         },
         {
@@ -106,18 +118,6 @@
           "stock": 1.0,
           "price_was": "6.49",
           "price_now": "3.89",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 454769,
-          "title": "AH Scharrel kipreepjes Italiaans gebraden",
-          "brand": "AH",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
           "expires": "2026-12-27"
         },
         {
@@ -195,6 +195,18 @@
       ],
       "meat70": [
         {
+          "product_id": 561195,
+          "title": "AH Gemengd gehakt",
+          "brand": "AH",
+          "size": "175 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 7.0,
+          "price_was": "2.19",
+          "price_now": "0.66",
+          "expires": "2026-12-27"
+        },
+        {
           "product_id": 132227,
           "title": "AH Kipreepjes",
           "brand": "AH",
@@ -202,6 +214,30 @@
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 3.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 619306,
+          "title": "AH Scharrel kipgehakt voordeel",
+          "brand": "AH",
+          "size": "1000 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "9.99",
+          "price_now": "3.00",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 454769,
+          "title": "AH Scharrel kipreepjes Italiaans gebraden",
+          "brand": "AH",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
           "price_was": "3.99",
           "price_now": "1.20",
           "expires": "2026-12-27"
@@ -216,6 +252,102 @@
       "total_items": 223,
       "meat_items": [
         {
+          "product_id": 510278,
+          "title": "AH Excellent Mini pangasiusreepjes",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 8.0,
+          "price_was": "2.99",
+          "price_now": "0.90",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 565730,
+          "title": "AH Excellent Scharrel kipgourmetschotel",
+          "brand": "AH Excellent",
+          "size": "450 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 7.0,
+          "price_was": "7.49",
+          "price_now": "2.25",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 436751,
+          "title": "AH Biologisch Runderbraadworst",
+          "brand": "AH Biologisch",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 7.0,
+          "price_was": "4.99",
+          "price_now": "1.50",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 598621,
+          "title": "AH Filetlapjes à la minute gemarineerd",
+          "brand": "AH",
+          "size": "ca. 350 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 206907,
+          "title": "AH Excellent Gourmschotel populair",
+          "brand": "AH Excellent",
+          "size": "750 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "8.99",
+          "price_now": "2.70",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 210608,
+          "title": "AH Shoarma",
+          "brand": "AH",
+          "size": "850 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 59703,
+          "title": "AH Excellent Vis gourmetschotel",
+          "brand": "AH Excellent",
+          "size": "ca. 320 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 602108,
+          "title": "AH Excellent Mini gehaktschnitzel",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "2.49",
+          "price_now": "0.75",
+          "expires": "2026-12-27"
+        },
+        {
           "product_id": 477571,
           "title": "AH Scharrel gebraden kipfilet caesar",
           "brand": "AH",
@@ -225,6 +357,18 @@
           "stock": 2.0,
           "price_was": "3.79",
           "price_now": "1.14",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 582033,
+          "title": "AH Scharrel kip gyros",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.79",
+          "price_now": "1.74",
           "expires": "2026-12-27"
         },
         {
@@ -240,87 +384,15 @@
           "expires": "2026-12-27"
         },
         {
-          "product_id": 510278,
-          "title": "AH Excellent Mini pangasiusreepjes",
-          "brand": "AH Excellent",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 8.0,
-          "price_was": "2.99",
-          "price_now": "1.79",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 565730,
-          "title": "AH Excellent Scharrel kipgourmetschotel",
-          "brand": "AH Excellent",
-          "size": "450 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 7.0,
-          "price_was": "7.49",
-          "price_now": "4.49",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 436751,
-          "title": "AH Biologisch Runderbraadworst",
+          "product_id": 211749,
+          "title": "AH Biologisch Kippenvleugels",
           "brand": "AH Biologisch",
-          "size": "2 stuks",
+          "size": "ca. 490 g",
           "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 7.0,
-          "price_was": "4.99",
-          "price_now": "2.99",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 598621,
-          "title": "AH Filetlapjes à la minute gemarineerd",
-          "brand": "AH",
-          "size": "ca. 350 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 4.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 206907,
-          "title": "AH Excellent Gourmschotel populair",
-          "brand": "AH Excellent",
-          "size": "750 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 4.0,
-          "price_was": "8.99",
-          "price_now": "5.39",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 210608,
-          "title": "AH Shoarma",
-          "brand": "AH",
-          "size": "850 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 3.0,
-          "price_was": "6.99",
-          "price_now": "4.19",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 59703,
-          "title": "AH Excellent Vis gourmetschotel",
-          "brand": "AH Excellent",
-          "size": "ca. 320 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 3.0,
-          "price_was": "6.99",
-          "price_now": "4.20",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.60",
+          "price_now": "1.08",
           "expires": "2026-12-27"
         },
         {
@@ -333,18 +405,6 @@
           "stock": 2.0,
           "price_was": "3.99",
           "price_now": "2.39",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 602108,
-          "title": "AH Excellent Mini gehaktschnitzel",
-          "brand": "AH Excellent",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "2.49",
-          "price_now": "1.49",
           "expires": "2026-12-27"
         },
         {
@@ -379,18 +439,6 @@
           "category": "Vlees",
           "discount_pct": 40.0,
           "stock": 2.0,
-          "price_was": "5.79",
-          "price_now": "3.47",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 582033,
-          "title": "AH Scharrel kip gyros",
-          "brand": "AH",
-          "size": "400 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
           "price_was": "5.79",
           "price_now": "3.47",
           "expires": "2026-12-27"
@@ -480,18 +528,6 @@
           "expires": "2026-12-27"
         },
         {
-          "product_id": 211749,
-          "title": "AH Biologisch Kippenvleugels",
-          "brand": "AH Biologisch",
-          "size": "ca. 490 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.60",
-          "price_now": "2.16",
-          "expires": "2026-12-27"
-        },
-        {
           "product_id": 510345,
           "title": "AH Excellent Mini zalmspies",
           "brand": "AH Excellent",
@@ -566,6 +602,102 @@
       ],
       "meat70": [
         {
+          "product_id": 510278,
+          "title": "AH Excellent Mini pangasiusreepjes",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 8.0,
+          "price_was": "2.99",
+          "price_now": "0.90",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 565730,
+          "title": "AH Excellent Scharrel kipgourmetschotel",
+          "brand": "AH Excellent",
+          "size": "450 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 7.0,
+          "price_was": "7.49",
+          "price_now": "2.25",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 436751,
+          "title": "AH Biologisch Runderbraadworst",
+          "brand": "AH Biologisch",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 7.0,
+          "price_was": "4.99",
+          "price_now": "1.50",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 598621,
+          "title": "AH Filetlapjes à la minute gemarineerd",
+          "brand": "AH",
+          "size": "ca. 350 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 206907,
+          "title": "AH Excellent Gourmschotel populair",
+          "brand": "AH Excellent",
+          "size": "750 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "8.99",
+          "price_now": "2.70",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 210608,
+          "title": "AH Shoarma",
+          "brand": "AH",
+          "size": "850 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 59703,
+          "title": "AH Excellent Vis gourmetschotel",
+          "brand": "AH Excellent",
+          "size": "ca. 320 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 602108,
+          "title": "AH Excellent Mini gehaktschnitzel",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "2.49",
+          "price_now": "0.75",
+          "expires": "2026-12-27"
+        },
+        {
           "product_id": 477571,
           "title": "AH Scharrel gebraden kipfilet caesar",
           "brand": "AH",
@@ -578,6 +710,18 @@
           "expires": "2026-12-27"
         },
         {
+          "product_id": 582033,
+          "title": "AH Scharrel kip gyros",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.79",
+          "price_now": "1.74",
+          "expires": "2026-12-27"
+        },
+        {
           "product_id": 620853,
           "title": "AH Kipreepjes Italiaans",
           "brand": "AH",
@@ -587,6 +731,18 @@
           "stock": 1.0,
           "price_was": "3.49",
           "price_now": "1.05",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 211749,
+          "title": "AH Biologisch Kippenvleugels",
+          "brand": "AH Biologisch",
+          "size": "ca. 490 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.60",
+          "price_now": "1.08",
           "expires": "2026-12-27"
         }
       ],
@@ -754,6 +910,18 @@
       "total_items": 194,
       "meat_items": [
         {
+          "product_id": 589120,
+          "title": "AH Kipgehakt naturel",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 2.0,
+          "price_was": "6.49",
+          "price_now": "3.89",
+          "expires": "2026-12-27"
+        },
+        {
           "product_id": 436758,
           "title": "AH Biologisch Duitse biefstuk",
           "brand": "AH Biologisch",
@@ -775,18 +943,6 @@
           "stock": 1.0,
           "price_was": "3.79",
           "price_now": "2.27",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 589120,
-          "title": "AH Kipgehakt naturel",
-          "brand": "AH",
-          "size": "500 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "6.49",
-          "price_now": "4.87",
           "expires": "2026-12-27"
         },
         {
@@ -1061,8 +1217,44 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 114,
+      "total_items": 112,
       "meat_items": [
+        {
+          "product_id": 477571,
+          "title": "AH Scharrel gebraden kipfilet caesar",
+          "brand": "AH",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.79",
+          "price_now": "1.14",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 619337,
+          "title": "AH Scharrel sticky chicken Korean BBQ stijl",
+          "brand": "AH",
+          "size": "ca. 370 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.29",
+          "price_now": "0.84",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 620854,
+          "title": "AH Scharrel kipflakes BBQ",
+          "brand": "AH",
+          "size": "225 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-27"
+        },
         {
           "product_id": 169238,
           "title": "AH Runderhamburger 2st",
@@ -1088,18 +1280,6 @@
           "expires": "2026-12-27"
         },
         {
-          "product_id": 477571,
-          "title": "AH Scharrel gebraden kipfilet caesar",
-          "brand": "AH",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "3.79",
-          "price_now": "2.27",
-          "expires": "2026-12-27"
-        },
-        {
           "product_id": 446322,
           "title": "AH Excellent Mini cordon bleu",
           "brand": "AH Excellent",
@@ -1109,18 +1289,6 @@
           "stock": 1.0,
           "price_was": "3.29",
           "price_now": "1.97",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 619337,
-          "title": "AH Scharrel sticky chicken Korean BBQ stijl",
-          "brand": "AH",
-          "size": "ca. 370 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.29",
-          "price_now": "1.68",
           "expires": "2026-12-27"
         },
         {
@@ -1145,30 +1313,6 @@
           "stock": 1.0,
           "price_was": "6.29",
           "price_now": "3.77",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 620854,
-          "title": "AH Scharrel kipflakes BBQ",
-          "brand": "AH",
-          "size": "225 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 451171,
-          "title": "AH Kipfiletreepjes",
-          "brand": "AH",
-          "size": "320 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "5.49",
-          "price_now": "3.29",
           "expires": "2026-12-27"
         },
         {
@@ -1244,18 +1388,6 @@
           "expires": "2026-12-28"
         },
         {
-          "product_id": 454769,
-          "title": "AH Scharrel kipreepjes Italiaans gebraden",
-          "brand": "AH",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "3.99",
-          "price_now": "2.99",
-          "expires": "2026-12-28"
-        },
-        {
           "product_id": 477885,
           "title": "AH Scharrel kipflakes kebab",
           "brand": "AH",
@@ -1268,7 +1400,44 @@
           "expires": "2026-12-28"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 477571,
+          "title": "AH Scharrel gebraden kipfilet caesar",
+          "brand": "AH",
+          "size": "ca. 150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.79",
+          "price_now": "1.14",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 619337,
+          "title": "AH Scharrel sticky chicken Korean BBQ stijl",
+          "brand": "AH",
+          "size": "ca. 370 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.29",
+          "price_now": "0.84",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 620854,
+          "title": "AH Scharrel kipflakes BBQ",
+          "brand": "AH",
+          "size": "225 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-27"
+        }
+      ],
       "error": ""
     }
   ],
