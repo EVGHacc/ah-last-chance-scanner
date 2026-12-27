@@ -28,6 +28,9 @@ class BakeryWorkflowContractTests(unittest.TestCase):
         for line in run_lines:
             self.assertNotIn("${{ inputs.", line)
 
+    def test_worker_has_no_preview_urls(self):
+        self.assertIn('"preview_urls": false', self.config)
+
     def test_worker_dispatches_it_via_config(self):
         self.assertIn('"BAKERY_WORKFLOW_FILE": "bakkerij.yml"', self.config)
 
