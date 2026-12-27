@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-27T18:35:00+01:00",
-  "started_at": "2026-12-27T18:36:41.775946+01:00",
-  "completed_at": "2026-12-27T18:36:44.846742+01:00",
-  "delay_seconds": 101,
+  "scheduled_at": "2026-12-27T18:40:00+01:00",
+  "started_at": "2026-12-27T18:41:16.986922+01:00",
+  "completed_at": "2026-12-27T18:41:21.493547+01:00",
+  "delay_seconds": 76,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 186,
+      "total_items": 192,
       "meat_items": [
         {
           "product_id": 561195,
@@ -31,21 +31,9 @@
           "size": "200 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 3.0,
+          "stock": 2.0,
           "price_was": "3.99",
           "price_now": "1.20",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 619306,
-          "title": "AH Scharrel kipgehakt voordeel",
-          "brand": "AH",
-          "size": "1000 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "9.99",
-          "price_now": "3.00",
           "expires": "2026-12-27"
         },
         {
@@ -58,6 +46,18 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "1.20",
+          "expires": "2026-12-27"
+        },
+        {
+          "product_id": 619306,
+          "title": "AH Scharrel kipgehakt voordeel",
+          "brand": "AH",
+          "size": "1000 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "9.99",
+          "price_now": "3.00",
           "expires": "2026-12-27"
         },
         {
@@ -213,21 +213,9 @@
           "size": "200 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 3.0,
+          "stock": 2.0,
           "price_was": "3.99",
           "price_now": "1.20",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 619306,
-          "title": "AH Scharrel kipgehakt voordeel",
-          "brand": "AH",
-          "size": "1000 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "9.99",
-          "price_now": "3.00",
           "expires": "2026-12-27"
         },
         {
@@ -241,6 +229,18 @@
           "price_was": "3.99",
           "price_now": "1.20",
           "expires": "2026-12-27"
+        },
+        {
+          "product_id": 619306,
+          "title": "AH Scharrel kipgehakt voordeel",
+          "brand": "AH",
+          "size": "1000 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "9.99",
+          "price_now": "3.00",
+          "expires": "2026-12-27"
         }
       ],
       "error": ""
@@ -249,7 +249,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 219,
+      "total_items": 217,
       "meat_items": [
         {
           "product_id": 510278,
@@ -465,18 +465,6 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "4.19",
-          "expires": "2026-12-27"
-        },
-        {
-          "product_id": 3975,
-          "title": "AH Greenfields Kogelbiefstuk",
-          "brand": "AH Greenfields",
-          "size": "per stuk",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "7.49",
-          "price_now": "4.49",
           "expires": "2026-12-27"
         },
         {
@@ -907,7 +895,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 191,
+      "total_items": 190,
       "meat_items": [
         {
           "product_id": 589120,
