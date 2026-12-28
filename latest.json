@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-28T17:30:00+01:00",
-  "started_at": "2026-12-28T17:31:33.440741+01:00",
-  "completed_at": "2026-12-28T17:31:36.899617+01:00",
-  "delay_seconds": 93,
+  "scheduled_at": "2026-12-28T17:35:00+01:00",
+  "started_at": "2026-12-28T17:36:51.823963+01:00",
+  "completed_at": "2026-12-28T17:36:55.345978+01:00",
+  "delay_seconds": 111,
   "late": false,
   "status": "OK",
   "stores": [
@@ -284,7 +284,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 291,
+      "total_items": 289,
       "meat_items": [
         {
           "product_id": 531864,
@@ -599,18 +599,6 @@
           "expires": "2026-12-28"
         },
         {
-          "product_id": 556791,
-          "title": "AH Scharrel kip provencaalse",
-          "brand": "AH",
-          "size": "ca. 1400 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "12.99",
-          "price_now": "7.79",
-          "expires": "2026-12-28"
-        },
-        {
           "product_id": 212143,
           "title": "AH Runderreepjes naturel",
           "brand": "AH",
@@ -668,6 +656,18 @@
           "stock": 2.0,
           "price_was": "3.79",
           "price_now": "2.27",
+          "expires": "2026-12-29"
+        },
+        {
+          "product_id": 556791,
+          "title": "AH Scharrel kip provencaalse",
+          "brand": "AH",
+          "size": "ca. 1400 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 2.0,
+          "price_was": "12.99",
+          "price_now": "7.79",
           "expires": "2026-12-29"
         },
         {
@@ -1017,18 +1017,6 @@
           "price_was": "4.15",
           "price_now": "3.11",
           "expires": "2027-01-02"
-        },
-        {
-          "product_id": 590093,
-          "title": "AH Surimi krab salade",
-          "brand": "AH",
-          "size": "175 g",
-          "category": "Vis",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "2.79",
-          "price_now": "2.09",
-          "expires": "2027-01-04"
         }
       ],
       "meat70": [
@@ -1051,7 +1039,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 158,
+      "total_items": 156,
       "meat_items": [
         {
           "product_id": 533084,
@@ -1683,7 +1671,7 @@
           "size": "300 g",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 7.0,
+          "stock": 6.0,
           "price_was": "4.99",
           "price_now": "3.14",
           "expires": "2026-12-29"
@@ -1853,7 +1841,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 113,
+      "total_items": 112,
       "meat_items": [
         {
           "product_id": 556724,
@@ -2012,6 +2000,18 @@
           "expires": "2026-12-28"
         },
         {
+          "product_id": 477885,
+          "title": "AH Scharrel kipflakes kebab",
+          "brand": "AH",
+          "size": "225 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "2.39",
+          "expires": "2026-12-28"
+        },
+        {
           "product_id": 483912,
           "title": "AH Greenfields Beefburger bacon 2 stuks",
           "brand": "AH Greenfields",
@@ -2034,30 +2034,6 @@
           "price_was": "4.25",
           "price_now": "2.55",
           "expires": "2026-12-28"
-        },
-        {
-          "product_id": 477885,
-          "title": "AH Scharrel kipflakes kebab",
-          "brand": "AH",
-          "size": "225 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "2.99",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 477571,
-          "title": "AH Scharrel gebraden kipfilet caesar",
-          "brand": "AH",
-          "size": "ca. 150 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "3.79",
-          "price_now": "2.84",
-          "expires": "2026-12-31"
         },
         {
           "product_id": 213759,
