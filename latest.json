@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-28T19:50:00+01:00",
-  "started_at": "2026-12-28T19:51:34.605900+01:00",
-  "completed_at": "2026-12-28T19:51:38.312301+01:00",
-  "delay_seconds": 94,
+  "scheduled_at": "2026-12-28T19:55:00+01:00",
+  "started_at": "2026-12-28T19:56:22.745387+01:00",
+  "completed_at": "2026-12-28T19:56:27.609880+01:00",
+  "delay_seconds": 82,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 189,
+      "total_items": 190,
       "meat_items": [
         {
           "product_id": 533084,
@@ -417,7 +417,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 310,
+      "total_items": 301,
       "meat_items": [
         {
           "product_id": 565730,
@@ -432,18 +432,6 @@
           "expires": "2026-12-28"
         },
         {
-          "product_id": 589124,
-          "title": "AH Scharrel kipdijfiletblokjes",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 7.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-28"
-        },
-        {
           "product_id": 169238,
           "title": "AH Runderhamburger 2st",
           "brand": "AH",
@@ -453,6 +441,18 @@
           "stock": 7.0,
           "price_was": "3.45",
           "price_now": "1.04",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 589124,
+          "title": "AH Scharrel kipdijfiletblokjes",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
           "expires": "2026-12-28"
         },
         {
@@ -528,18 +528,6 @@
           "expires": "2026-12-28"
         },
         {
-          "product_id": 620796,
-          "title": "AH Ovenschotel kipfilet champignon room",
-          "brand": "AH",
-          "size": "430 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "6.99",
-          "price_now": "2.10",
-          "expires": "2026-12-28"
-        },
-        {
           "product_id": 628369,
           "title": "AH Excellent Winters kalkoengebraad",
           "brand": "AH Excellent",
@@ -564,18 +552,6 @@
           "expires": "2026-12-28"
         },
         {
-          "product_id": 103377,
-          "title": "AH Runder hamburger 4 stuks",
-          "brand": "AH",
-          "size": "400 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "4.69",
-          "price_now": "1.41",
-          "expires": "2026-12-28"
-        },
-        {
           "product_id": 533080,
           "title": "AH Scharrel kipfilet blokjes",
           "brand": "AH",
@@ -588,18 +564,6 @@
           "expires": "2026-12-28"
         },
         {
-          "product_id": 206907,
-          "title": "AH Excellent Gourmschotel populair",
-          "brand": "AH Excellent",
-          "size": "750 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "8.99",
-          "price_now": "2.70",
-          "expires": "2026-12-28"
-        },
-        {
           "product_id": 533085,
           "title": "AH Scharrel kipburger 2 stuks",
           "brand": "AH",
@@ -609,18 +573,6 @@
           "stock": 2.0,
           "price_was": "2.99",
           "price_now": "0.90",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 409252,
-          "title": "AH Excellent Mini zalmblokjes",
-          "brand": "AH Excellent",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "5.19",
-          "price_now": "1.56",
           "expires": "2026-12-28"
         },
         {
@@ -648,15 +600,27 @@
           "expires": "2026-12-28"
         },
         {
-          "product_id": 620808,
-          "title": "AH Ovenschotel kipfilet tomaat mozzarella",
+          "product_id": 620796,
+          "title": "AH Ovenschotel kipfilet champignon room",
           "brand": "AH",
-          "size": "470 g",
+          "size": "430 g",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "2.10",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 103377,
+          "title": "AH Runder hamburger 4 stuks",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.69",
+          "price_now": "1.41",
           "expires": "2026-12-28"
         },
         {
@@ -684,15 +648,15 @@
           "expires": "2026-12-28"
         },
         {
-          "product_id": 531853,
-          "title": "AH Kipgehakt gekruid",
-          "brand": "AH",
-          "size": "300 g",
+          "product_id": 206907,
+          "title": "AH Excellent Gourmschotel populair",
+          "brand": "AH Excellent",
+          "size": "750 g",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 1.0,
-          "price_was": "3.95",
-          "price_now": "1.19",
+          "price_was": "8.99",
+          "price_now": "2.70",
           "expires": "2026-12-28"
         },
         {
@@ -705,18 +669,6 @@
           "stock": 1.0,
           "price_was": "4.99",
           "price_now": "1.50",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 212143,
-          "title": "AH Runderreepjes naturel",
-          "brand": "AH",
-          "size": "350 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "8.75",
-          "price_now": "2.63",
           "expires": "2026-12-28"
         },
         {
@@ -936,18 +888,6 @@
           "expires": "2027-01-07"
         },
         {
-          "product_id": 415351,
-          "title": "AH Roerbak garnalen knoflook en rode peper",
-          "brand": "AH",
-          "size": "200g",
-          "category": "Vis",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "5.49",
-          "price_now": "1.65",
-          "expires": "2026-12-28"
-        },
-        {
           "product_id": 415950,
           "title": "AH Zalm op huid",
           "brand": "AH",
@@ -969,19 +909,7 @@
           "stock": 1.0,
           "price_was": "6.13",
           "price_now": "1.84",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 217240,
-          "title": "AH Tonijnsteak wit",
-          "brand": "AH",
-          "size": "ca. 130 g",
-          "category": "Vis",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "4.33",
-          "price_now": "1.30",
-          "expires": "2026-12-28"
+          "expires": "2026-12-29"
         },
         {
           "product_id": 628334,
@@ -1082,18 +1010,6 @@
           "expires": "2026-12-28"
         },
         {
-          "product_id": 589124,
-          "title": "AH Scharrel kipdijfiletblokjes",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 7.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2026-12-28"
-        },
-        {
           "product_id": 169238,
           "title": "AH Runderhamburger 2st",
           "brand": "AH",
@@ -1103,6 +1019,18 @@
           "stock": 7.0,
           "price_was": "3.45",
           "price_now": "1.04",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 589124,
+          "title": "AH Scharrel kipdijfiletblokjes",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
           "expires": "2026-12-28"
         },
         {
@@ -1178,18 +1106,6 @@
           "expires": "2026-12-28"
         },
         {
-          "product_id": 620796,
-          "title": "AH Ovenschotel kipfilet champignon room",
-          "brand": "AH",
-          "size": "430 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "6.99",
-          "price_now": "2.10",
-          "expires": "2026-12-28"
-        },
-        {
           "product_id": 628369,
           "title": "AH Excellent Winters kalkoengebraad",
           "brand": "AH Excellent",
@@ -1214,18 +1130,6 @@
           "expires": "2026-12-28"
         },
         {
-          "product_id": 103377,
-          "title": "AH Runder hamburger 4 stuks",
-          "brand": "AH",
-          "size": "400 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "4.69",
-          "price_now": "1.41",
-          "expires": "2026-12-28"
-        },
-        {
           "product_id": 533080,
           "title": "AH Scharrel kipfilet blokjes",
           "brand": "AH",
@@ -1238,18 +1142,6 @@
           "expires": "2026-12-28"
         },
         {
-          "product_id": 206907,
-          "title": "AH Excellent Gourmschotel populair",
-          "brand": "AH Excellent",
-          "size": "750 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "8.99",
-          "price_now": "2.70",
-          "expires": "2026-12-28"
-        },
-        {
           "product_id": 533085,
           "title": "AH Scharrel kipburger 2 stuks",
           "brand": "AH",
@@ -1259,18 +1151,6 @@
           "stock": 2.0,
           "price_was": "2.99",
           "price_now": "0.90",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 409252,
-          "title": "AH Excellent Mini zalmblokjes",
-          "brand": "AH Excellent",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "5.19",
-          "price_now": "1.56",
           "expires": "2026-12-28"
         },
         {
@@ -1298,15 +1178,27 @@
           "expires": "2026-12-28"
         },
         {
-          "product_id": 620808,
-          "title": "AH Ovenschotel kipfilet tomaat mozzarella",
+          "product_id": 620796,
+          "title": "AH Ovenschotel kipfilet champignon room",
           "brand": "AH",
-          "size": "470 g",
+          "size": "430 g",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "2.10",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 103377,
+          "title": "AH Runder hamburger 4 stuks",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.69",
+          "price_now": "1.41",
           "expires": "2026-12-28"
         },
         {
@@ -1334,15 +1226,15 @@
           "expires": "2026-12-28"
         },
         {
-          "product_id": 531853,
-          "title": "AH Kipgehakt gekruid",
-          "brand": "AH",
-          "size": "300 g",
+          "product_id": 206907,
+          "title": "AH Excellent Gourmschotel populair",
+          "brand": "AH Excellent",
+          "size": "750 g",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 1.0,
-          "price_was": "3.95",
-          "price_now": "1.19",
+          "price_was": "8.99",
+          "price_now": "2.70",
           "expires": "2026-12-28"
         },
         {
@@ -1355,30 +1247,6 @@
           "stock": 1.0,
           "price_was": "4.99",
           "price_now": "1.50",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 212143,
-          "title": "AH Runderreepjes naturel",
-          "brand": "AH",
-          "size": "350 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "8.75",
-          "price_now": "2.63",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 415351,
-          "title": "AH Roerbak garnalen knoflook en rode peper",
-          "brand": "AH",
-          "size": "200g",
-          "category": "Vis",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "5.49",
-          "price_now": "1.65",
           "expires": "2026-12-28"
         },
         {
@@ -1403,19 +1271,7 @@
           "stock": 1.0,
           "price_was": "6.13",
           "price_now": "1.84",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 217240,
-          "title": "AH Tonijnsteak wit",
-          "brand": "AH",
-          "size": "ca. 130 g",
-          "category": "Vis",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "4.33",
-          "price_now": "1.30",
-          "expires": "2026-12-28"
+          "expires": "2026-12-29"
         }
       ],
       "error": ""
@@ -1975,7 +1831,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 208,
+      "total_items": 206,
       "meat_items": [
         {
           "product_id": 165535,
@@ -2394,7 +2250,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 137,
+      "total_items": 138,
       "meat_items": [
         {
           "product_id": 165535,
@@ -2611,6 +2467,18 @@
           "price_was": "6.13",
           "price_now": "1.84",
           "expires": "2026-12-28"
+        },
+        {
+          "product_id": 587655,
+          "title": "AH Roodbaarsfilet op huid",
+          "brand": "AH",
+          "size": "ca. 190 g",
+          "category": "Vis",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "5.53",
+          "price_now": "4.15",
+          "expires": "2026-12-29"
         },
         {
           "product_id": 505657,
