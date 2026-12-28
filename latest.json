@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-28T20:00:00+01:00",
-  "started_at": "2026-12-28T20:01:39.919020+01:00",
-  "completed_at": "2026-12-28T20:01:44.142537+01:00",
-  "delay_seconds": 99,
+  "scheduled_at": "2026-12-28T20:05:00+01:00",
+  "started_at": "2026-12-28T20:06:17.833541+01:00",
+  "completed_at": "2026-12-28T20:06:22.808804+01:00",
+  "delay_seconds": 77,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 193,
+      "total_items": 200,
       "meat_items": [
         {
           "product_id": 533084,
@@ -34,6 +34,18 @@
           "stock": 3.0,
           "price_was": "8.75",
           "price_now": "2.63",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 619332,
+          "title": "AH Scharrel kipblokjes",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.49",
+          "price_now": "1.05",
           "expires": "2026-12-28"
         },
         {
@@ -97,6 +109,66 @@
           "expires": "2026-12-28"
         },
         {
+          "product_id": 533080,
+          "title": "AH Scharrel kipfilet blokjes",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 4.0,
+          "price_was": "4.99",
+          "price_now": "2.51",
+          "expires": "2026-12-29"
+        },
+        {
+          "product_id": 619331,
+          "title": "AH Scharrel kipblokjes",
+          "brand": "AH",
+          "size": "600 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "6.79",
+          "price_now": "5.09",
+          "expires": "2026-12-29"
+        },
+        {
+          "product_id": 619346,
+          "title": "AH Kipchorizo worstjes",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
+          "expires": "2026-12-29"
+        },
+        {
+          "product_id": 619336,
+          "title": "AH Scharrel sticky chicken sweet en spicy",
+          "brand": "AH",
+          "size": "ca. 370 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.29",
+          "price_now": "2.47",
+          "expires": "2026-12-29"
+        },
+        {
+          "product_id": 57741,
+          "title": "AH Biologisch Kipfilet 2 stuks",
+          "brand": "AH Biologisch",
+          "size": "ca. 320 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "9.69",
+          "price_now": "7.27",
+          "expires": "2026-12-29"
+        },
+        {
           "product_id": 477571,
           "title": "AH Scharrel gebraden kipfilet caesar",
           "brand": "AH",
@@ -106,6 +178,18 @@
           "stock": 1.0,
           "price_was": "3.79",
           "price_now": "2.84",
+          "expires": "2026-12-29"
+        },
+        {
+          "product_id": 531828,
+          "title": "AH Scharrel kipfilet stukjes roerbak",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "8.49",
+          "price_now": "6.37",
           "expires": "2026-12-29"
         },
         {
@@ -267,6 +351,18 @@
           "expires": "2026-12-28"
         },
         {
+          "product_id": 619332,
+          "title": "AH Scharrel kipblokjes",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.49",
+          "price_now": "1.05",
+          "expires": "2026-12-28"
+        },
+        {
           "product_id": 598621,
           "title": "AH Filetlapjes à la minute gemarineerd",
           "brand": "AH",
@@ -417,7 +513,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 301,
+      "total_items": 297,
       "meat_items": [
         {
           "product_id": 565730,
@@ -477,18 +573,6 @@
           "stock": 3.0,
           "price_was": "2.99",
           "price_now": "0.90",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 531887,
-          "title": "AH Kalkoenfilet schnitzel",
-          "brand": "AH",
-          "size": "ca. 240 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "4.99",
-          "price_now": "1.50",
           "expires": "2026-12-28"
         },
         {
@@ -609,18 +693,6 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "2.10",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 103377,
-          "title": "AH Runder hamburger 4 stuks",
-          "brand": "AH",
-          "size": "400 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "4.69",
-          "price_now": "1.41",
           "expires": "2026-12-28"
         },
         {
@@ -1058,18 +1130,6 @@
           "expires": "2026-12-28"
         },
         {
-          "product_id": 531887,
-          "title": "AH Kalkoenfilet schnitzel",
-          "brand": "AH",
-          "size": "ca. 240 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "4.99",
-          "price_now": "1.50",
-          "expires": "2026-12-28"
-        },
-        {
           "product_id": 531864,
           "title": "AH Scharrel kipfilet plakjes gerookt",
           "brand": "AH",
@@ -1190,18 +1250,6 @@
           "expires": "2026-12-28"
         },
         {
-          "product_id": 103377,
-          "title": "AH Runder hamburger 4 stuks",
-          "brand": "AH",
-          "size": "400 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "4.69",
-          "price_now": "1.41",
-          "expires": "2026-12-28"
-        },
-        {
           "product_id": 187588,
           "title": "AH Runderbraadworst",
           "brand": "AH",
@@ -1280,7 +1328,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 190,
+      "total_items": 189,
       "meat_items": [
         {
           "product_id": 533084,
@@ -2250,7 +2298,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 140,
+      "total_items": 145,
       "meat_items": [
         {
           "product_id": 165535,
@@ -2421,6 +2469,18 @@
           "expires": "2026-12-28"
         },
         {
+          "product_id": 409252,
+          "title": "AH Excellent Mini zalmblokjes",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "5.19",
+          "price_now": "3.89",
+          "expires": "2026-12-29"
+        },
+        {
           "product_id": 415351,
           "title": "AH Roerbak garnalen knoflook en rode peper",
           "brand": "AH",
@@ -2469,6 +2529,30 @@
           "expires": "2026-12-28"
         },
         {
+          "product_id": 226967,
+          "title": "AH Verse mosselen XL",
+          "brand": "AH",
+          "size": "2 kg",
+          "category": "Vis",
+          "discount_pct": 40.0,
+          "stock": 2.0,
+          "price_was": "15.99",
+          "price_now": "9.59",
+          "expires": "2026-12-29"
+        },
+        {
+          "product_id": 587666,
+          "title": "AH Krokante zalmburger",
+          "brand": "AH",
+          "size": "180 g",
+          "category": "Vis",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "4.49",
+          "price_now": "2.69",
+          "expires": "2026-12-29"
+        },
+        {
           "product_id": 96466,
           "title": "AH Zalmhaasje",
           "brand": "AH",
@@ -2493,6 +2577,30 @@
           "expires": "2026-12-29"
         },
         {
+          "product_id": 587664,
+          "title": "AH Zalmburger naturel",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vis",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.49",
+          "price_now": "3.37",
+          "expires": "2026-12-29"
+        },
+        {
+          "product_id": 600553,
+          "title": "AH Krokante visfilet Thaise stijl",
+          "brand": "AH",
+          "size": "ca. 240 g",
+          "category": "Vis",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.29",
+          "price_now": "2.47",
+          "expires": "2026-12-29"
+        },
+        {
           "product_id": 51335,
           "title": "AH Zalmfilet",
           "brand": "AH",
@@ -2502,6 +2610,18 @@
           "stock": 1.0,
           "price_was": "9.99",
           "price_now": "7.49",
+          "expires": "2026-12-29"
+        },
+        {
+          "product_id": 558178,
+          "title": "AH Kabeljauwhaasje",
+          "brand": "AH",
+          "size": "ca. 130 g",
+          "category": "Vis",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "5.29",
+          "price_now": "3.97",
           "expires": "2026-12-29"
         },
         {
