@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-28T19:45:00+01:00",
-  "started_at": "2026-12-28T19:46:26.304651+01:00",
-  "completed_at": "2026-12-28T19:46:30.191446+01:00",
-  "delay_seconds": 86,
+  "scheduled_at": "2026-12-28T19:50:00+01:00",
+  "started_at": "2026-12-28T19:51:34.605900+01:00",
+  "completed_at": "2026-12-28T19:51:38.312301+01:00",
+  "delay_seconds": 94,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 153,
+      "total_items": 189,
       "meat_items": [
         {
           "product_id": 533084,
@@ -417,7 +417,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 311,
+      "total_items": 310,
       "meat_items": [
         {
           "product_id": 565730,
@@ -1685,7 +1685,7 @@
           "size": "225 g",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 3.0,
+          "stock": 2.0,
           "price_was": "3.99",
           "price_now": "2.99",
           "expires": "2026-12-31"
@@ -1975,7 +1975,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 164,
+      "total_items": 208,
       "meat_items": [
         {
           "product_id": 165535,
@@ -2218,6 +2218,18 @@
           "expires": "2026-12-29"
         },
         {
+          "product_id": 628488,
+          "title": "AH Desem focaccia flammkuchen-stijl",
+          "brand": "AH",
+          "size": "per stuk",
+          "category": "Bakkerij",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "1.49",
+          "price_now": "0.45",
+          "expires": "2026-12-28"
+        },
+        {
           "product_id": 565961,
           "title": "Leev Lowcarb protein crackers meerzaden",
           "brand": "Leev",
@@ -2352,6 +2364,18 @@
           "expires": "2026-12-28"
         },
         {
+          "product_id": 628488,
+          "title": "AH Desem focaccia flammkuchen-stijl",
+          "brand": "AH",
+          "size": "per stuk",
+          "category": "Bakkerij",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "1.49",
+          "price_now": "0.45",
+          "expires": "2026-12-28"
+        },
+        {
           "product_id": 565961,
           "title": "Leev Lowcarb protein crackers meerzaden",
           "brand": "Leev",
@@ -2370,7 +2394,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 100,
+      "total_items": 137,
       "meat_items": [
         {
           "product_id": 165535,
