@@ -1,7 +1,7 @@
 {
-  "scheduled_at": "2026-12-28T18:10:00+01:00",
-  "started_at": "2026-12-28T18:11:18.774008+01:00",
-  "completed_at": "2026-12-28T18:11:21.537710+01:00",
+  "scheduled_at": "2026-12-28T18:15:00+01:00",
+  "started_at": "2026-12-28T18:16:18.914932+01:00",
+  "completed_at": "2026-12-28T18:16:22.769041+01:00",
   "delay_seconds": 78,
   "late": false,
   "status": "OK",
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 117,
+      "total_items": 115,
       "meat_items": [
         {
           "product_id": 533084,
@@ -284,7 +284,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 282,
+      "total_items": 279,
       "meat_items": [
         {
           "product_id": 589124,
@@ -329,21 +329,9 @@
           "size": "ca. 250 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 5.0,
+          "stock": 4.0,
           "price_was": "3.55",
           "price_now": "1.07",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 409252,
-          "title": "AH Excellent Mini zalmblokjes",
-          "brand": "AH Excellent",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 4.0,
-          "price_was": "5.19",
-          "price_now": "1.56",
           "expires": "2026-12-28"
         },
         {
@@ -368,6 +356,18 @@
           "stock": 3.0,
           "price_was": "3.69",
           "price_now": "1.11",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 409252,
+          "title": "AH Excellent Mini zalmblokjes",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "5.19",
+          "price_now": "1.56",
           "expires": "2026-12-28"
         },
         {
@@ -911,18 +911,6 @@
           "expires": "2026-12-29"
         },
         {
-          "product_id": 620827,
-          "title": "AH Zalmnuggets",
-          "brand": "AH",
-          "size": "ca. 180 g",
-          "category": "Vis",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "4.49",
-          "price_now": "2.69",
-          "expires": "2026-12-29"
-        },
-        {
           "product_id": 484538,
           "title": "AH Zalmfilet op huid",
           "brand": "AH",
@@ -1027,21 +1015,9 @@
           "size": "ca. 250 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 5.0,
+          "stock": 4.0,
           "price_was": "3.55",
           "price_now": "1.07",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 409252,
-          "title": "AH Excellent Mini zalmblokjes",
-          "brand": "AH Excellent",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 4.0,
-          "price_was": "5.19",
-          "price_now": "1.56",
           "expires": "2026-12-28"
         },
         {
@@ -1067,6 +1043,18 @@
           "price_was": "3.69",
           "price_now": "1.11",
           "expires": "2026-12-28"
+        },
+        {
+          "product_id": 409252,
+          "title": "AH Excellent Mini zalmblokjes",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "5.19",
+          "price_now": "1.56",
+          "expires": "2026-12-28"
         }
       ],
       "error": ""
@@ -1075,8 +1063,80 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 149,
+      "total_items": 146,
       "meat_items": [
+        {
+          "product_id": 551138,
+          "title": "AH Biologisch Ultimate beefburger",
+          "brand": "AH Biologisch",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.49",
+          "price_now": "1.05",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 612920,
+          "title": "Wahid Adana kebab",
+          "brand": "Wahid",
+          "size": "240 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.69",
+          "price_now": "1.71",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 612613,
+          "title": "AH Scharrel kipburger 6 stuks",
+          "brand": "AH",
+          "size": "600 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "7.49",
+          "price_now": "2.25",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 620799,
+          "title": "AH Ovenschotel gehaktballetjes satesaus",
+          "brand": "AH",
+          "size": "375 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 619315,
+          "title": "AH Schnitzel 6 stuks",
+          "brand": "AH",
+          "size": "900 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "9.99",
+          "price_now": "3.00",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 385506,
+          "title": "AH Biologisch Gerookte kipfilet",
+          "brand": "AH Biologisch",
+          "size": "ca. 125 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.72",
+          "price_now": "1.42",
+          "expires": "2026-12-28"
+        },
         {
           "product_id": 531848,
           "title": "AH Scharrel kipdijfilet",
@@ -1099,18 +1159,6 @@
           "stock": 3.0,
           "price_was": "5.79",
           "price_now": "3.47",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 551138,
-          "title": "AH Biologisch Ultimate beefburger",
-          "brand": "AH Biologisch",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "3.49",
-          "price_now": "2.09",
           "expires": "2026-12-28"
         },
         {
@@ -1150,30 +1198,6 @@
           "expires": "2026-12-28"
         },
         {
-          "product_id": 612920,
-          "title": "Wahid Adana kebab",
-          "brand": "Wahid",
-          "size": "240 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "5.69",
-          "price_now": "3.41",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 612613,
-          "title": "AH Scharrel kipburger 6 stuks",
-          "brand": "AH",
-          "size": "600 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "7.49",
-          "price_now": "4.49",
-          "expires": "2026-12-28"
-        },
-        {
           "product_id": 619346,
           "title": "AH Kipchorizo worstjes",
           "brand": "AH",
@@ -1183,30 +1207,6 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.39",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 620799,
-          "title": "AH Ovenschotel gehaktballetjes satesaus",
-          "brand": "AH",
-          "size": "375 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "4.19",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 619315,
-          "title": "AH Schnitzel 6 stuks",
-          "brand": "AH",
-          "size": "900 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "9.99",
-          "price_now": "5.99",
           "expires": "2026-12-28"
         },
         {
@@ -1231,18 +1231,6 @@
           "stock": 1.0,
           "price_was": "2.99",
           "price_now": "1.79",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 533526,
-          "title": "Omar Angus beef burger",
-          "brand": "Omar",
-          "size": "250 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "5.49",
-          "price_now": "3.29",
           "expires": "2026-12-28"
         },
         {
@@ -1303,18 +1291,6 @@
           "stock": 1.0,
           "price_was": "5.49",
           "price_now": "3.29",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 385506,
-          "title": "AH Biologisch Gerookte kipfilet",
-          "brand": "AH Biologisch",
-          "size": "ca. 125 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "4.72",
-          "price_now": "2.83",
           "expires": "2026-12-28"
         },
         {
@@ -1452,6 +1428,78 @@
       ],
       "meat70": [
         {
+          "product_id": 551138,
+          "title": "AH Biologisch Ultimate beefburger",
+          "brand": "AH Biologisch",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.49",
+          "price_now": "1.05",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 612920,
+          "title": "Wahid Adana kebab",
+          "brand": "Wahid",
+          "size": "240 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.69",
+          "price_now": "1.71",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 612613,
+          "title": "AH Scharrel kipburger 6 stuks",
+          "brand": "AH",
+          "size": "600 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "7.49",
+          "price_now": "2.25",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 620799,
+          "title": "AH Ovenschotel gehaktballetjes satesaus",
+          "brand": "AH",
+          "size": "375 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 619315,
+          "title": "AH Schnitzel 6 stuks",
+          "brand": "AH",
+          "size": "900 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "9.99",
+          "price_now": "3.00",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 385506,
+          "title": "AH Biologisch Gerookte kipfilet",
+          "brand": "AH Biologisch",
+          "size": "ca. 125 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.72",
+          "price_now": "1.42",
+          "expires": "2026-12-28"
+        },
+        {
           "product_id": 553582,
           "title": "AH Mini naanbrood naturel",
           "brand": "AH",
@@ -1470,7 +1518,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 175,
+      "total_items": 174,
       "meat_items": [
         {
           "product_id": 597949,
@@ -1590,18 +1638,6 @@
           "stock": 1.0,
           "price_was": "3.69",
           "price_now": "2.21",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 533085,
-          "title": "AH Scharrel kipburger 2 stuks",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "2.99",
-          "price_now": "1.79",
           "expires": "2026-12-28"
         },
         {
@@ -1817,7 +1853,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 110,
+      "total_items": 109,
       "meat_items": [
         {
           "product_id": 556724,
@@ -2018,7 +2054,7 @@
           "size": "ca. 225 g",
           "category": "Vis",
           "discount_pct": 70.0,
-          "stock": 3.0,
+          "stock": 2.0,
           "price_was": "6.13",
           "price_now": "1.84",
           "expires": "2026-12-28"
@@ -2092,7 +2128,7 @@
           "size": "ca. 225 g",
           "category": "Vis",
           "discount_pct": 70.0,
-          "stock": 3.0,
+          "stock": 2.0,
           "price_was": "6.13",
           "price_now": "1.84",
           "expires": "2026-12-28"
