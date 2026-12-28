@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-28T18:00:00+01:00",
-  "started_at": "2026-12-28T18:01:21.779813+01:00",
-  "completed_at": "2026-12-28T18:01:26.447273+01:00",
-  "delay_seconds": 81,
+  "scheduled_at": "2026-12-28T18:05:00+01:00",
+  "started_at": "2026-12-28T18:06:14.800791+01:00",
+  "completed_at": "2026-12-28T18:06:18.160431+01:00",
+  "delay_seconds": 74,
   "late": false,
   "status": "OK",
   "stores": [
@@ -284,7 +284,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 285,
+      "total_items": 284,
       "meat_items": [
         {
           "product_id": 589124,
@@ -1087,20 +1087,8 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 151,
+      "total_items": 149,
       "meat_items": [
-        {
-          "product_id": 533084,
-          "title": "AH Scharrel kip shoarma",
-          "brand": "AH",
-          "size": "400 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 7.0,
-          "price_was": "5.79",
-          "price_now": "3.47",
-          "expires": "2026-12-28"
-        },
         {
           "product_id": 531848,
           "title": "AH Scharrel kipdijfilet",
@@ -1111,6 +1099,18 @@
           "stock": 4.0,
           "price_was": "8.85",
           "price_now": "5.31",
+          "expires": "2026-12-28"
+        },
+        {
+          "product_id": 533084,
+          "title": "AH Scharrel kip shoarma",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 3.0,
+          "price_was": "5.79",
+          "price_now": "3.47",
           "expires": "2026-12-28"
         },
         {
@@ -1135,18 +1135,6 @@
           "stock": 2.0,
           "price_was": "6.99",
           "price_now": "4.19",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 187594,
-          "title": "AH Greenfields Beefburger naturel 2 stuks",
-          "brand": "AH Greenfields",
-          "size": "2 stuks",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "4.99",
-          "price_now": "2.39",
           "expires": "2026-12-28"
         },
         {
@@ -1270,6 +1258,18 @@
           "expires": "2026-12-28"
         },
         {
+          "product_id": 187594,
+          "title": "AH Greenfields Beefburger naturel 2 stuks",
+          "brand": "AH Greenfields",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "4.99",
+          "price_now": "2.39",
+          "expires": "2026-12-28"
+        },
+        {
           "product_id": 531883,
           "title": "AH Scharrel kipkluifjes",
           "brand": "AH",
@@ -1315,18 +1315,6 @@
           "stock": 1.0,
           "price_was": "5.49",
           "price_now": "3.29",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 212143,
-          "title": "AH Runderreepjes naturel",
-          "brand": "AH",
-          "size": "350 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "8.75",
-          "price_now": "5.25",
           "expires": "2026-12-28"
         },
         {
@@ -1494,7 +1482,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 177,
+      "total_items": 176,
       "meat_items": [
         {
           "product_id": 597949,
