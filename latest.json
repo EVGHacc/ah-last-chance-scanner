@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-28T20:55:00+01:00",
-  "started_at": "2026-12-28T20:56:19.979691+01:00",
-  "completed_at": "2026-12-28T20:56:23.917022+01:00",
-  "delay_seconds": 79,
+  "scheduled_at": "2026-12-28T21:00:00+01:00",
+  "started_at": "2026-12-28T21:01:39.394351+01:00",
+  "completed_at": "2026-12-28T21:01:42.772695+01:00",
+  "delay_seconds": 99,
   "late": false,
   "status": "OK",
   "stores": [
@@ -2574,7 +2574,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 181,
+      "total_items": 183,
       "meat_items": [
         {
           "product_id": 165535,
@@ -2781,6 +2781,30 @@
           "expires": "2026-12-29"
         },
         {
+          "product_id": 3975,
+          "title": "AH Greenfields Kogelbiefstuk",
+          "brand": "AH Greenfields",
+          "size": "per stuk",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 7.0,
+          "price_was": "7.49",
+          "price_now": "5.62",
+          "expires": "2026-12-29"
+        },
+        {
+          "product_id": 169173,
+          "title": "AH Rundertartaar",
+          "brand": "AH",
+          "size": "4 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 5.0,
+          "price_was": "6.49",
+          "price_now": "4.87",
+          "expires": "2026-12-29"
+        },
+        {
           "product_id": 531883,
           "title": "AH Scharrel kipkluifjes",
           "brand": "AH",
@@ -2874,6 +2898,18 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "5.24",
+          "expires": "2026-12-29"
+        },
+        {
+          "product_id": 507416,
+          "title": "Streeckgenoten Shoarmareepjes",
+          "brand": "Streeckgenoten",
+          "size": "450 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "6.49",
+          "price_now": "4.87",
           "expires": "2026-12-29"
         },
         {
