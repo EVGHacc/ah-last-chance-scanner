@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-28T22:00:00+01:00",
-  "started_at": "2026-12-28T22:01:43.394716+01:00",
-  "completed_at": "2026-12-28T22:01:46.615336+01:00",
-  "delay_seconds": 103,
+  "scheduled_at": "2026-12-28T22:05:00+01:00",
+  "started_at": "2026-12-28T22:06:19.152509+01:00",
+  "completed_at": "2026-12-28T22:06:22.265726+01:00",
+  "delay_seconds": 79,
   "late": false,
   "status": "OK",
   "stores": [
@@ -789,7 +789,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 271,
+      "total_items": 266,
       "meat_items": [
         {
           "product_id": 565730,
@@ -798,21 +798,9 @@
           "size": "450 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 10.0,
+          "stock": 9.0,
           "price_was": "7.49",
           "price_now": "2.25",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 169238,
-          "title": "AH Runderhamburger 2st",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 6.0,
-          "price_was": "3.45",
-          "price_now": "1.04",
           "expires": "2026-12-28"
         },
         {
@@ -900,18 +888,6 @@
           "expires": "2026-12-28"
         },
         {
-          "product_id": 533080,
-          "title": "AH Scharrel kipfilet blokjes",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "4.99",
-          "price_now": "1.26",
-          "expires": "2026-12-28"
-        },
-        {
           "product_id": 533085,
           "title": "AH Scharrel kipburger 2 stuks",
           "brand": "AH",
@@ -921,18 +897,6 @@
           "stock": 2.0,
           "price_was": "2.99",
           "price_now": "0.90",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 589124,
-          "title": "AH Scharrel kipdijfiletblokjes",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
           "expires": "2026-12-28"
         },
         {
@@ -960,27 +924,15 @@
           "expires": "2026-12-28"
         },
         {
-          "product_id": 620796,
-          "title": "AH Ovenschotel kipfilet champignon room",
+          "product_id": 169238,
+          "title": "AH Runderhamburger 2st",
           "brand": "AH",
-          "size": "430 g",
+          "size": "200 g",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "2.10",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 187588,
-          "title": "AH Runderbraadworst",
-          "brand": "AH",
-          "size": "400 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "4.95",
-          "price_now": "1.49",
+          "price_was": "3.45",
+          "price_now": "1.04",
           "expires": "2026-12-28"
         },
         {
@@ -1018,6 +970,18 @@
           "price_was": "4.99",
           "price_now": "1.50",
           "expires": "2026-12-28"
+        },
+        {
+          "product_id": 620796,
+          "title": "AH Ovenschotel kipfilet champignon room",
+          "brand": "AH",
+          "size": "430 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-29"
         },
         {
           "product_id": 403015,
@@ -1352,21 +1316,9 @@
           "size": "450 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 10.0,
+          "stock": 9.0,
           "price_was": "7.49",
           "price_now": "2.25",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 169238,
-          "title": "AH Runderhamburger 2st",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 6.0,
-          "price_was": "3.45",
-          "price_now": "1.04",
           "expires": "2026-12-28"
         },
         {
@@ -1454,18 +1406,6 @@
           "expires": "2026-12-28"
         },
         {
-          "product_id": 533080,
-          "title": "AH Scharrel kipfilet blokjes",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "4.99",
-          "price_now": "1.26",
-          "expires": "2026-12-28"
-        },
-        {
           "product_id": 533085,
           "title": "AH Scharrel kipburger 2 stuks",
           "brand": "AH",
@@ -1475,18 +1415,6 @@
           "stock": 2.0,
           "price_was": "2.99",
           "price_now": "0.90",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 589124,
-          "title": "AH Scharrel kipdijfiletblokjes",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
           "expires": "2026-12-28"
         },
         {
@@ -1514,27 +1442,15 @@
           "expires": "2026-12-28"
         },
         {
-          "product_id": 620796,
-          "title": "AH Ovenschotel kipfilet champignon room",
+          "product_id": 169238,
+          "title": "AH Runderhamburger 2st",
           "brand": "AH",
-          "size": "430 g",
+          "size": "200 g",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "2.10",
-          "expires": "2026-12-28"
-        },
-        {
-          "product_id": 187588,
-          "title": "AH Runderbraadworst",
-          "brand": "AH",
-          "size": "400 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "4.95",
-          "price_now": "1.49",
+          "price_was": "3.45",
+          "price_now": "1.04",
           "expires": "2026-12-28"
         },
         {
@@ -1572,6 +1488,18 @@
           "price_was": "4.99",
           "price_now": "1.50",
           "expires": "2026-12-28"
+        },
+        {
+          "product_id": 620796,
+          "title": "AH Ovenschotel kipfilet champignon room",
+          "brand": "AH",
+          "size": "430 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-29"
         },
         {
           "product_id": 415950,
@@ -2298,7 +2226,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 196,
+      "total_items": 199,
       "meat_items": [
         {
           "product_id": 165535,
