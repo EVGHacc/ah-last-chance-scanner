@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-29T18:30:00+01:00",
-  "started_at": "2026-12-29T18:31:19.188346+01:00",
-  "completed_at": "2026-12-29T18:31:22.095798+01:00",
-  "delay_seconds": 79,
+  "scheduled_at": "2026-12-29T18:35:00+01:00",
+  "started_at": "2026-12-29T18:36:21.009199+01:00",
+  "completed_at": "2026-12-29T18:36:24.585648+01:00",
+  "delay_seconds": 81,
   "late": false,
   "status": "OK",
   "stores": [
@@ -139,7 +139,7 @@
           "size": "ca. 140 g",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 8.0,
+          "stock": 7.0,
           "price_was": "2.88",
           "price_now": "2.16",
           "expires": "2026-12-31"
@@ -237,7 +237,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 232,
+      "total_items": 231,
       "meat_items": [
         {
           "product_id": 403015,
@@ -504,18 +504,6 @@
           "expires": "2026-12-30"
         },
         {
-          "product_id": 533079,
-          "title": "AH Scharrel kipfilet 3 stuks",
-          "brand": "AH",
-          "size": "600 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "7.54",
-          "price_now": "5.66",
-          "expires": "2026-12-30"
-        },
-        {
           "product_id": 607369,
           "title": "AH Excellent Mini biefstuk black angus gemarineerd",
           "brand": "AH Excellent",
@@ -537,6 +525,18 @@
           "stock": 2.0,
           "price_was": "3.99",
           "price_now": "2.99",
+          "expires": "2026-12-30"
+        },
+        {
+          "product_id": 533079,
+          "title": "AH Scharrel kipfilet 3 stuks",
+          "brand": "AH",
+          "size": "600 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "7.54",
+          "price_now": "5.66",
           "expires": "2026-12-30"
         },
         {
@@ -630,7 +630,7 @@
           "size": "130 g",
           "category": "Vis",
           "discount_pct": 70.0,
-          "stock": 14.0,
+          "stock": 12.0,
           "price_was": "4.99",
           "price_now": "1.50",
           "expires": "2026-12-29"
@@ -872,7 +872,7 @@
           "size": "130 g",
           "category": "Vis",
           "discount_pct": 70.0,
-          "stock": 14.0,
+          "stock": 12.0,
           "price_was": "4.99",
           "price_now": "1.50",
           "expires": "2026-12-29"
@@ -1303,7 +1303,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 149,
+      "total_items": 148,
       "meat_items": [
         {
           "product_id": 619325,
@@ -1542,7 +1542,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 149,
+      "total_items": 150,
       "meat_items": [
         {
           "product_id": 470431,
@@ -1569,6 +1569,18 @@
           "expires": "2026-12-29"
         },
         {
+          "product_id": 622558,
+          "title": "AH Gehaktballetjes Indische stijl",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "4.49",
+          "price_now": "1.35",
+          "expires": "2026-12-29"
+        },
+        {
           "product_id": 619337,
           "title": "AH Scharrel sticky chicken Korean BBQ stijl",
           "brand": "AH",
@@ -1590,18 +1602,6 @@
           "stock": 1.0,
           "price_was": "2.85",
           "price_now": "0.86",
-          "expires": "2026-12-29"
-        },
-        {
-          "product_id": 622558,
-          "title": "AH Gehaktballetjes Indische stijl",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 4.0,
-          "price_was": "4.49",
-          "price_now": "2.69",
           "expires": "2026-12-29"
         },
         {
@@ -1893,6 +1893,18 @@
           "expires": "2026-12-29"
         },
         {
+          "product_id": 602131,
+          "title": "AH Excellent Luxe coquilleschelp",
+          "brand": "AH Excellent",
+          "size": "220 g",
+          "category": "Vis",
+          "discount_pct": 40.0,
+          "stock": 3.0,
+          "price_was": "7.99",
+          "price_now": "4.79",
+          "expires": "2026-12-29"
+        },
+        {
           "product_id": 587655,
           "title": "AH Roodbaarsfilet op huid",
           "brand": "AH",
@@ -1914,18 +1926,6 @@
           "stock": 1.0,
           "price_was": "4.49",
           "price_now": "2.69",
-          "expires": "2026-12-29"
-        },
-        {
-          "product_id": 602131,
-          "title": "AH Excellent Luxe coquilleschelp",
-          "brand": "AH Excellent",
-          "size": "220 g",
-          "category": "Vis",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "7.99",
-          "price_now": "4.79",
           "expires": "2026-12-29"
         },
         {
@@ -1976,6 +1976,18 @@
           "stock": 9.0,
           "price_was": "7.49",
           "price_now": "2.25",
+          "expires": "2026-12-29"
+        },
+        {
+          "product_id": 622558,
+          "title": "AH Gehaktballetjes Indische stijl",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "4.49",
+          "price_now": "1.35",
           "expires": "2026-12-29"
         },
         {
