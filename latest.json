@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-29T20:50:00+01:00",
-  "started_at": "2026-12-29T20:51:27.689709+01:00",
-  "completed_at": "2026-12-29T20:51:31.218634+01:00",
-  "delay_seconds": 87,
+  "scheduled_at": "2026-12-29T20:55:00+01:00",
+  "started_at": "2026-12-29T20:56:50.309675+01:00",
+  "completed_at": "2026-12-29T20:56:53.586353+01:00",
+  "delay_seconds": 110,
   "late": false,
   "status": "OK",
   "stores": [
@@ -477,7 +477,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 264,
+      "total_items": 262,
       "meat_items": [
         {
           "product_id": 403015,
@@ -798,33 +798,9 @@
           "size": "2 stuks",
           "category": "Vis",
           "discount_pct": 70.0,
-          "stock": 9.0,
+          "stock": 6.0,
           "price_was": "2.89",
           "price_now": "0.87",
-          "expires": "2026-12-29"
-        },
-        {
-          "product_id": 121444,
-          "title": "AH Haringfilet met uitjes",
-          "brand": "AH",
-          "size": "2 stuks",
-          "category": "Vis",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "3.19",
-          "price_now": "0.96",
-          "expires": "2026-12-29"
-        },
-        {
-          "product_id": 628334,
-          "title": "AH Excellent Zalmtartaar met kappertjes",
-          "brand": "AH Excellent",
-          "size": "130 g",
-          "category": "Vis",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "4.99",
-          "price_now": "1.50",
           "expires": "2026-12-29"
         },
         {
@@ -1064,33 +1040,9 @@
           "size": "2 stuks",
           "category": "Vis",
           "discount_pct": 70.0,
-          "stock": 9.0,
+          "stock": 6.0,
           "price_was": "2.89",
           "price_now": "0.87",
-          "expires": "2026-12-29"
-        },
-        {
-          "product_id": 121444,
-          "title": "AH Haringfilet met uitjes",
-          "brand": "AH",
-          "size": "2 stuks",
-          "category": "Vis",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "3.19",
-          "price_now": "0.96",
-          "expires": "2026-12-29"
-        },
-        {
-          "product_id": 628334,
-          "title": "AH Excellent Zalmtartaar met kappertjes",
-          "brand": "AH Excellent",
-          "size": "130 g",
-          "category": "Vis",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "4.99",
-          "price_now": "1.50",
           "expires": "2026-12-29"
         },
         {
@@ -1923,7 +1875,7 @@
           "size": "450 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 9.0,
+          "stock": 7.0,
           "price_was": "7.49",
           "price_now": "2.25",
           "expires": "2026-12-29"
@@ -2157,18 +2109,6 @@
           "expires": "2026-12-30"
         },
         {
-          "product_id": 531884,
-          "title": "AH Scharrel kipkluifjes gemarineerd",
-          "brand": "AH",
-          "size": "500 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 10.0,
-          "price_was": "3.89",
-          "price_now": "2.17",
-          "expires": "2026-12-30"
-        },
-        {
           "product_id": 436755,
           "title": "AH Biologisch Rundervink",
           "brand": "AH Biologisch",
@@ -2178,6 +2118,18 @@
           "stock": 9.0,
           "price_was": "4.99",
           "price_now": "3.74",
+          "expires": "2026-12-30"
+        },
+        {
+          "product_id": 531884,
+          "title": "AH Scharrel kipkluifjes gemarineerd",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 9.0,
+          "price_was": "3.89",
+          "price_now": "2.17",
           "expires": "2026-12-30"
         },
         {
@@ -2741,7 +2693,7 @@
           "size": "450 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 9.0,
+          "stock": 7.0,
           "price_was": "7.49",
           "price_now": "2.25",
           "expires": "2026-12-29"
