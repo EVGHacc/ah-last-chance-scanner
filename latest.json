@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-29T18:50:00+01:00",
-  "started_at": "2026-12-29T18:51:21.148366+01:00",
-  "completed_at": "2026-12-29T18:51:24.544289+01:00",
-  "delay_seconds": 81,
+  "scheduled_at": "2026-12-29T18:55:00+01:00",
+  "started_at": "2026-12-29T18:56:43.880341+01:00",
+  "completed_at": "2026-12-29T18:56:47.060743+01:00",
+  "delay_seconds": 103,
   "late": false,
   "status": "OK",
   "stores": [
@@ -276,18 +276,6 @@
           "expires": "2026-12-29"
         },
         {
-          "product_id": 628329,
-          "title": "AH Excellent Hertengebraad",
-          "brand": "AH Excellent",
-          "size": "ca. 600 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "19.99",
-          "price_now": "6.00",
-          "expires": "2026-12-29"
-        },
-        {
           "product_id": 477571,
           "title": "AH Scharrel gebraden kipfilet caesar",
           "brand": "AH",
@@ -454,6 +442,18 @@
           "price_was": "13.49",
           "price_now": "8.09",
           "expires": "2026-12-29"
+        },
+        {
+          "product_id": 628329,
+          "title": "AH Excellent Hertengebraad",
+          "brand": "AH Excellent",
+          "size": "ca. 600 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "19.99",
+          "price_now": "6.00",
+          "expires": "2026-12-30"
         },
         {
           "product_id": 483907,
@@ -782,18 +782,6 @@
           "expires": "2026-12-29"
         },
         {
-          "product_id": 628329,
-          "title": "AH Excellent Hertengebraad",
-          "brand": "AH Excellent",
-          "size": "ca. 600 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "19.99",
-          "price_now": "6.00",
-          "expires": "2026-12-29"
-        },
-        {
           "product_id": 477571,
           "title": "AH Scharrel gebraden kipfilet caesar",
           "brand": "AH",
@@ -864,6 +852,18 @@
           "price_was": "7.49",
           "price_now": "2.25",
           "expires": "2026-12-29"
+        },
+        {
+          "product_id": 628329,
+          "title": "AH Excellent Hertengebraad",
+          "brand": "AH Excellent",
+          "size": "ca. 600 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "19.99",
+          "price_now": "6.00",
+          "expires": "2026-12-30"
         },
         {
           "product_id": 628334,
@@ -1542,7 +1542,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 158,
+      "total_items": 162,
       "meat_items": [
         {
           "product_id": 470431,
@@ -1551,7 +1551,7 @@
           "size": "600 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 15.0,
+          "stock": 14.0,
           "price_was": "7.19",
           "price_now": "2.16",
           "expires": "2026-12-29"
@@ -1797,6 +1797,18 @@
           "expires": "2026-12-30"
         },
         {
+          "product_id": 436755,
+          "title": "AH Biologisch Rundervink",
+          "brand": "AH Biologisch",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 9.0,
+          "price_was": "4.99",
+          "price_now": "3.74",
+          "expires": "2026-12-30"
+        },
+        {
           "product_id": 441916,
           "title": "AH Excellent Ultimate beefburger",
           "brand": "AH Excellent",
@@ -1857,6 +1869,18 @@
           "expires": "2026-12-30"
         },
         {
+          "product_id": 483908,
+          "title": "AH Rundervink",
+          "brand": "AH",
+          "size": "4 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "5.99",
+          "price_now": "4.49",
+          "expires": "2026-12-30"
+        },
+        {
           "product_id": 436877,
           "title": "AH Biologisch Rundergehakt balletjes",
           "brand": "AH Biologisch",
@@ -1878,6 +1902,30 @@
           "stock": 1.0,
           "price_was": "19.99",
           "price_now": "14.99",
+          "expires": "2026-12-30"
+        },
+        {
+          "product_id": 477567,
+          "title": "AH Biologisch Krokante kipfiletschnitzel",
+          "brand": "AH Biologisch",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "5.99",
+          "price_now": "4.49",
+          "expires": "2026-12-30"
+        },
+        {
+          "product_id": 199712,
+          "title": "AH Rundervink 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
           "expires": "2026-12-30"
         },
         {
@@ -2057,7 +2105,7 @@
           "size": "600 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 15.0,
+          "stock": 14.0,
           "price_was": "7.19",
           "price_now": "2.16",
           "expires": "2026-12-29"
