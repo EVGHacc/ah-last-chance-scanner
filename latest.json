@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-29T19:30:00+01:00",
-  "started_at": "2026-12-29T19:31:19.924108+01:00",
-  "completed_at": "2026-12-29T19:31:22.839169+01:00",
-  "delay_seconds": 79,
+  "scheduled_at": "2026-12-29T19:35:00+01:00",
+  "started_at": "2026-12-29T19:36:18.131914+01:00",
+  "completed_at": "2026-12-29T19:36:20.836168+01:00",
+  "delay_seconds": 78,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 125,
+      "total_items": 133,
       "meat_items": [
         {
           "product_id": 619322,
@@ -133,10 +133,34 @@
           "expires": "2026-12-30"
         },
         {
+          "product_id": 436758,
+          "title": "AH Biologisch Duitse biefstuk",
+          "brand": "AH Biologisch",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "5.49",
+          "price_now": "4.12",
+          "expires": "2026-12-30"
+        },
+        {
           "product_id": 477885,
           "title": "AH Scharrel kipflakes kebab",
           "brand": "AH",
           "size": "225 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
+          "expires": "2026-12-30"
+        },
+        {
+          "product_id": 199778,
+          "title": "AH Gehaktballetjes Hollands 12 stuks",
+          "brand": "AH",
+          "size": "300 g",
           "category": "Vlees",
           "discount_pct": 25.0,
           "stock": 2.0,
@@ -154,6 +178,78 @@
           "stock": 2.0,
           "price_was": "7.99",
           "price_now": "5.99",
+          "expires": "2026-12-30"
+        },
+        {
+          "product_id": 446322,
+          "title": "AH Excellent Mini cordon bleu",
+          "brand": "AH Excellent",
+          "size": "6 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.29",
+          "price_now": "2.47",
+          "expires": "2026-12-30"
+        },
+        {
+          "product_id": 549766,
+          "title": "AH Rundergehakt",
+          "brand": "AH",
+          "size": "175 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "2.99",
+          "price_now": "2.24",
+          "expires": "2026-12-30"
+        },
+        {
+          "product_id": 436750,
+          "title": "AH Biologisch Mager rundergehakt",
+          "brand": "AH Biologisch",
+          "size": "250 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "5.49",
+          "price_now": "4.12",
+          "expires": "2026-12-30"
+        },
+        {
+          "product_id": 436751,
+          "title": "AH Biologisch Runderbraadworst",
+          "brand": "AH Biologisch",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.99",
+          "price_now": "3.74",
+          "expires": "2026-12-30"
+        },
+        {
+          "product_id": 169172,
+          "title": "AH Rundertartaar",
+          "brand": "AH",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
+          "expires": "2026-12-30"
+        },
+        {
+          "product_id": 483908,
+          "title": "AH Rundervink",
+          "brand": "AH",
+          "size": "4 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "5.99",
+          "price_now": "4.49",
           "expires": "2026-12-30"
         },
         {
@@ -1139,18 +1235,6 @@
           "expires": "2026-12-29"
         },
         {
-          "product_id": 169238,
-          "title": "AH Runderhamburger 2st",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "3.45",
-          "price_now": "1.04",
-          "expires": "2026-12-29"
-        },
-        {
           "product_id": 569380,
           "title": "Cucina Kipshoarma",
           "brand": "Cucina",
@@ -1268,6 +1352,18 @@
           "stock": 1.0,
           "price_was": "3.79",
           "price_now": "1.14",
+          "expires": "2026-12-29"
+        },
+        {
+          "product_id": 169238,
+          "title": "AH Runderhamburger 2st",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.45",
+          "price_now": "1.04",
           "expires": "2026-12-29"
         },
         {
@@ -1465,18 +1561,6 @@
           "expires": "2026-12-29"
         },
         {
-          "product_id": 169238,
-          "title": "AH Runderhamburger 2st",
-          "brand": "AH",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "3.45",
-          "price_now": "1.04",
-          "expires": "2026-12-29"
-        },
-        {
           "product_id": 569380,
           "title": "Cucina Kipshoarma",
           "brand": "Cucina",
@@ -1594,6 +1678,18 @@
           "stock": 1.0,
           "price_was": "3.79",
           "price_now": "1.14",
+          "expires": "2026-12-29"
+        },
+        {
+          "product_id": 169238,
+          "title": "AH Runderhamburger 2st",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.45",
+          "price_now": "1.04",
           "expires": "2026-12-29"
         },
         {
@@ -2010,7 +2106,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 180,
+      "total_items": 185,
       "meat_items": [
         {
           "product_id": 470431,
@@ -2241,6 +2337,18 @@
           "expires": "2026-12-30"
         },
         {
+          "product_id": 477885,
+          "title": "AH Scharrel kipflakes kebab",
+          "brand": "AH",
+          "size": "225 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 2.0,
+          "price_was": "3.99",
+          "price_now": "2.39",
+          "expires": "2026-12-30"
+        },
+        {
           "product_id": 436750,
           "title": "AH Biologisch Mager rundergehakt",
           "brand": "AH Biologisch",
@@ -2322,18 +2430,6 @@
           "stock": 3.0,
           "price_was": "5.99",
           "price_now": "4.49",
-          "expires": "2026-12-30"
-        },
-        {
-          "product_id": 477885,
-          "title": "AH Scharrel kipflakes kebab",
-          "brand": "AH",
-          "size": "225 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "3.99",
-          "price_now": "2.99",
           "expires": "2026-12-30"
         },
         {
@@ -2587,6 +2683,30 @@
           "price_was": "3.19",
           "price_now": "0.96",
           "expires": "2026-12-29"
+        },
+        {
+          "product_id": 571225,
+          "title": "AH Kabeljauwschnitzel 2 stuks",
+          "brand": "AH",
+          "size": "180 g",
+          "category": "Vis",
+          "discount_pct": 25.0,
+          "stock": 3.0,
+          "price_was": "2.99",
+          "price_now": "2.24",
+          "expires": "2026-12-30"
+        },
+        {
+          "product_id": 582179,
+          "title": "AH Zalm encroute",
+          "brand": "AH",
+          "size": "220 g",
+          "category": "Vis",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "5.99",
+          "price_now": "4.49",
+          "expires": "2026-12-30"
         },
         {
           "product_id": 587632,
