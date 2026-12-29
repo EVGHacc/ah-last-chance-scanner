@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-29T21:15:00+01:00",
-  "started_at": "2026-12-29T21:16:23.174800+01:00",
-  "completed_at": "2026-12-29T21:16:27.544094+01:00",
-  "delay_seconds": 83,
+  "scheduled_at": "2026-12-29T21:20:00+01:00",
+  "started_at": "2026-12-29T21:21:40.223259+01:00",
+  "completed_at": "2026-12-29T21:21:44.035734+01:00",
+  "delay_seconds": 100,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 183,
+      "total_items": 181,
       "meat_items": [
         {
           "product_id": 619332,
@@ -307,7 +307,7 @@
           "size": "ca. 170 g",
           "category": "Vis",
           "discount_pct": 70.0,
-          "stock": 15.0,
+          "stock": 13.0,
           "price_was": "5.59",
           "price_now": "1.68",
           "expires": "2026-12-30"
@@ -465,7 +465,7 @@
           "size": "ca. 170 g",
           "category": "Vis",
           "discount_pct": 70.0,
-          "stock": 15.0,
+          "stock": 13.0,
           "price_was": "5.59",
           "price_now": "1.68",
           "expires": "2026-12-30"
@@ -1830,7 +1830,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 221,
+      "total_items": 223,
       "meat_items": [
         {
           "product_id": 470431,
@@ -1917,6 +1917,18 @@
           "expires": "2026-12-29"
         },
         {
+          "product_id": 40562,
+          "title": "AH Varkensriblap",
+          "brand": "AH",
+          "size": "ca. 500 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.45",
+          "price_now": "1.64",
+          "expires": "2026-12-29"
+        },
+        {
           "product_id": 619337,
           "title": "AH Scharrel sticky chicken Korean BBQ stijl",
           "brand": "AH",
@@ -1974,18 +1986,6 @@
           "stock": 1.0,
           "price_was": "5.19",
           "price_now": "1.56",
-          "expires": "2026-12-29"
-        },
-        {
-          "product_id": 40562,
-          "title": "AH Varkensriblap",
-          "brand": "AH",
-          "size": "ca. 500 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "5.45",
-          "price_now": "3.27",
           "expires": "2026-12-29"
         },
         {
@@ -2385,18 +2385,6 @@
           "expires": "2026-12-29"
         },
         {
-          "product_id": 602131,
-          "title": "AH Excellent Luxe coquilleschelp",
-          "brand": "AH Excellent",
-          "size": "220 g",
-          "category": "Vis",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "7.99",
-          "price_now": "2.40",
-          "expires": "2026-12-29"
-        },
-        {
           "product_id": 600553,
           "title": "AH Krokante visfilet Thaise stijl",
           "brand": "AH",
@@ -2406,6 +2394,18 @@
           "stock": 1.0,
           "price_was": "3.29",
           "price_now": "0.99",
+          "expires": "2026-12-29"
+        },
+        {
+          "product_id": 602131,
+          "title": "AH Excellent Luxe coquilleschelp",
+          "brand": "AH Excellent",
+          "size": "220 g",
+          "category": "Vis",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "7.99",
+          "price_now": "2.40",
           "expires": "2026-12-29"
         },
         {
@@ -2711,6 +2711,18 @@
           "expires": "2026-12-29"
         },
         {
+          "product_id": 40562,
+          "title": "AH Varkensriblap",
+          "brand": "AH",
+          "size": "ca. 500 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.45",
+          "price_now": "1.64",
+          "expires": "2026-12-29"
+        },
+        {
           "product_id": 619337,
           "title": "AH Scharrel sticky chicken Korean BBQ stijl",
           "brand": "AH",
@@ -2783,18 +2795,6 @@
           "expires": "2026-12-29"
         },
         {
-          "product_id": 602131,
-          "title": "AH Excellent Luxe coquilleschelp",
-          "brand": "AH Excellent",
-          "size": "220 g",
-          "category": "Vis",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "7.99",
-          "price_now": "2.40",
-          "expires": "2026-12-29"
-        },
-        {
           "product_id": 600553,
           "title": "AH Krokante visfilet Thaise stijl",
           "brand": "AH",
@@ -2804,6 +2804,18 @@
           "stock": 1.0,
           "price_was": "3.29",
           "price_now": "0.99",
+          "expires": "2026-12-29"
+        },
+        {
+          "product_id": 602131,
+          "title": "AH Excellent Luxe coquilleschelp",
+          "brand": "AH Excellent",
+          "size": "220 g",
+          "category": "Vis",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "7.99",
+          "price_now": "2.40",
           "expires": "2026-12-29"
         },
         {
