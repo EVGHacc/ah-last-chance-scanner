@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-29T19:50:00+01:00",
-  "started_at": "2026-12-29T19:51:27.827140+01:00",
-  "completed_at": "2026-12-29T19:51:31.293030+01:00",
-  "delay_seconds": 87,
+  "scheduled_at": "2026-12-29T19:55:00+01:00",
+  "started_at": "2026-12-29T19:56:42.911298+01:00",
+  "completed_at": "2026-12-29T19:56:46.047036+01:00",
+  "delay_seconds": 102,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 186,
+      "total_items": 191,
       "meat_items": [
         {
           "product_id": 619322,
@@ -633,7 +633,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 268,
+      "total_items": 267,
       "meat_items": [
         {
           "product_id": 403015,
@@ -1256,7 +1256,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 174,
+      "total_items": 172,
       "meat_items": [
         {
           "product_id": 589094,
@@ -1843,7 +1843,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 195,
+      "total_items": 194,
       "meat_items": [
         {
           "product_id": 533080,
@@ -2190,7 +2190,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 218,
+      "total_items": 220,
       "meat_items": [
         {
           "product_id": 470431,
@@ -2481,6 +2481,18 @@
           "expires": "2026-12-30"
         },
         {
+          "product_id": 600463,
+          "title": "AH Biologisch Kipfiletreepjes",
+          "brand": "AH Biologisch",
+          "size": "250 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "7.99",
+          "price_now": "5.99",
+          "expires": "2026-12-30"
+        },
+        {
           "product_id": 483908,
           "title": "AH Rundervink",
           "brand": "AH",
@@ -2562,6 +2574,18 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.99",
+          "expires": "2026-12-30"
+        },
+        {
+          "product_id": 531828,
+          "title": "AH Scharrel kipfilet stukjes roerbak",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "8.49",
+          "price_now": "6.37",
           "expires": "2026-12-30"
         },
         {
