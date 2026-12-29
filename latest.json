@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-29T17:50:00+01:00",
-  "started_at": "2026-12-29T17:51:20.254054+01:00",
-  "completed_at": "2026-12-29T17:51:23.289251+01:00",
-  "delay_seconds": 80,
+  "scheduled_at": "2026-12-29T17:55:00+01:00",
+  "started_at": "2026-12-29T17:56:17.101661+01:00",
+  "completed_at": "2026-12-29T17:56:20.026573+01:00",
+  "delay_seconds": 77,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 110,
+      "total_items": 108,
       "meat_items": [
         {
           "product_id": 619322,
@@ -130,18 +130,6 @@
           "stock": 1.0,
           "price_was": "3.79",
           "price_now": "2.27",
-          "expires": "2026-12-29"
-        },
-        {
-          "product_id": 199703,
-          "title": "AH Rundergehaktbal",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 35.0,
-          "stock": 1.0,
-          "price_was": "6.49",
-          "price_now": "4.22",
           "expires": "2026-12-29"
         },
         {
@@ -497,21 +485,9 @@
           "size": "ca. 427 g",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 4.0,
+          "stock": 3.0,
           "price_was": "4.57",
           "price_now": "3.43",
-          "expires": "2026-12-30"
-        },
-        {
-          "product_id": 607369,
-          "title": "AH Excellent Mini biefstuk black angus gemarineerd",
-          "brand": "AH Excellent",
-          "size": "ca. 120 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 4.0,
-          "price_was": "4.49",
-          "price_now": "3.37",
           "expires": "2026-12-30"
         },
         {
@@ -548,6 +524,18 @@
           "stock": 2.0,
           "price_was": "7.54",
           "price_now": "5.66",
+          "expires": "2026-12-30"
+        },
+        {
+          "product_id": 607369,
+          "title": "AH Excellent Mini biefstuk black angus gemarineerd",
+          "brand": "AH Excellent",
+          "size": "ca. 120 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "4.49",
+          "price_now": "3.37",
           "expires": "2026-12-30"
         },
         {
@@ -799,7 +787,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 134,
+      "total_items": 132,
       "meat_items": [
         {
           "product_id": 589094,
@@ -1360,7 +1348,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 142,
+      "total_items": 143,
       "meat_items": [
         {
           "product_id": 556724,
