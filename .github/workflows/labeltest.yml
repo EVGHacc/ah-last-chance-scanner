@@ -1,0 +1,15 @@
+name: Tijdelijke labeltest
+on:
+  push:
+    branches: [tijdelijk-labeltest]
+permissions: {}
+jobs:
+  t:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, ubuntu-24.04, ubuntu-22.04, ubuntu-24.04-arm, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 2
+    steps:
+      - run: date
