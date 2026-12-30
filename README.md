@@ -123,6 +123,14 @@ die **geschikt zijn voor vier personen** (gewicht per pak maal voorraad >= 500 g
   zijn gemarkeerd. Er is geen verklaring in het rapport, alleen gemeten patronen.
 - Aanbiedingen zonder gewicht in de data (bijvoorbeeld "per stuk") tellen niet mee voor vier personen.
 
+## Bewaking in de Worker (alarm en opruimen)
+
+Bij elk scanmoment vanaf 17:40 controleert de Worker zelf (`worker/src/guard.js`) de runs van `scan.yml`. Dit werkt ook als GitHub geen machines toewijst.
+
+- **Opruimen:** een run die langer dan 10 minuten wacht, wordt geannuleerd, zodat hij de volgende scans niet blokkeert. Een lopende scan blijft altijd staan.
+- **Alarm:** na 15 minuten zonder geslaagde scan komt er een mail, één per storing.
+- **Instellen (eenmalig):** `RESEND_API_KEY`, `AH_MAIL_FROM` en `AH_MAIL_TO` als Worker-secret en daarna `wrangler deploy`. Zonder deze secrets werkt alleen het opruimen.
+
 ## Watchdog (scans ontbreken)
 
 De workflow `watchdog.yml` draait los van de Cloudflare Worker, met een eigen GitHub-`schedule` (`5 16,17 * * *`; alleen om 18:05 Amsterdam doet hij iets, in zomer- en wintertijd). Hij vergelijkt de scanmomenten van vandaag die al ruim 10 minuten voorbij zijn met `scans/<dag>.jsonl` op branch `data`. Ontbreken er meer dan 2, dan komt er een alarmmail (en de run wordt rood, exitcode 6) met de controlepunten: Worker-token `GITHUB_TOKEN`, Worker `ah-scan-trigger`, runs van `scan.yml`. Handmatig starten (`workflow_dispatch`) controleert altijd direct. Dit is de enige workflow met een `schedule`; het beleid (`policy.py`) staat dat alleen voor `watchdog.yml` toe.
@@ -134,6 +142,7 @@ De workflow `watchdog.yml` draait los van de Cloudflare Worker, met een eigen Gi
 | GitHub Actions | `AH_REFRESH_TOKEN` | AH-sessie |
 | GitHub Actions | `RESEND_API_KEY`, `AH_MAIL_FROM`, `AH_MAIL_TO` | mail via Resend |
 | Cloudflare Worker | `GITHUB_TOKEN` | fine-grained, alleen *Actions: Read and write* |
+| Cloudflare Worker | `RESEND_API_KEY`, `AH_MAIL_FROM`, `AH_MAIL_TO` | alarmmail van de bewaking |
 
 Zie `.env.example`. Zonder eigen Resend-domein kan alleen naar het adres van het Resend-account
 worden gestuurd (`onboarding@resend.dev`).

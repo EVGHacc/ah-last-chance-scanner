@@ -23,5 +23,6 @@
     "GITHUB_REF": "main"
   },
   "observability": { "enabled": true, "traces": { "enabled": true } }
-  // Secrets (niet hier): GITHUB_TOKEN en BAKERY_LINK_SECRET, via `wrangler secret put <naam>`
+  // Secrets (niet hier): GITHUB_TOKEN, BAKERY_LINK_SECRET, en voor de alarmmail RESEND_API_KEY,
+  // AH_MAIL_FROM en AH_MAIL_TO, via `wrangler secret put <naam>`
 }

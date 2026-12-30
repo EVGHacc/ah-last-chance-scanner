@@ -9,6 +9,7 @@ import {
 
 import { dispatchWorkflow, errorDetail, sleep } from "./dispatch.js";
 import { handleBakery } from "./bakery.js";
+import { runGuard } from "./guard.js";
 
 export { dispatchWorkflow, errorDetail };
 
@@ -65,6 +66,12 @@ export default {
       return;
     }
     const scheduled = scheduledAt(controller.scheduledTime);
-    await report(await dispatch(env, scheduled), "scan", { scheduled_at: scheduled });
+    const result = await dispatch(env, scheduled);
+    try {
+      await runGuard(env, controller.scheduledTime, result.ok);
+    } catch (error) {
+      log("error", "guard mislukt", { type: error?.name ?? "Error" });
+    }
+    await report(result, "scan", { scheduled_at: scheduled });
   },
 };

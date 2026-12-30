@@ -1,5 +1,5 @@
 // Scanmomenten: elke 5 minuten van 17:30 t/m 22:30 Europe/Amsterdam (61 per dag).
-const START_MIN = 17 * 60 + 30;
+export const START_MIN = 17 * 60 + 30;
 const END_MIN = 22 * 60 + 30;
 const STEP_MIN = 5;
 const EXPORT_MIN = 22 * 60 + 45; // dagelijkse export, 15 minuten na de laatste scan
