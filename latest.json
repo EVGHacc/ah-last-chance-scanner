@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-30T22:10:00+01:00",
-  "started_at": "2026-12-30T22:11:31.232079+01:00",
-  "completed_at": "2026-12-30T22:11:34.304256+01:00",
-  "delay_seconds": 91,
+  "scheduled_at": "2026-12-30T22:15:00+01:00",
+  "started_at": "2026-12-30T22:16:36.478746+01:00",
+  "completed_at": "2026-12-30T22:16:40.585302+01:00",
+  "delay_seconds": 96,
   "late": false,
   "status": "OK",
   "stores": [
@@ -1218,7 +1218,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 126,
+      "total_items": 128,
       "meat_items": [
         {
           "product_id": 436755,
@@ -1326,6 +1326,18 @@
           "stock": 4.0,
           "price_was": "4.72",
           "price_now": "3.54",
+          "expires": "2026-12-31"
+        },
+        {
+          "product_id": 620806,
+          "title": "AH Ovenschotel varkenshaas brie",
+          "brand": "AH",
+          "size": "290 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 3.0,
+          "price_was": "6.99",
+          "price_now": "5.24",
           "expires": "2026-12-31"
         },
         {
