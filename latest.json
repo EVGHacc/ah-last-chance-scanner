@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-30T22:20:00+01:00",
-  "started_at": "2026-12-30T22:21:19.922464+01:00",
-  "completed_at": "2026-12-30T22:21:23.021462+01:00",
-  "delay_seconds": 79,
+  "scheduled_at": "2026-12-30T22:25:00+01:00",
+  "started_at": "2026-12-30T22:26:23.349128+01:00",
+  "completed_at": "2026-12-30T22:26:26.492256+01:00",
+  "delay_seconds": 83,
   "late": false,
   "status": "OK",
   "stores": [
@@ -452,7 +452,7 @@
           "discount_pct": 40.0,
           "stock": 1.0,
           "price_was": "19.99",
-          "price_now": "6.00",
+          "price_now": "11.99",
           "expires": "2026-12-31"
         },
         {
@@ -1218,7 +1218,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 128,
+      "total_items": 133,
       "meat_items": [
         {
           "product_id": 436755,
@@ -1317,6 +1317,18 @@
           "expires": "2026-12-30"
         },
         {
+          "product_id": 59703,
+          "title": "AH Excellent Vis gourmetschotel",
+          "brand": "AH Excellent",
+          "size": "ca. 320 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "4.19",
+          "expires": "2026-12-31"
+        },
+        {
           "product_id": 385506,
           "title": "AH Biologisch Gerookte kipfilet",
           "brand": "AH Biologisch",
@@ -1350,6 +1362,18 @@
           "stock": 2.0,
           "price_was": "3.99",
           "price_now": "2.99",
+          "expires": "2026-12-31"
+        },
+        {
+          "product_id": 409252,
+          "title": "AH Excellent Mini zalmblokjes",
+          "brand": "AH Excellent",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "5.19",
+          "price_now": "3.89",
           "expires": "2026-12-31"
         },
         {
@@ -1471,6 +1495,42 @@
           "price_was": "10.49",
           "price_now": "3.15",
           "expires": "2026-12-30"
+        },
+        {
+          "product_id": 628334,
+          "title": "AH Excellent Zalmtartaar met kappertjes",
+          "brand": "AH Excellent",
+          "size": "130 g",
+          "category": "Vis",
+          "discount_pct": 25.0,
+          "stock": 4.0,
+          "price_was": "4.99",
+          "price_now": "3.74",
+          "expires": "2026-12-31"
+        },
+        {
+          "product_id": 587655,
+          "title": "AH Roodbaarsfilet op huid",
+          "brand": "AH",
+          "size": "ca. 190 g",
+          "category": "Vis",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "5.53",
+          "price_now": "4.15",
+          "expires": "2026-12-31"
+        },
+        {
+          "product_id": 558179,
+          "title": "AH Kabeljauwhaas",
+          "brand": "AH",
+          "size": "ca. 260 g",
+          "category": "Vis",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "9.99",
+          "price_now": "7.49",
+          "expires": "2026-12-31"
         },
         {
           "product_id": 505657,
