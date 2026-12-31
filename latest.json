@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-31T18:15:00+01:00",
-  "started_at": "2026-12-31T18:16:43.856514+01:00",
-  "completed_at": "2026-12-31T18:16:47.292465+01:00",
-  "delay_seconds": 103,
+  "scheduled_at": "2026-12-31T18:20:00+01:00",
+  "started_at": "2026-12-31T18:21:21.929631+01:00",
+  "completed_at": "2026-12-31T18:21:24.394837+01:00",
+  "delay_seconds": 81,
   "late": false,
   "status": "OK",
   "stores": [
@@ -1039,7 +1039,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 177,
+      "total_items": 183,
       "meat_items": [
         {
           "product_id": 477571,
@@ -1051,6 +1051,42 @@
           "stock": 3.0,
           "price_was": "3.79",
           "price_now": "1.14",
+          "expires": "2026-12-31"
+        },
+        {
+          "product_id": 581558,
+          "title": "Cucina Spicy chicken wings",
+          "brand": "Cucina",
+          "size": "ca. 400 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "12.48",
+          "price_now": "3.74",
+          "expires": "2026-12-31"
+        },
+        {
+          "product_id": 619315,
+          "title": "AH Schnitzel 6 stuks",
+          "brand": "AH",
+          "size": "900 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "9.99",
+          "price_now": "3.00",
+          "expires": "2026-12-31"
+        },
+        {
+          "product_id": 531864,
+          "title": "AH Scharrel kipfilet plakjes gerookt",
+          "brand": "AH",
+          "size": "ca. 155 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.69",
+          "price_now": "1.11",
           "expires": "2026-12-31"
         },
         {
@@ -1066,18 +1102,6 @@
           "expires": "2026-12-31"
         },
         {
-          "product_id": 581558,
-          "title": "Cucina Spicy chicken wings",
-          "brand": "Cucina",
-          "size": "ca. 400 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "12.48",
-          "price_now": "7.49",
-          "expires": "2026-12-31"
-        },
-        {
           "product_id": 620806,
           "title": "AH Ovenschotel varkenshaas brie",
           "brand": "AH",
@@ -1087,30 +1111,6 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "4.19",
-          "expires": "2026-12-31"
-        },
-        {
-          "product_id": 619315,
-          "title": "AH Schnitzel 6 stuks",
-          "brand": "AH",
-          "size": "900 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "9.99",
-          "price_now": "5.99",
-          "expires": "2026-12-31"
-        },
-        {
-          "product_id": 531864,
-          "title": "AH Scharrel kipfilet plakjes gerookt",
-          "brand": "AH",
-          "size": "ca. 155 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.69",
-          "price_now": "2.21",
           "expires": "2026-12-31"
         },
         {
@@ -1342,6 +1342,42 @@
           "price_was": "3.79",
           "price_now": "1.14",
           "expires": "2026-12-31"
+        },
+        {
+          "product_id": 581558,
+          "title": "Cucina Spicy chicken wings",
+          "brand": "Cucina",
+          "size": "ca. 400 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "12.48",
+          "price_now": "3.74",
+          "expires": "2026-12-31"
+        },
+        {
+          "product_id": 619315,
+          "title": "AH Schnitzel 6 stuks",
+          "brand": "AH",
+          "size": "900 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "9.99",
+          "price_now": "3.00",
+          "expires": "2026-12-31"
+        },
+        {
+          "product_id": 531864,
+          "title": "AH Scharrel kipfilet plakjes gerookt",
+          "brand": "AH",
+          "size": "ca. 155 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.69",
+          "price_now": "1.11",
+          "expires": "2026-12-31"
         }
       ],
       "error": ""
@@ -1350,7 +1386,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 183,
+      "total_items": 188,
       "meat_items": [
         {
           "product_id": 477885,
@@ -1377,6 +1413,30 @@
           "expires": "2026-12-31"
         },
         {
+          "product_id": 454769,
+          "title": "AH Scharrel kipreepjes Italiaans gebraden",
+          "brand": "AH",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-31"
+        },
+        {
+          "product_id": 621981,
+          "title": "AH Excellent Wagyu gehakt",
+          "brand": "AH Excellent",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-31"
+        },
+        {
           "product_id": 436749,
           "title": "AH Biologisch Rundertartaar",
           "brand": "AH Biologisch",
@@ -1386,30 +1446,6 @@
           "stock": 3.0,
           "price_was": "6.49",
           "price_now": "3.89",
-          "expires": "2026-12-31"
-        },
-        {
-          "product_id": 454769,
-          "title": "AH Scharrel kipreepjes Italiaans gebraden",
-          "brand": "AH",
-          "size": "150 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
-          "expires": "2026-12-31"
-        },
-        {
-          "product_id": 621981,
-          "title": "AH Excellent Wagyu gehakt",
-          "brand": "AH Excellent",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "6.99",
-          "price_now": "4.19",
           "expires": "2026-12-31"
         },
         {
@@ -1737,6 +1773,18 @@
           "expires": "2027-01-07"
         },
         {
+          "product_id": 582179,
+          "title": "AH Zalm encroute",
+          "brand": "AH",
+          "size": "220 g",
+          "category": "Vis",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "5.99",
+          "price_now": "1.80",
+          "expires": "2026-12-31"
+        },
+        {
           "product_id": 587665,
           "title": "AH Krokante visfilet gegratineerd met kaas",
           "brand": "AH",
@@ -1758,18 +1806,6 @@
           "stock": 6.0,
           "price_was": "4.99",
           "price_now": "2.99",
-          "expires": "2026-12-31"
-        },
-        {
-          "product_id": 582179,
-          "title": "AH Zalm encroute",
-          "brand": "AH",
-          "size": "220 g",
-          "category": "Vis",
-          "discount_pct": 40.0,
-          "stock": 4.0,
-          "price_was": "5.99",
-          "price_now": "3.59",
           "expires": "2026-12-31"
         },
         {
@@ -1892,6 +1928,42 @@
           "stock": 3.0,
           "price_was": "4.72",
           "price_now": "1.42",
+          "expires": "2026-12-31"
+        },
+        {
+          "product_id": 454769,
+          "title": "AH Scharrel kipreepjes Italiaans gebraden",
+          "brand": "AH",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.99",
+          "price_now": "1.20",
+          "expires": "2026-12-31"
+        },
+        {
+          "product_id": 621981,
+          "title": "AH Excellent Wagyu gehakt",
+          "brand": "AH Excellent",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "6.99",
+          "price_now": "2.10",
+          "expires": "2026-12-31"
+        },
+        {
+          "product_id": 582179,
+          "title": "AH Zalm encroute",
+          "brand": "AH",
+          "size": "220 g",
+          "category": "Vis",
+          "discount_pct": 70.0,
+          "stock": 4.0,
+          "price_was": "5.99",
+          "price_now": "1.80",
           "expires": "2026-12-31"
         },
         {
