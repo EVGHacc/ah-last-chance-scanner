@@ -329,6 +329,41 @@ def test_na_nee_verdwijnt_product_zonder_verdwenen_melding(tmp_path):
     assert "Tijger" not in text  # niet in de lijst, niet bij 'verdwenen', niet ter beoordeling
 
 
+def test_na_ja_volgt_direct_een_mail_met_nieuw_label_en_daarna_niet_meer(tmp_path):
+    from ah_scanner import bakery
+
+    m = Mailer()
+    sc = scan({1348: [item(1, "Kip"), bread(999, "AH Tijger wit heel")]})
+    assert run(sc, tmp_path, m) == "sent"
+    assert run(sc, tmp_path, m) == "none"  # nog niet beoordeeld: geen herhaling
+    bakery.record(tmp_path, 999, "ja", "AH Tijger wit heel")
+    assert run(sc, tmp_path, m) == "sent"  # zelfde aanbod, alleen de beslissing is nieuw
+    text = m.sent[1]["text"]
+    assert "(+1 / -0)" in m.sent[1]["subject"]
+    assert "[NIEUW] AH Tijger wit heel" in text and "[NIEUW] Kip" not in text
+    assert "Nieuw in Bakkerij" not in text and "Verdwenen" not in text
+    assert run(sc, tmp_path, m) == "none"
+
+
+def test_na_ja_maar_uitverkocht_volgt_geen_mail(tmp_path):
+    from ah_scanner import bakery
+
+    m = Mailer()
+    run(scan({1348: [item(1, "Kip"), bread(999, "AH Tijger wit heel")]}), tmp_path, m)
+    bakery.record(tmp_path, 999, "ja", "AH Tijger wit heel")
+    assert run(scan({1348: [item(1, "Kip")]}), tmp_path, m) == "none"
+
+
+def test_na_ja_en_mislukte_mail_probeert_de_volgende_scan_opnieuw(tmp_path):
+    from ah_scanner import bakery
+
+    sc = scan({1348: [bread(999, "AH Tijger wit heel")]})
+    run(sc, tmp_path, Mailer())
+    bakery.record(tmp_path, 999, "ja", "AH Tijger wit heel")
+    assert run(sc, tmp_path, Mailer(ok=False)) == "failed"
+    assert run(sc, tmp_path, Mailer()) == "sent"
+
+
 def test_knoppen_met_ondertekende_links(tmp_path, monkeypatch):
     monkeypatch.setenv("BAKERY_URL", "https://w.example")
     monkeypatch.setenv("BAKERY_LINK_SECRET", "geheim")

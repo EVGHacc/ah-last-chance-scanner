@@ -99,14 +99,32 @@ def resend_send(api_key: str) -> MailFn:
 EnrichFn = Callable[[list[Item]], dict[int, Enrichment]]
 
 
-def _without_rejected(previous: offers.Snapshot, decisions: dict[int, str]) -> offers.Snapshot:
-    def rejected(entry: dict) -> bool:
-        item = entry.get("item") or {}
-        return bakery.is_bakery(str(item.get("category") or "")) and (
-            decisions.get(item.get("product_id")) == "nee"
-        )
+REVIEW_KEY = "review"  # entry stond in de vorige mail nog ter beoordeling
 
-    return {key: entry for key, entry in previous.items() if not rejected(entry)}
+
+def _decided(previous: offers.Snapshot, decisions: dict[int, str]) -> offers.Snapshot:
+    """Vorige stand zonder Bakkerij-producten waarover inmiddels is beslist.
+
+    ``nee``: niet als 'verdwenen' melden. ``ja`` na een beoordeling: telt nu als nieuwe aanbieding,
+    zodat de eerstvolgende scan er een mail over stuurt.
+    """
+
+    def drop(entry: dict) -> bool:
+        item = entry.get("item") or {}
+        if not bakery.is_bakery(str(item.get("category") or "")):
+            return False
+        decision = decisions.get(item.get("product_id"))
+        return decision == "nee" or (decision == "ja" and bool(entry.get(REVIEW_KEY)))
+
+    return {key: entry for key, entry in previous.items() if not drop(entry)}
+
+
+def _snapshot(current: list[offers.Offer], review: set[int]) -> offers.Snapshot:
+    snapshot = offers.snapshot_of(current)
+    for offer in current:
+        if offer.item.product_id in review:
+            snapshot[offer.key][REVIEW_KEY] = True
+    return snapshot
 
 
 def notify(
@@ -131,7 +149,7 @@ def notify(
     current, unread = offers.build_current(scan, previous)
     decisions = bakery.load_decisions(root)
     current, review = bakery.classify(current, decisions)
-    previous = _without_rejected(previous, decisions)  # afgewezen: niet als 'verdwenen' melden
+    previous = _decided(previous, decisions)
     added, removed = offers.diff(current, previous)
     if not added and not removed:
         return "none"
@@ -144,5 +162,5 @@ def notify(
             print(f"ENRICH_FAILED type={type(exc).__name__}")
     if not send(build_payload(current, added, removed, unread, scan, sender, to, info, review)):
         return "failed"
-    save_state(root, day, offers.snapshot_of(current))
+    save_state(root, day, _snapshot(current, review))
     return "sent"
