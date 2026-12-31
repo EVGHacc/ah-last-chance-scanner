@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-31T18:25:00+01:00",
-  "started_at": "2026-12-31T18:26:30.840389+01:00",
-  "completed_at": "2026-12-31T18:26:34.909321+01:00",
-  "delay_seconds": 90,
+  "scheduled_at": "2026-12-31T18:30:00+01:00",
+  "started_at": "2026-12-31T18:31:27.691700+01:00",
+  "completed_at": "2026-12-31T18:31:30.703571+01:00",
+  "delay_seconds": 87,
   "late": false,
   "status": "OK",
   "stores": [
@@ -569,10 +569,10 @@
           "brand": "AH",
           "size": "220 g",
           "category": "Vis",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 7.0,
           "price_was": "5.99",
-          "price_now": "3.59",
+          "price_now": "1.80",
           "expires": "2026-12-31"
         },
         {
@@ -722,6 +722,18 @@
           "expires": "2026-12-31"
         },
         {
+          "product_id": 582179,
+          "title": "AH Zalm encroute",
+          "brand": "AH",
+          "size": "220 g",
+          "category": "Vis",
+          "discount_pct": 70.0,
+          "stock": 7.0,
+          "price_was": "5.99",
+          "price_now": "1.80",
+          "expires": "2026-12-31"
+        },
+        {
           "product_id": 606103,
           "title": "AH Kip grillworst snack",
           "brand": "AH",
@@ -752,7 +764,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 141,
+      "total_items": 140,
       "meat_items": [
         {
           "product_id": 619325,
@@ -1039,7 +1051,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 183,
+      "total_items": 181,
       "meat_items": [
         {
           "product_id": 477571,
@@ -1135,18 +1147,6 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "4.19",
-          "expires": "2027-01-01"
-        },
-        {
-          "product_id": 533080,
-          "title": "AH Scharrel kipfilet blokjes",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "4.99",
-          "price_now": "3.14",
           "expires": "2027-01-01"
         },
         {
@@ -1386,7 +1386,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 188,
+      "total_items": 171,
       "meat_items": [
         {
           "product_id": 477885,
@@ -1869,18 +1869,6 @@
           "expires": "2027-01-01"
         },
         {
-          "product_id": 230734,
-          "title": "Ah kaiserbroodjes wit nat",
-          "brand": "AH",
-          "size": "per stuk",
-          "category": "Bakkerij",
-          "discount_pct": 70.0,
-          "stock": 5.0,
-          "price_was": "0.29",
-          "price_now": "0.09",
-          "expires": "2026-12-31"
-        },
-        {
           "product_id": 476158,
           "title": "AH Appelkruimel koeken",
           "brand": "AH",
@@ -1989,18 +1977,6 @@
           "price_was": "2.89",
           "price_now": "0.87",
           "expires": "2027-01-01"
-        },
-        {
-          "product_id": 230734,
-          "title": "Ah kaiserbroodjes wit nat",
-          "brand": "AH",
-          "size": "per stuk",
-          "category": "Bakkerij",
-          "discount_pct": 70.0,
-          "stock": 5.0,
-          "price_was": "0.29",
-          "price_now": "0.09",
-          "expires": "2026-12-31"
         },
         {
           "product_id": 476158,
