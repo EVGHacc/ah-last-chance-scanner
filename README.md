@@ -56,7 +56,8 @@ een aanbieding erbij of eraf. Een ongewijzigde stand geeft geen mail.
   **Nee**. Een knop opent de Worker (`/bakkerij`), die eerst een bevestigingspagina toont (zodat
   linkscanners van mailprogramma's niets starten). Na **Bevestig** controleert de Worker de
   handtekening en start `bakkerij.yml`, dat de keuze in `bakkerij.json` zet. Het antwoord geldt
-  vanaf de volgende scan.
+  vanaf de volgende scan. Na een `ja` stuurt die scan direct een mail met het product als nieuw,
+  als het dan nog in de aanbieding is.
 - Instellen (eenmalig): een gedeeld geheim `BAKERY_LINK_SECRET` als GitHub-secret én als
   Worker-secret, de Worker-URL als GitHub-variabele `BAKERY_URL`, en `wrangler deploy`
   (`workers_dev: true`). Zonder deze instellingen toont de mail de vraag zonder knoppen.
