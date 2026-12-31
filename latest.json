@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-31T17:40:00+01:00",
-  "started_at": "2026-12-31T17:41:20.398770+01:00",
-  "completed_at": "2026-12-31T17:41:24.902467+01:00",
-  "delay_seconds": 80,
+  "scheduled_at": "2026-12-31T17:45:00+01:00",
+  "started_at": "2026-12-31T17:46:17.977424+01:00",
+  "completed_at": "2026-12-31T17:46:21.787766+01:00",
+  "delay_seconds": 77,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 162,
+      "total_items": 161,
       "meat_items": [
         {
           "product_id": 165535,
@@ -1386,7 +1386,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 188,
+      "total_items": 187,
       "meat_items": [
         {
           "product_id": 477885,
@@ -1593,18 +1593,6 @@
           "expires": "2027-01-01"
         },
         {
-          "product_id": 4044,
-          "title": "AH Varkenshaas",
-          "brand": "AH",
-          "size": "per stuk",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 3.0,
-          "price_was": "3.99",
-          "price_now": "2.99",
-          "expires": "2027-01-01"
-        },
-        {
           "product_id": 168027,
           "title": "AH Biologisch Kipdrumsticks",
           "brand": "AH Biologisch",
@@ -1650,6 +1638,18 @@
           "stock": 2.0,
           "price_was": "8.85",
           "price_now": "6.64",
+          "expires": "2027-01-01"
+        },
+        {
+          "product_id": 4044,
+          "title": "AH Varkenshaas",
+          "brand": "AH",
+          "size": "per stuk",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
           "expires": "2027-01-01"
         },
         {
