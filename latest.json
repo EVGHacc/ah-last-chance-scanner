@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2027-01-01T18:05:00+01:00",
-  "started_at": "2027-01-01T18:06:18.622800+01:00",
-  "completed_at": "2027-01-01T18:06:21.754814+01:00",
-  "delay_seconds": 78,
+  "scheduled_at": "2027-01-01T18:10:00+01:00",
+  "started_at": "2027-01-01T18:11:24.001457+01:00",
+  "completed_at": "2027-01-01T18:11:26.369392+01:00",
+  "delay_seconds": 84,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 175,
+      "total_items": 174,
       "meat_items": [
         {
           "product_id": 477571,
@@ -273,7 +273,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 243,
+      "total_items": 241,
       "meat_items": [
         {
           "product_id": 477571,
@@ -345,18 +345,6 @@
           "stock": 1.0,
           "price_was": "3.69",
           "price_now": "2.21",
-          "expires": "2027-01-01"
-        },
-        {
-          "product_id": 619330,
-          "title": "AH Gegrilde halve kip sweet chili",
-          "brand": "AH",
-          "size": "ca. 780 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "10.44",
-          "price_now": "6.26",
           "expires": "2027-01-01"
         },
         {
@@ -1234,18 +1222,6 @@
           "expires": "2027-01-02"
         },
         {
-          "product_id": 531882,
-          "title": "AH Scharrel kipborrelhapjes gemarineerd",
-          "brand": "AH",
-          "size": "900 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 3.0,
-          "price_was": "6.25",
-          "price_now": "3.94",
-          "expires": "2027-01-02"
-        },
-        {
           "product_id": 589124,
           "title": "AH Scharrel kipdijfiletblokjes",
           "brand": "AH",
@@ -1315,6 +1291,18 @@
           "stock": 2.0,
           "price_was": "4.99",
           "price_now": "2.99",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 531882,
+          "title": "AH Scharrel kipborrelhapjes gemarineerd",
+          "brand": "AH",
+          "size": "900 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "6.25",
+          "price_now": "3.94",
           "expires": "2027-01-02"
         },
         {
