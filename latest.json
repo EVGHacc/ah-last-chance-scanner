@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2027-01-01T19:10:00+01:00",
-  "started_at": "2027-01-01T19:11:17.967864+01:00",
-  "completed_at": "2027-01-01T19:11:21.103140+01:00",
-  "delay_seconds": 77,
+  "scheduled_at": "2027-01-01T19:15:00+01:00",
+  "started_at": "2027-01-01T19:16:13.278789+01:00",
+  "completed_at": "2027-01-01T19:16:16.116422+01:00",
+  "delay_seconds": 73,
   "late": false,
   "status": "OK",
   "stores": [
@@ -285,7 +285,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 271,
+      "total_items": 274,
       "meat_items": [
         {
           "product_id": 565727,
@@ -390,7 +390,7 @@
           "size": "300 g",
           "category": "Vlees",
           "discount_pct": 40.0,
-          "stock": 25.0,
+          "stock": 26.0,
           "price_was": "4.99",
           "price_now": "2.51",
           "expires": "2027-01-02"
@@ -444,6 +444,18 @@
           "expires": "2027-01-02"
         },
         {
+          "product_id": 533081,
+          "title": "AH Kipfilethaasjes",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 4.0,
+          "price_was": "5.79",
+          "price_now": "4.34",
+          "expires": "2027-01-02"
+        },
+        {
           "product_id": 531881,
           "title": "AH Scharrel kipborrelhapjes",
           "brand": "AH",
@@ -453,6 +465,18 @@
           "stock": 3.0,
           "price_was": "6.20",
           "price_now": "3.90",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 600463,
+          "title": "AH Biologisch Kipfiletreepjes",
+          "brand": "AH Biologisch",
+          "size": "250 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "7.99",
+          "price_now": "5.99",
           "expires": "2027-01-02"
         },
         {
@@ -836,7 +860,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 161,
+      "total_items": 135,
       "meat_items": [
         {
           "product_id": 165535,
@@ -860,54 +884,6 @@
           "stock": 5.0,
           "price_was": "3.69",
           "price_now": "1.11",
-          "expires": "2027-01-01"
-        },
-        {
-          "product_id": 425152,
-          "title": "AH Excellent Mini runder chipolataworstje",
-          "brand": "AH Excellent",
-          "size": "7 stuks",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "3.49",
-          "price_now": "1.05",
-          "expires": "2027-01-01"
-        },
-        {
-          "product_id": 436917,
-          "title": "AH Kipgehakt naturel",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2027-01-01"
-        },
-        {
-          "product_id": 118056,
-          "title": "AH Excellent Filetrollade",
-          "brand": "AH Excellent",
-          "size": "ca. 770 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "9.99",
-          "price_now": "3.00",
-          "expires": "2027-01-01"
-        },
-        {
-          "product_id": 619310,
-          "title": "AH Greenfields Greenfields flat iron steak",
-          "brand": "AH Greenfields",
-          "size": "ca. 180 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "6.99",
-          "price_now": "2.10",
           "expires": "2027-01-01"
         },
         {
@@ -947,27 +923,27 @@
           "expires": "2027-01-01"
         },
         {
-          "product_id": 446322,
-          "title": "AH Excellent Mini cordon bleu",
-          "brand": "AH Excellent",
-          "size": "6 stuks",
+          "product_id": 619310,
+          "title": "AH Greenfields Greenfields flat iron steak",
+          "brand": "AH Greenfields",
+          "size": "ca. 180 g",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 1.0,
-          "price_was": "3.29",
-          "price_now": "0.99",
+          "price_was": "6.99",
+          "price_now": "2.10",
           "expires": "2027-01-01"
         },
         {
-          "product_id": 123836,
-          "title": "AH Kogelbiefstuk",
+          "product_id": 436917,
+          "title": "AH Kipgehakt naturel",
           "brand": "AH",
-          "size": "ca. 270 g",
+          "size": "300 g",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 1.0,
-          "price_was": "9.86",
-          "price_now": "2.96",
+          "price_was": "3.99",
+          "price_now": "1.20",
           "expires": "2027-01-01"
         },
         {
@@ -992,30 +968,6 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "2.10",
-          "expires": "2027-01-01"
-        },
-        {
-          "product_id": 232236,
-          "title": "AH Excellent Reebiefstuk",
-          "brand": "AH Excellent",
-          "size": "ca. 240 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "14.39",
-          "price_now": "4.32",
-          "expires": "2027-01-01"
-        },
-        {
-          "product_id": 403015,
-          "title": "AH Excellent Mini varken chipolataworstje",
-          "brand": "AH Excellent",
-          "size": "8 stuks",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "2.79",
-          "price_now": "0.84",
           "expires": "2027-01-01"
         },
         {
@@ -1175,18 +1127,6 @@
           "expires": "2027-01-07"
         },
         {
-          "product_id": 602131,
-          "title": "AH Excellent Luxe coquilleschelp",
-          "brand": "AH Excellent",
-          "size": "220 g",
-          "category": "Vis",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "7.99",
-          "price_now": "4.79",
-          "expires": "2027-01-01"
-        },
-        {
           "product_id": 570903,
           "title": "AH Panini ham kaas",
           "brand": "AH",
@@ -1222,54 +1162,6 @@
           "stock": 5.0,
           "price_was": "3.69",
           "price_now": "1.11",
-          "expires": "2027-01-01"
-        },
-        {
-          "product_id": 425152,
-          "title": "AH Excellent Mini runder chipolataworstje",
-          "brand": "AH Excellent",
-          "size": "7 stuks",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "3.49",
-          "price_now": "1.05",
-          "expires": "2027-01-01"
-        },
-        {
-          "product_id": 436917,
-          "title": "AH Kipgehakt naturel",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2027-01-01"
-        },
-        {
-          "product_id": 118056,
-          "title": "AH Excellent Filetrollade",
-          "brand": "AH Excellent",
-          "size": "ca. 770 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "9.99",
-          "price_now": "3.00",
-          "expires": "2027-01-01"
-        },
-        {
-          "product_id": 619310,
-          "title": "AH Greenfields Greenfields flat iron steak",
-          "brand": "AH Greenfields",
-          "size": "ca. 180 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "6.99",
-          "price_now": "2.10",
           "expires": "2027-01-01"
         },
         {
@@ -1309,27 +1201,27 @@
           "expires": "2027-01-01"
         },
         {
-          "product_id": 446322,
-          "title": "AH Excellent Mini cordon bleu",
-          "brand": "AH Excellent",
-          "size": "6 stuks",
+          "product_id": 619310,
+          "title": "AH Greenfields Greenfields flat iron steak",
+          "brand": "AH Greenfields",
+          "size": "ca. 180 g",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 1.0,
-          "price_was": "3.29",
-          "price_now": "0.99",
+          "price_was": "6.99",
+          "price_now": "2.10",
           "expires": "2027-01-01"
         },
         {
-          "product_id": 123836,
-          "title": "AH Kogelbiefstuk",
+          "product_id": 436917,
+          "title": "AH Kipgehakt naturel",
           "brand": "AH",
-          "size": "ca. 270 g",
+          "size": "300 g",
           "category": "Vlees",
           "discount_pct": 70.0,
           "stock": 1.0,
-          "price_was": "9.86",
-          "price_now": "2.96",
+          "price_was": "3.99",
+          "price_now": "1.20",
           "expires": "2027-01-01"
         },
         {
@@ -1354,30 +1246,6 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "2.10",
-          "expires": "2027-01-01"
-        },
-        {
-          "product_id": 232236,
-          "title": "AH Excellent Reebiefstuk",
-          "brand": "AH Excellent",
-          "size": "ca. 240 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "14.39",
-          "price_now": "4.32",
-          "expires": "2027-01-01"
-        },
-        {
-          "product_id": 403015,
-          "title": "AH Excellent Mini varken chipolataworstje",
-          "brand": "AH Excellent",
-          "size": "8 stuks",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "2.79",
-          "price_now": "0.84",
           "expires": "2027-01-01"
         },
         {
@@ -1986,7 +1854,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 183,
+      "total_items": 187,
       "meat_items": [
         {
           "product_id": 425152,
