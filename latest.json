@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2027-01-01T18:30:00+01:00",
-  "started_at": "2027-01-01T18:31:32.187991+01:00",
-  "completed_at": "2027-01-01T18:31:35.669037+01:00",
-  "delay_seconds": 92,
+  "scheduled_at": "2027-01-01T18:35:00+01:00",
+  "started_at": "2027-01-01T18:36:19.095317+01:00",
+  "completed_at": "2027-01-01T18:36:22.315186+01:00",
+  "delay_seconds": 79,
   "late": false,
   "status": "OK",
   "stores": [
@@ -273,7 +273,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 241,
+      "total_items": 247,
       "meat_items": [
         {
           "product_id": 565727,
@@ -1878,7 +1878,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 168,
+      "total_items": 172,
       "meat_items": [
         {
           "product_id": 425152,
@@ -2025,6 +2025,18 @@
           "expires": "2027-01-02"
         },
         {
+          "product_id": 436760,
+          "title": "AH Biologisch Varkensbraadworst",
+          "brand": "AH Biologisch",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 6.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
+          "expires": "2027-01-02"
+        },
+        {
           "product_id": 123833,
           "title": "AH Biefstuk 2 stuks",
           "brand": "AH",
@@ -2070,6 +2082,18 @@
           "stock": 3.0,
           "price_was": "3.99",
           "price_now": "2.99",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 589094,
+          "title": "AH Scharrel kipburger 4 stuks",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "5.49",
+          "price_now": "4.12",
           "expires": "2027-01-02"
         },
         {
@@ -2121,6 +2145,18 @@
           "expires": "2027-01-02"
         },
         {
+          "product_id": 533085,
+          "title": "AH Scharrel kipburger 2 stuks",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "2.99",
+          "price_now": "2.24",
+          "expires": "2027-01-02"
+        },
+        {
           "product_id": 166839,
           "title": "AH Mergpijp",
           "brand": "AH",
@@ -2154,6 +2190,18 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "5.24",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 620856,
+          "title": "AH Biologisch Kipburger gepaneerd",
+          "brand": "AH Biologisch",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.49",
+          "price_now": "3.37",
           "expires": "2027-01-02"
         },
         {
