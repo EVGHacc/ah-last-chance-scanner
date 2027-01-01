@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2027-01-01T17:40:00+01:00",
-  "started_at": "2027-01-01T17:41:16.671623+01:00",
-  "completed_at": "2027-01-01T17:41:21.174131+01:00",
-  "delay_seconds": 76,
+  "scheduled_at": "2027-01-01T17:45:00+01:00",
+  "started_at": "2027-01-01T17:46:14.464664+01:00",
+  "completed_at": "2027-01-01T17:46:17.371602+01:00",
+  "delay_seconds": 74,
   "late": false,
   "status": "OK",
   "stores": [
@@ -803,18 +803,6 @@
           "expires": "2027-01-01"
         },
         {
-          "product_id": 436917,
-          "title": "AH Kipgehakt naturel",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 5.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
-          "expires": "2027-01-01"
-        },
-        {
           "product_id": 425152,
           "title": "AH Excellent Mini runder chipolataworstje",
           "brand": "AH Excellent",
@@ -836,6 +824,18 @@
           "stock": 3.0,
           "price_was": "9.86",
           "price_now": "5.92",
+          "expires": "2027-01-01"
+        },
+        {
+          "product_id": 436917,
+          "title": "AH Kipgehakt naturel",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 3.0,
+          "price_was": "3.99",
+          "price_now": "2.39",
           "expires": "2027-01-01"
         },
         {
@@ -1012,10 +1012,10 @@
           "brand": "AH",
           "size": "225 g",
           "category": "Vlees",
-          "discount_pct": 25.0,
+          "discount_pct": 40.0,
           "stock": 1.0,
           "price_was": "3.99",
-          "price_now": "2.99",
+          "price_now": "2.39",
           "expires": "2027-01-02"
         },
         {
@@ -1159,7 +1159,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 183,
+      "total_items": 189,
       "meat_items": [
         {
           "product_id": 531864,
@@ -1399,18 +1399,6 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "5.24",
-          "expires": "2027-01-02"
-        },
-        {
-          "product_id": 561331,
-          "title": "AH Gemengd gehakt",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "3.59",
-          "price_now": "2.69",
           "expires": "2027-01-02"
         },
         {
@@ -1674,7 +1662,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 126,
+      "total_items": 125,
       "meat_items": [
         {
           "product_id": 531864,
