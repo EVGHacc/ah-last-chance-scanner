@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2027-01-01T18:20:00+01:00",
-  "started_at": "2027-01-01T18:21:17.358936+01:00",
-  "completed_at": "2027-01-01T18:21:20.448255+01:00",
-  "delay_seconds": 77,
+  "scheduled_at": "2027-01-01T18:25:00+01:00",
+  "started_at": "2027-01-01T18:26:25.088494+01:00",
+  "completed_at": "2027-01-01T18:26:28.621546+01:00",
+  "delay_seconds": 85,
   "late": false,
   "status": "OK",
   "stores": [
@@ -752,7 +752,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 182,
+      "total_items": 181,
       "meat_items": [
         {
           "product_id": 165535,
@@ -1121,7 +1121,7 @@
           "size": "220 g",
           "category": "Vis",
           "discount_pct": 40.0,
-          "stock": 2.0,
+          "stock": 1.0,
           "price_was": "7.99",
           "price_now": "4.79",
           "expires": "2027-01-01"
@@ -1291,7 +1291,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 214,
+      "total_items": 213,
       "meat_items": [
         {
           "product_id": 531864,
@@ -1438,18 +1438,6 @@
           "expires": "2027-01-02"
         },
         {
-          "product_id": 187593,
-          "title": "AH Greenfields Beefburger jalapeno 2 stuks",
-          "brand": "AH Greenfields",
-          "size": "2 stuks",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "4.99",
-          "price_now": "2.99",
-          "expires": "2027-01-02"
-        },
-        {
           "product_id": 531882,
           "title": "AH Scharrel kipborrelhapjes gemarineerd",
           "brand": "AH",
@@ -1522,18 +1510,6 @@
           "expires": "2027-01-02"
         },
         {
-          "product_id": 621981,
-          "title": "AH Excellent Wagyu gehakt",
-          "brand": "AH Excellent",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "5.24",
-          "expires": "2027-01-02"
-        },
-        {
           "product_id": 477567,
           "title": "AH Biologisch Krokante kipfiletschnitzel",
           "brand": "AH Biologisch",
@@ -1543,6 +1519,18 @@
           "stock": 1.0,
           "price_was": "5.99",
           "price_now": "4.49",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 187593,
+          "title": "AH Greenfields Beefburger jalapeno 2 stuks",
+          "brand": "AH Greenfields",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.99",
+          "price_now": "2.99",
           "expires": "2027-01-02"
         },
         {
@@ -1842,7 +1830,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 159,
+      "total_items": 164,
       "meat_items": [
         {
           "product_id": 425152,
@@ -1941,6 +1929,18 @@
           "expires": "2027-01-01"
         },
         {
+          "product_id": 531858,
+          "title": "AH Scharrel kippensoeppakket met groente",
+          "brand": "AH",
+          "size": "ca. 600 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 3.0,
+          "price_was": "4.61",
+          "price_now": "2.77",
+          "expires": "2027-01-02"
+        },
+        {
           "product_id": 589124,
           "title": "AH Scharrel kipdijfiletblokjes",
           "brand": "AH",
@@ -1977,6 +1977,18 @@
           "expires": "2027-01-02"
         },
         {
+          "product_id": 123833,
+          "title": "AH Biefstuk 2 stuks",
+          "brand": "AH",
+          "size": "ca. 275 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 6.0,
+          "price_was": "9.29",
+          "price_now": "6.97",
+          "expires": "2027-01-02"
+        },
+        {
           "product_id": 600463,
           "title": "AH Biologisch Kipfiletreepjes",
           "brand": "AH Biologisch",
@@ -2001,6 +2013,30 @@
           "expires": "2027-01-02"
         },
         {
+          "product_id": 436754,
+          "title": "AH Biologisch Rundertartaar",
+          "brand": "AH Biologisch",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "4.99",
+          "price_now": "3.74",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 187583,
+          "title": "AH Duitse biefstuk",
+          "brand": "AH",
+          "size": "2 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "4.25",
+          "price_now": "3.19",
+          "expires": "2027-01-02"
+        },
+        {
           "product_id": 531848,
           "title": "AH Scharrel kipdijfilet",
           "brand": "AH",
@@ -2010,6 +2046,18 @@
           "stock": 2.0,
           "price_was": "8.85",
           "price_now": "6.64",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 607369,
+          "title": "AH Excellent Mini biefstuk black angus gemarineerd",
+          "brand": "AH Excellent",
+          "size": "ca. 120 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.49",
+          "price_now": "3.37",
           "expires": "2027-01-02"
         },
         {
