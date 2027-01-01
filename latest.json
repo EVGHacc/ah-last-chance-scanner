@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2027-01-01T17:50:00+01:00",
-  "started_at": "2027-01-01T17:51:31.151672+01:00",
-  "completed_at": "2027-01-01T17:51:34.754227+01:00",
-  "delay_seconds": 91,
+  "scheduled_at": "2027-01-01T17:55:00+01:00",
+  "started_at": "2027-01-01T17:56:15.662225+01:00",
+  "completed_at": "2027-01-01T17:56:19.061353+01:00",
+  "delay_seconds": 75,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 186,
+      "total_items": 185,
       "meat_items": [
         {
           "product_id": 477571,
@@ -109,18 +109,6 @@
           "expires": "2027-01-02"
         },
         {
-          "product_id": 531884,
-          "title": "AH Scharrel kipkluifjes gemarineerd",
-          "brand": "AH",
-          "size": "500 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "3.89",
-          "price_now": "2.17",
-          "expires": "2027-01-02"
-        },
-        {
           "product_id": 199330,
           "title": "AH Runderhart",
           "brand": "AH",
@@ -178,6 +166,18 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "5.24",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 531884,
+          "title": "AH Scharrel kipkluifjes gemarineerd",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.89",
+          "price_now": "2.17",
           "expires": "2027-01-02"
         },
         {
@@ -285,7 +285,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 239,
+      "total_items": 245,
       "meat_items": [
         {
           "product_id": 477571,
@@ -1282,18 +1282,6 @@
           "expires": "2027-01-02"
         },
         {
-          "product_id": 620805,
-          "title": "AH Ovenschotel sticky bites sweet garlic",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "6.99",
-          "price_now": "5.24",
-          "expires": "2027-01-02"
-        },
-        {
           "product_id": 620812,
           "title": "AH Ovenschotel scharrel kipfilet Koreaans",
           "brand": "AH",
@@ -1382,6 +1370,18 @@
           "title": "AH Ovenschotel kipdijfilet Aziatische stijl",
           "brand": "AH",
           "size": "355 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "5.24",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 620805,
+          "title": "AH Ovenschotel sticky bites sweet garlic",
+          "brand": "AH",
+          "size": "300 g",
           "category": "Vlees",
           "discount_pct": 25.0,
           "stock": 1.0,
@@ -1686,7 +1686,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 156,
+      "total_items": 154,
       "meat_items": [
         {
           "product_id": 531864,
