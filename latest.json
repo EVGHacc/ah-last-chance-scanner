@@ -1,7 +1,7 @@
 {
-  "scheduled_at": "2027-01-01T17:30:00+01:00",
-  "started_at": "2027-01-01T17:31:20.943017+01:00",
-  "completed_at": "2027-01-01T17:31:24.542187+01:00",
+  "scheduled_at": "2027-01-01T17:35:00+01:00",
+  "started_at": "2027-01-01T17:36:20.989040+01:00",
+  "completed_at": "2027-01-01T17:36:24.098164+01:00",
   "delay_seconds": 80,
   "late": false,
   "status": "OK",
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 189,
+      "total_items": 188,
       "meat_items": [
         {
           "product_id": 477571,
@@ -716,7 +716,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 187,
+      "total_items": 186,
       "meat_items": [
         {
           "product_id": 165535,
@@ -1159,7 +1159,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 186,
+      "total_items": 183,
       "meat_items": [
         {
           "product_id": 531864,
@@ -1207,18 +1207,6 @@
           "stock": 1.0,
           "price_was": "2.39",
           "price_now": "1.43",
-          "expires": "2027-01-01"
-        },
-        {
-          "product_id": 212143,
-          "title": "AH Runderreepjes naturel",
-          "brand": "AH",
-          "size": "350 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "8.75",
-          "price_now": "5.25",
           "expires": "2027-01-01"
         },
         {
@@ -1504,7 +1492,7 @@
           "size": "150 g",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 4.0,
+          "stock": 3.0,
           "price_was": "3.99",
           "price_now": "2.99",
           "expires": "2027-01-04"
@@ -1640,6 +1628,18 @@
           "price_was": "4.33",
           "price_now": "3.25",
           "expires": "2027-01-02"
+        },
+        {
+          "product_id": 599394,
+          "title": "Bolletje Bagel crackers sesam",
+          "brand": "Bolletje",
+          "size": "225 g",
+          "category": "Bakkerij",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "2.89",
+          "price_now": "0.87",
+          "expires": "2027-01-01"
         }
       ],
       "meat70": [
@@ -1654,6 +1654,18 @@
           "price_was": "3.69",
           "price_now": "1.11",
           "expires": "2027-01-01"
+        },
+        {
+          "product_id": 599394,
+          "title": "Bolletje Bagel crackers sesam",
+          "brand": "Bolletje",
+          "size": "225 g",
+          "category": "Bakkerij",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "2.89",
+          "price_now": "0.87",
+          "expires": "2027-01-01"
         }
       ],
       "error": ""
@@ -1662,7 +1674,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 126,
+      "total_items": 127,
       "meat_items": [
         {
           "product_id": 531864,
