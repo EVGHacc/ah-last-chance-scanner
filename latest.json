@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2027-01-01T19:20:00+01:00",
-  "started_at": "2027-01-01T19:21:28.070784+01:00",
-  "completed_at": "2027-01-01T19:21:31.404231+01:00",
-  "delay_seconds": 88,
+  "scheduled_at": "2027-01-01T19:25:00+01:00",
+  "started_at": "2027-01-01T19:26:29.216190+01:00",
+  "completed_at": "2027-01-01T19:26:32.294229+01:00",
+  "delay_seconds": 89,
   "late": false,
   "status": "OK",
   "stores": [
@@ -285,7 +285,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 276,
+      "total_items": 280,
       "meat_items": [
         {
           "product_id": 565727,
@@ -456,6 +456,18 @@
           "expires": "2027-01-02"
         },
         {
+          "product_id": 619347,
+          "title": "AH Scharrel kipbraadworsten 2 stuks",
+          "brand": "AH",
+          "size": "150 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 4.0,
+          "price_was": "1.99",
+          "price_now": "1.49",
+          "expires": "2027-01-02"
+        },
+        {
           "product_id": 206907,
           "title": "AH Excellent Gourmschotel populair",
           "brand": "AH Excellent",
@@ -465,6 +477,18 @@
           "stock": 4.0,
           "price_was": "8.99",
           "price_now": "6.74",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 533084,
+          "title": "AH Scharrel kip shoarma",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 4.0,
+          "price_was": "5.79",
+          "price_now": "4.34",
           "expires": "2027-01-02"
         },
         {
@@ -513,6 +537,30 @@
           "stock": 1.0,
           "price_was": "9.29",
           "price_now": "6.97",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 531885,
+          "title": "AH Scharrel kipgehaktballetjes",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.99",
+          "price_now": "2.99",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 531857,
+          "title": "AH Scharrel kippenlevertjes",
+          "brand": "AH",
+          "size": "ca. 400 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "2.69",
+          "price_now": "2.02",
           "expires": "2027-01-02"
         },
         {
