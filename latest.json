@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2027-01-01T19:25:00+01:00",
-  "started_at": "2027-01-01T19:26:29.216190+01:00",
-  "completed_at": "2027-01-01T19:26:32.294229+01:00",
-  "delay_seconds": 89,
+  "scheduled_at": "2027-01-01T19:30:00+01:00",
+  "started_at": "2027-01-01T19:31:18.021347+01:00",
+  "completed_at": "2027-01-01T19:31:20.887418+01:00",
+  "delay_seconds": 78,
   "late": false,
   "status": "OK",
   "stores": [
@@ -285,7 +285,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 280,
+      "total_items": 284,
       "meat_items": [
         {
           "product_id": 565727,
@@ -393,6 +393,30 @@
           "stock": 26.0,
           "price_was": "4.99",
           "price_now": "2.51",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 531872,
+          "title": "AH Scharrel kipburger gepaneerd 4 stuks",
+          "brand": "AH",
+          "size": "400 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 6.0,
+          "price_was": "5.49",
+          "price_now": "3.29",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 619348,
+          "title": "AH Scharrel kipblokjes paprika",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 5.0,
+          "price_was": "3.69",
+          "price_now": "2.21",
           "expires": "2027-01-02"
         },
         {
@@ -528,6 +552,18 @@
           "expires": "2027-01-02"
         },
         {
+          "product_id": 620856,
+          "title": "AH Biologisch Kipburger gepaneerd",
+          "brand": "AH Biologisch",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.49",
+          "price_now": "3.37",
+          "expires": "2027-01-02"
+        },
+        {
           "product_id": 123833,
           "title": "AH Biefstuk 2 stuks",
           "brand": "AH",
@@ -537,6 +573,18 @@
           "stock": 1.0,
           "price_was": "9.29",
           "price_now": "6.97",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 170960,
+          "title": "AH Excellent Scharrel kip kerststerren en bomen",
+          "brand": "AH Excellent",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "2.49",
+          "price_now": "1.87",
           "expires": "2027-01-02"
         },
         {
@@ -935,6 +983,18 @@
       "total_items": 135,
       "meat_items": [
         {
+          "product_id": 561333,
+          "title": "AH Gemengd gehakt",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 25.0,
+          "price_was": "4.59",
+          "price_now": "0.90",
+          "expires": "2027-01-01"
+        },
+        {
           "product_id": 165535,
           "title": "AH Scharrel kipfilet gerookt",
           "brand": "AH",
@@ -944,6 +1004,18 @@
           "stock": 6.0,
           "price_was": "2.88",
           "price_now": "0.86",
+          "expires": "2027-01-01"
+        },
+        {
+          "product_id": 533080,
+          "title": "AH Scharrel kipfilet blokjes",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 5.0,
+          "price_was": "4.99",
+          "price_now": "1.26",
           "expires": "2027-01-01"
         },
         {
@@ -980,6 +1052,18 @@
           "stock": 2.0,
           "price_was": "3.65",
           "price_now": "1.10",
+          "expires": "2027-01-01"
+        },
+        {
+          "product_id": 379459,
+          "title": "AH Excellent Mini scharrel kiphaasjes gemarineerd",
+          "brand": "AH Excellent",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "4.39",
+          "price_now": "1.32",
           "expires": "2027-01-01"
         },
         {
@@ -1043,15 +1127,15 @@
           "expires": "2027-01-01"
         },
         {
-          "product_id": 561333,
-          "title": "AH Gemengd gehakt",
-          "brand": "AH",
-          "size": "500 g",
+          "product_id": 519409,
+          "title": "Wahid Halal kipmerguez",
+          "brand": "Wahid",
+          "size": "per stuk",
           "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 25.0,
-          "price_was": "4.59",
-          "price_now": "1.79",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.99",
+          "price_now": "1.50",
           "expires": "2027-01-01"
         },
         {
@@ -1064,42 +1148,6 @@
           "stock": 6.0,
           "price_was": "5.49",
           "price_now": "3.29",
-          "expires": "2027-01-01"
-        },
-        {
-          "product_id": 533080,
-          "title": "AH Scharrel kipfilet blokjes",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 5.0,
-          "price_was": "4.99",
-          "price_now": "2.51",
-          "expires": "2027-01-01"
-        },
-        {
-          "product_id": 379459,
-          "title": "AH Excellent Mini scharrel kiphaasjes gemarineerd",
-          "brand": "AH Excellent",
-          "size": "200 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "4.39",
-          "price_now": "2.63",
-          "expires": "2027-01-01"
-        },
-        {
-          "product_id": 519409,
-          "title": "Wahid Halal kipmerguez",
-          "brand": "Wahid",
-          "size": "per stuk",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "4.99",
-          "price_now": "2.99",
           "expires": "2027-01-01"
         },
         {
@@ -1213,6 +1261,18 @@
       ],
       "meat70": [
         {
+          "product_id": 561333,
+          "title": "AH Gemengd gehakt",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 25.0,
+          "price_was": "4.59",
+          "price_now": "0.90",
+          "expires": "2027-01-01"
+        },
+        {
           "product_id": 165535,
           "title": "AH Scharrel kipfilet gerookt",
           "brand": "AH",
@@ -1222,6 +1282,18 @@
           "stock": 6.0,
           "price_was": "2.88",
           "price_now": "0.86",
+          "expires": "2027-01-01"
+        },
+        {
+          "product_id": 533080,
+          "title": "AH Scharrel kipfilet blokjes",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 5.0,
+          "price_was": "4.99",
+          "price_now": "1.26",
           "expires": "2027-01-01"
         },
         {
@@ -1258,6 +1330,18 @@
           "stock": 2.0,
           "price_was": "3.65",
           "price_now": "1.10",
+          "expires": "2027-01-01"
+        },
+        {
+          "product_id": 379459,
+          "title": "AH Excellent Mini scharrel kiphaasjes gemarineerd",
+          "brand": "AH Excellent",
+          "size": "200 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "4.39",
+          "price_now": "1.32",
           "expires": "2027-01-01"
         },
         {
@@ -1318,6 +1402,18 @@
           "stock": 1.0,
           "price_was": "6.99",
           "price_now": "2.10",
+          "expires": "2027-01-01"
+        },
+        {
+          "product_id": 519409,
+          "title": "Wahid Halal kipmerguez",
+          "brand": "Wahid",
+          "size": "per stuk",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.99",
+          "price_now": "1.50",
           "expires": "2027-01-01"
         },
         {
@@ -1926,7 +2022,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 189,
+      "total_items": 188,
       "meat_items": [
         {
           "product_id": 425152,
