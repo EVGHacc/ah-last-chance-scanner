@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2027-01-02T20:50:00+01:00",
-  "started_at": "2027-01-02T20:51:36.900748+01:00",
-  "completed_at": "2027-01-02T20:51:40.441762+01:00",
-  "delay_seconds": 96,
+  "scheduled_at": "2027-01-02T20:55:00+01:00",
+  "started_at": "2027-01-02T20:56:16.709468+01:00",
+  "completed_at": "2027-01-02T20:56:20.336479+01:00",
+  "delay_seconds": 76,
   "late": false,
   "status": "OK",
   "stores": [
@@ -1842,7 +1842,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 192,
+      "total_items": 193,
       "meat_items": [
         {
           "product_id": 589124,
@@ -2022,6 +2022,18 @@
           "stock": 5.0,
           "price_was": "4.99",
           "price_now": "3.74",
+          "expires": "2027-01-03"
+        },
+        {
+          "product_id": 620809,
+          "title": "AH Ovenschotel scharrel kiphaasjes tandoori",
+          "brand": "AH",
+          "size": "370 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 3.0,
+          "price_was": "6.99",
+          "price_now": "5.24",
           "expires": "2027-01-03"
         },
         {
