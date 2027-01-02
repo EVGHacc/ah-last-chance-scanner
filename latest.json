@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2027-01-02T20:25:00+01:00",
-  "started_at": "2027-01-02T20:26:34.414799+01:00",
-  "completed_at": "2027-01-02T20:26:38.954582+01:00",
-  "delay_seconds": 94,
+  "scheduled_at": "2027-01-02T20:30:00+01:00",
+  "started_at": "2027-01-02T20:31:33.519572+01:00",
+  "completed_at": "2027-01-02T20:31:36.768019+01:00",
+  "delay_seconds": 93,
   "late": false,
   "status": "OK",
   "stores": [
@@ -1123,7 +1123,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 250,
+      "total_items": 246,
       "meat_items": [
         {
           "product_id": 589124,
@@ -1270,18 +1270,6 @@
           "expires": "2027-01-03"
         },
         {
-          "product_id": 626381,
-          "title": "AH Scharrel kipdijfilet",
-          "brand": "AH",
-          "size": "240 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "3.85",
-          "price_now": "2.89",
-          "expires": "2027-01-03"
-        },
-        {
           "product_id": 425633,
           "title": "AH Varkensribeye naturel",
           "brand": "AH",
@@ -1366,6 +1354,18 @@
           "expires": "2027-01-03"
         },
         {
+          "product_id": 626381,
+          "title": "AH Scharrel kipdijfilet",
+          "brand": "AH",
+          "size": "240 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.85",
+          "price_now": "2.89",
+          "expires": "2027-01-03"
+        },
+        {
           "product_id": 628329,
           "title": "AH Excellent Hertengebraad",
           "brand": "AH Excellent",
@@ -1412,18 +1412,6 @@
           "price_was": "3.95",
           "price_now": "2.96",
           "expires": "2027-01-03"
-        },
-        {
-          "product_id": 531887,
-          "title": "AH Kalkoenfilet schnitzel",
-          "brand": "AH",
-          "size": "ca. 240 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "4.99",
-          "price_now": "1.50",
-          "expires": "2027-01-04"
         },
         {
           "product_id": 619320,
@@ -1612,7 +1600,7 @@
           "size": "ca. 260 g",
           "category": "Vis",
           "discount_pct": 70.0,
-          "stock": 6.0,
+          "stock": 4.0,
           "price_was": "9.99",
           "price_now": "3.00",
           "expires": "2027-01-02"
@@ -1836,25 +1824,13 @@
           "expires": "2027-01-02"
         },
         {
-          "product_id": 531887,
-          "title": "AH Kalkoenfilet schnitzel",
-          "brand": "AH",
-          "size": "ca. 240 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "4.99",
-          "price_now": "1.50",
-          "expires": "2027-01-04"
-        },
-        {
           "product_id": 628370,
           "title": "AH Excellent Zeebaarsfilet met zwarte knoflookboter",
           "brand": "AH Excellent",
           "size": "ca. 260 g",
           "category": "Vis",
           "discount_pct": 70.0,
-          "stock": 6.0,
+          "stock": 4.0,
           "price_was": "9.99",
           "price_now": "3.00",
           "expires": "2027-01-02"
@@ -1902,7 +1878,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 182,
+      "total_items": 185,
       "meat_items": [
         {
           "product_id": 589124,
@@ -2238,6 +2214,42 @@
           "stock": 4.0,
           "price_was": "8.49",
           "price_now": "5.09",
+          "expires": "2027-01-03"
+        },
+        {
+          "product_id": 587657,
+          "title": "AH Geelvintonijn",
+          "brand": "AH",
+          "size": "ca. 150 g",
+          "category": "Vis",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "5.69",
+          "price_now": "4.27",
+          "expires": "2027-01-03"
+        },
+        {
+          "product_id": 587664,
+          "title": "AH Zalmburger naturel",
+          "brand": "AH",
+          "size": "200 g",
+          "category": "Vis",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.49",
+          "price_now": "3.37",
+          "expires": "2027-01-03"
+        },
+        {
+          "product_id": 484538,
+          "title": "AH Zalmfilet op huid",
+          "brand": "AH",
+          "size": "ca. 170 g",
+          "category": "Vis",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "4.99",
+          "price_now": "3.74",
           "expires": "2027-01-03"
         },
         {
