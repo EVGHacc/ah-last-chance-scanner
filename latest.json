@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2027-01-02T20:00:00+01:00",
-  "started_at": "2027-01-02T20:01:27.878979+01:00",
-  "completed_at": "2027-01-02T20:01:30.233908+01:00",
-  "delay_seconds": 87,
+  "scheduled_at": "2027-01-02T20:05:00+01:00",
+  "started_at": "2027-01-02T20:06:34.864137+01:00",
+  "completed_at": "2027-01-02T20:06:38.199420+01:00",
+  "delay_seconds": 94,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 153,
+      "total_items": 154,
       "meat_items": [
         {
           "product_id": 531864,
@@ -55,7 +55,7 @@
           "size": "300 g",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 7.0,
+          "stock": 6.0,
           "price_was": "4.99",
           "price_now": "3.14",
           "expires": "2027-01-03"
@@ -1938,7 +1938,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 175,
+      "total_items": 180,
       "meat_items": [
         {
           "product_id": 589124,
@@ -2145,18 +2145,6 @@
           "expires": "2027-01-03"
         },
         {
-          "product_id": 426435,
-          "title": "AH Biefstukspiesjes tuinkruiden",
-          "brand": "AH",
-          "size": "ca. 300 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "9.99",
-          "price_now": "7.49",
-          "expires": "2027-01-03"
-        },
-        {
           "product_id": 571289,
           "title": "AH Chorizo braadworstjes",
           "brand": "AH",
@@ -2178,6 +2166,18 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.99",
+          "expires": "2027-01-03"
+        },
+        {
+          "product_id": 426435,
+          "title": "AH Biefstukspiesjes tuinkruiden",
+          "brand": "AH",
+          "size": "ca. 300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "9.99",
+          "price_now": "7.49",
           "expires": "2027-01-03"
         },
         {
