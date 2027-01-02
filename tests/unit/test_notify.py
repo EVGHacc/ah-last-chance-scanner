@@ -374,11 +374,16 @@ def test_knoppen_met_ondertekende_links(tmp_path, monkeypatch):
     assert ">Ja<" in html and ">Nee<" in html
 
 
-ZALMSALADE = 197614  # uitgesloten door de gebruiker
+ZALMSALADE = 197614  # 'nee' in de seed (Johma Zalm salade)
 
 
 def fish(pid, title):
     return Item(pid, title, "Johma", "175 g", "Vis", 70.0, 1, "4.15", "1.25", "2026-11-16")
+
+
+def _buttons(monkeypatch):
+    monkeypatch.setenv("BAKERY_URL", "https://w.example")
+    monkeypatch.setenv("BAKERY_LINK_SECRET", "geheim")
 
 
 def test_uitgesloten_product_geeft_geen_mail_en_andere_vis_wel(tmp_path):
@@ -391,13 +396,41 @@ def test_uitgesloten_product_geeft_geen_mail_en_andere_vis_wel(tmp_path):
     assert "(+1 / -0)" in m.sent[0]["subject"]
 
 
-def test_uitgesloten_product_uit_vorige_mail_wordt_niet_als_verdwenen_gemeld(tmp_path, monkeypatch):
-    from ah_scanner import excluded
+def test_niet_meer_laten_zien_geldt_voor_elke_categorie_zonder_extra_mail(tmp_path):
+    from ah_scanner import bakery
 
     m = Mailer()
-    sc = scan({1348: [item(1, "Kip"), fish(ZALMSALADE, "Johma Zalm salade")]})
-    with monkeypatch.context() as patch:
-        patch.setattr(excluded, "EXCLUDED", {})
-        run(sc, tmp_path, m)
-    assert "Zalm salade" in m.sent[0]["text"]
-    assert run(sc, tmp_path, m) == "none"
+    sc = scan({1348: [item(1, "Kip"), fish(5, "AH Zalmfilet")], 1463: [item(1, "Kip")]})
+    run(sc, tmp_path, m)
+    bakery.record(tmp_path, 1, "nee", "Kip")
+    assert run(sc, tmp_path, m) == "none"  # niet als 'verdwenen' gemeld
+    more = scan({1348: [item(1, "Kip"), fish(5, "AH Zalmfilet"), item(2, "Rund")]})
+    assert run(more, tmp_path, m) == "sent"
+    assert "Kip" not in m.sent[1]["text"] and "AH Zalmfilet" in m.sent[1]["text"]
+
+
+def test_elk_gewoon_product_heeft_een_knop_niet_meer_laten_zien(tmp_path, monkeypatch):
+    from ah_scanner import bakery
+
+    _buttons(monkeypatch)
+    m = Mailer()
+    sc = scan({1348: [item(1, "Kip & Co"), bread(KAISER, "AH Kaiserbroodjes")]})
+    run(sc, tmp_path, m)
+    html = m.sent[0]["html"]
+    assert html.count("Niet meer laten zien") == 2
+    assert html.count("d=nee") == 2 and "d=ja" not in html
+    assert bakery.sign("geheim", 1, "nee", "Kip & Co") in html
+
+
+def test_te_beoordelen_brood_houdt_alleen_ja_en_nee(tmp_path, monkeypatch):
+    _buttons(monkeypatch)
+    m = Mailer()
+    run(scan({1348: [bread(999, "AH Tijger wit heel")]}), tmp_path, m)
+    assert "Niet meer laten zien" not in m.sent[0]["html"]
+
+
+def test_geen_knop_zolang_de_links_niet_zijn_ingesteld(tmp_path, monkeypatch):
+    monkeypatch.delenv("BAKERY_URL", raising=False)
+    m = Mailer()
+    run(scan({1348: [item(1, "Kip")]}), tmp_path, m)
+    assert "Niet meer laten zien" not in m.sent[0]["html"]

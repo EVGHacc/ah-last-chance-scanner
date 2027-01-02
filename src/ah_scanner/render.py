@@ -171,7 +171,20 @@ def render_text(
     return "\n".join(lines) + _notes_text(scan, unread)
 
 
-def _card(offer: Offer, info: Enrichment | None, today: str | None) -> str:
+def _hide_button(item: Item) -> str:
+    choice = bakery.links(item.product_id, item.title)
+    if not choice:
+        return ""
+    return (
+        f'<div style="margin-top:8px"><a href="{escape(choice[1], quote=True)}" '
+        'style="display:inline-block;padding:6px 12px;border:1px solid #d0d5dd;border-radius:8px;'
+        'color:#475467;font-size:13px;text-decoration:none">Niet meer laten zien</a></div>'
+    )
+
+
+def _card(
+    offer: Offer, info: Enrichment | None, today: str | None, *, hideable: bool = True
+) -> str:
     e, item = escape, offer.item
     image = (
         f'<img src="{e(info.image_url, quote=True)}" width="120" alt="{e(item.title)}" '
@@ -241,6 +254,8 @@ def _card(offer: Offer, info: Enrichment | None, today: str | None) -> str:
         rows.append(
             f'<div style="font-size:12px;color:#475467"><b>Houdbaarheid:</b> {e(life)}</div>'
         )
+    if hideable:
+        rows.append(_hide_button(item))
     return (
         '<table role="presentation" width="100%" style="border:1px solid #e4e7ec;'
         f'border-radius:12px;margin:0 0 12px;padding:10px">{banner}<tr>'
@@ -267,7 +282,7 @@ def _review_html(
     ]
     for offer in pending:
         pid = offer.item.product_id
-        parts.append(_card(offer, _info(info, offer.item), today))
+        parts.append(_card(offer, _info(info, offer.item), today, hideable=False))
         stores = _review_stores(everything, pid)
         parts.append(f'<div style="font-size:13px;margin:-6px 0 6px">Bij: {e(stores)}</div>')
         choice = bakery.links(pid, offer.item.title)

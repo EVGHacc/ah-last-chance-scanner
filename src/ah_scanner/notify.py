@@ -9,7 +9,7 @@ from collections.abc import Callable
 from datetime import date
 from pathlib import Path
 
-from ah_scanner import bakery, excluded, offers, render
+from ah_scanner import bakery, offers, render
 from ah_scanner.enrich import Enrichment
 from ah_scanner.models import Item, ScanResult
 
@@ -103,17 +103,14 @@ REVIEW_KEY = "review"  # entry stond in de vorige mail nog ter beoordeling
 
 
 def _decided(previous: offers.Snapshot, decisions: dict[int, str]) -> offers.Snapshot:
-    """Vorige stand zonder Bakkerij-producten waarover inmiddels is beslist.
+    """Vorige stand zonder producten waarover inmiddels is beslist.
 
     ``nee``: niet als 'verdwenen' melden. ``ja`` na een beoordeling: telt nu als nieuwe aanbieding,
     zodat de eerstvolgende scan er een mail over stuurt.
     """
 
     def drop(entry: dict) -> bool:
-        item = entry.get("item") or {}
-        if not bakery.is_bakery(str(item.get("category") or "")):
-            return False
-        decision = decisions.get(item.get("product_id"))
+        decision = decisions.get((entry.get("item") or {}).get("product_id"))
         return decision == "nee" or (decision == "ja" and bool(entry.get(REVIEW_KEY)))
 
     return {key: entry for key, entry in previous.items() if not drop(entry)}
@@ -146,9 +143,7 @@ def notify(
         return "none"  # niets gelezen: geen basis om te vergelijken
     state = load_state(root)
     previous = state.get("items", {}) if state.get("day") == day.isoformat() else {}
-    previous = excluded.snapshot_without_excluded(previous)
     current, unread = offers.build_current(scan, previous)
-    current = excluded.without_excluded(current)
     decisions = bakery.load_decisions(root)
     current, review = bakery.classify(current, decisions)
     previous = _decided(previous, decisions)
