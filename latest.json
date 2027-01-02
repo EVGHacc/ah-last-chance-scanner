@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2027-01-02T19:45:00+01:00",
-  "started_at": "2027-01-02T19:46:12.721844+01:00",
-  "completed_at": "2027-01-02T19:46:17.313280+01:00",
-  "delay_seconds": 72,
+  "scheduled_at": "2027-01-02T19:50:00+01:00",
+  "started_at": "2027-01-02T19:51:18.752371+01:00",
+  "completed_at": "2027-01-02T19:51:22.395431+01:00",
+  "delay_seconds": 78,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 108,
+      "total_items": 148,
       "meat_items": [
         {
           "product_id": 531864,
@@ -213,20 +213,8 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 209,
+      "total_items": 204,
       "meat_items": [
-        {
-          "product_id": 533080,
-          "title": "AH Scharrel kipfilet blokjes",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 6.0,
-          "price_was": "4.99",
-          "price_now": "1.26",
-          "expires": "2027-01-02"
-        },
         {
           "product_id": 540556,
           "title": "AH Excellent Mini scharrel krokante kipburger",
@@ -240,15 +228,15 @@
           "expires": "2027-01-02"
         },
         {
-          "product_id": 533081,
-          "title": "AH Kipfilethaasjes",
+          "product_id": 533080,
+          "title": "AH Scharrel kipfilet blokjes",
           "brand": "AH",
           "size": "300 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 6.0,
-          "price_was": "5.79",
-          "price_now": "1.74",
+          "stock": 5.0,
+          "price_was": "4.99",
+          "price_now": "1.26",
           "expires": "2027-01-02"
         },
         {
@@ -348,18 +336,6 @@
           "expires": "2027-01-02"
         },
         {
-          "product_id": 561333,
-          "title": "AH Gemengd gehakt",
-          "brand": "AH",
-          "size": "500 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "4.59",
-          "price_now": "0.90",
-          "expires": "2027-01-02"
-        },
-        {
           "product_id": 531884,
           "title": "AH Scharrel kipkluifjes gemarineerd",
           "brand": "AH",
@@ -444,18 +420,6 @@
           "expires": "2027-01-02"
         },
         {
-          "product_id": 531885,
-          "title": "AH Scharrel kipgehaktballetjes",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2027-01-02"
-        },
-        {
           "product_id": 531881,
           "title": "AH Scharrel kipborrelhapjes",
           "brand": "AH",
@@ -477,6 +441,18 @@
           "stock": 1.0,
           "price_was": "2.69",
           "price_now": "0.81",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 533081,
+          "title": "AH Kipfilethaasjes",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.79",
+          "price_now": "1.74",
           "expires": "2027-01-02"
         },
         {
@@ -614,18 +590,6 @@
       ],
       "meat70": [
         {
-          "product_id": 533080,
-          "title": "AH Scharrel kipfilet blokjes",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 6.0,
-          "price_was": "4.99",
-          "price_now": "1.26",
-          "expires": "2027-01-02"
-        },
-        {
           "product_id": 540556,
           "title": "AH Excellent Mini scharrel krokante kipburger",
           "brand": "AH Excellent",
@@ -638,15 +602,15 @@
           "expires": "2027-01-02"
         },
         {
-          "product_id": 533081,
-          "title": "AH Kipfilethaasjes",
+          "product_id": 533080,
+          "title": "AH Scharrel kipfilet blokjes",
           "brand": "AH",
           "size": "300 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 6.0,
-          "price_was": "5.79",
-          "price_now": "1.74",
+          "stock": 5.0,
+          "price_was": "4.99",
+          "price_now": "1.26",
           "expires": "2027-01-02"
         },
         {
@@ -746,18 +710,6 @@
           "expires": "2027-01-02"
         },
         {
-          "product_id": 561333,
-          "title": "AH Gemengd gehakt",
-          "brand": "AH",
-          "size": "500 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "4.59",
-          "price_now": "0.90",
-          "expires": "2027-01-02"
-        },
-        {
           "product_id": 531884,
           "title": "AH Scharrel kipkluifjes gemarineerd",
           "brand": "AH",
@@ -842,18 +794,6 @@
           "expires": "2027-01-02"
         },
         {
-          "product_id": 531885,
-          "title": "AH Scharrel kipgehaktballetjes",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "3.99",
-          "price_now": "1.20",
-          "expires": "2027-01-02"
-        },
-        {
           "product_id": 531881,
           "title": "AH Scharrel kipborrelhapjes",
           "brand": "AH",
@@ -875,6 +815,18 @@
           "stock": 1.0,
           "price_was": "2.69",
           "price_now": "0.81",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 533081,
+          "title": "AH Kipfilethaasjes",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "5.79",
+          "price_now": "1.74",
           "expires": "2027-01-02"
         },
         {
@@ -1231,7 +1183,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 211,
+      "total_items": 248,
       "meat_items": [
         {
           "product_id": 589124,
@@ -1810,6 +1762,18 @@
           "expires": "2027-01-04"
         },
         {
+          "product_id": 628488,
+          "title": "AH Desem focaccia flammkuchen-stijl",
+          "brand": "AH",
+          "size": "per stuk",
+          "category": "Bakkerij",
+          "discount_pct": 70.0,
+          "stock": 7.0,
+          "price_was": "1.49",
+          "price_now": "0.45",
+          "expires": "2027-01-02"
+        },
+        {
           "product_id": 570904,
           "title": "AH Panini caprese",
           "brand": "AH",
@@ -1968,6 +1932,18 @@
           "expires": "2027-01-02"
         },
         {
+          "product_id": 628488,
+          "title": "AH Desem focaccia flammkuchen-stijl",
+          "brand": "AH",
+          "size": "per stuk",
+          "category": "Bakkerij",
+          "discount_pct": 70.0,
+          "stock": 7.0,
+          "price_was": "1.49",
+          "price_now": "0.45",
+          "expires": "2027-01-02"
+        },
+        {
           "product_id": 570904,
           "title": "AH Panini caprese",
           "brand": "AH",
@@ -1986,7 +1962,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 145,
+      "total_items": 175,
       "meat_items": [
         {
           "product_id": 589124,
@@ -2347,6 +2323,18 @@
           "price_was": "2.99",
           "price_now": "0.90",
           "expires": "2027-01-02"
+        },
+        {
+          "product_id": 230734,
+          "title": "Ah kaiserbroodjes wit nat",
+          "brand": "AH",
+          "size": "per stuk",
+          "category": "Bakkerij",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "0.29",
+          "price_now": "0.09",
+          "expires": "2027-01-02"
         }
       ],
       "meat70": [
@@ -2540,6 +2528,18 @@
           "stock": 6.0,
           "price_was": "2.99",
           "price_now": "0.90",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 230734,
+          "title": "Ah kaiserbroodjes wit nat",
+          "brand": "AH",
+          "size": "per stuk",
+          "category": "Bakkerij",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "0.29",
+          "price_now": "0.09",
           "expires": "2027-01-02"
         }
       ],
