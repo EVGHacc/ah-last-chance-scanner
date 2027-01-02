@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2027-01-02T17:55:00+01:00",
-  "started_at": "2027-01-02T17:56:17.610005+01:00",
-  "completed_at": "2027-01-02T17:56:21.367541+01:00",
-  "delay_seconds": 77,
+  "scheduled_at": "2027-01-02T18:00:00+01:00",
+  "started_at": "2027-01-02T18:01:15.816203+01:00",
+  "completed_at": "2027-01-02T18:01:19.769895+01:00",
+  "delay_seconds": 75,
   "late": false,
   "status": "OK",
   "stores": [
@@ -104,7 +104,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 173,
+      "total_items": 172,
       "meat_items": [
         {
           "product_id": 531864,
@@ -299,18 +299,6 @@
           "expires": "2027-01-02"
         },
         {
-          "product_id": 531881,
-          "title": "AH Scharrel kipborrelhapjes",
-          "brand": "AH",
-          "size": "900 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "6.20",
-          "price_now": "3.12",
-          "expires": "2027-01-02"
-        },
-        {
           "product_id": 600463,
           "title": "AH Biologisch Kipfiletreepjes",
           "brand": "AH Biologisch",
@@ -356,6 +344,18 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.39",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 531881,
+          "title": "AH Scharrel kipborrelhapjes",
+          "brand": "AH",
+          "size": "900 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "6.20",
+          "price_now": "3.12",
           "expires": "2027-01-02"
         },
         {
@@ -834,7 +834,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 236,
+      "total_items": 233,
       "meat_items": [
         {
           "product_id": 397576,
@@ -885,18 +885,6 @@
           "expires": "2027-01-02"
         },
         {
-          "product_id": 533080,
-          "title": "AH Scharrel kipfilet blokjes",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 3.0,
-          "price_was": "4.99",
-          "price_now": "2.51",
-          "expires": "2027-01-02"
-        },
-        {
           "product_id": 620811,
           "title": "AH Ovenschotel kipfilet knoflook roomsaus",
           "brand": "AH",
@@ -906,6 +894,18 @@
           "stock": 2.0,
           "price_was": "6.99",
           "price_now": "4.19",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 533080,
+          "title": "AH Scharrel kipfilet blokjes",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 2.0,
+          "price_was": "4.99",
+          "price_now": "2.51",
           "expires": "2027-01-02"
         },
         {
@@ -1449,18 +1449,6 @@
           "expires": "2027-01-02"
         },
         {
-          "product_id": 415351,
-          "title": "AH Roerbak garnalen knoflook en rode peper",
-          "brand": "AH",
-          "size": "200g",
-          "category": "Vis",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "5.49",
-          "price_now": "3.29",
-          "expires": "2027-01-03"
-        },
-        {
           "product_id": 571234,
           "title": "AH Pangasiusfilet",
           "brand": "AH",
@@ -1577,7 +1565,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 111,
+      "total_items": 113,
       "meat_items": [
         {
           "product_id": 589124,
