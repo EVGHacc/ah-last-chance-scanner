@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2027-01-02T21:25:00+01:00",
-  "started_at": "2027-01-02T21:26:34.011594+01:00",
-  "completed_at": "2027-01-02T21:26:36.611372+01:00",
-  "delay_seconds": 94,
+  "scheduled_at": "2027-01-02T21:30:00+01:00",
+  "started_at": "2027-01-02T21:31:49.603156+01:00",
+  "completed_at": "2027-01-02T21:31:53.285046+01:00",
+  "delay_seconds": 109,
   "late": false,
   "status": "OK",
   "stores": [
@@ -189,7 +189,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 194,
+      "total_items": 192,
       "meat_items": [
         {
           "product_id": 533080,
@@ -222,21 +222,9 @@
           "size": "200 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 5.0,
+          "stock": 4.0,
           "price_was": "2.29",
           "price_now": "0.69",
-          "expires": "2027-01-02"
-        },
-        {
-          "product_id": 619348,
-          "title": "AH Scharrel kipblokjes paprika",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 4.0,
-          "price_was": "3.69",
-          "price_now": "1.11",
           "expires": "2027-01-02"
         },
         {
@@ -261,6 +249,18 @@
           "stock": 3.0,
           "price_was": "1.99",
           "price_now": "0.60",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 619348,
+          "title": "AH Scharrel kipblokjes paprika",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "3.69",
+          "price_now": "1.11",
           "expires": "2027-01-02"
         },
         {
@@ -548,21 +548,9 @@
           "size": "200 g",
           "category": "Vlees",
           "discount_pct": 70.0,
-          "stock": 5.0,
+          "stock": 4.0,
           "price_was": "2.29",
           "price_now": "0.69",
-          "expires": "2027-01-02"
-        },
-        {
-          "product_id": 619348,
-          "title": "AH Scharrel kipblokjes paprika",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 4.0,
-          "price_was": "3.69",
-          "price_now": "1.11",
           "expires": "2027-01-02"
         },
         {
@@ -587,6 +575,18 @@
           "stock": 3.0,
           "price_was": "1.99",
           "price_now": "0.60",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 619348,
+          "title": "AH Scharrel kipblokjes paprika",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 3.0,
+          "price_was": "3.69",
+          "price_now": "1.11",
           "expires": "2027-01-02"
         },
         {
@@ -764,7 +764,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 157,
+      "total_items": 155,
       "meat_items": [
         {
           "product_id": 189539,
@@ -1075,7 +1075,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 240,
+      "total_items": 237,
       "meat_items": [
         {
           "product_id": 589124,
