@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2027-01-02T19:20:00+01:00",
-  "started_at": "2027-01-02T19:21:16.029563+01:00",
-  "completed_at": "2027-01-02T19:21:18.381323+01:00",
-  "delay_seconds": 76,
+  "scheduled_at": "2027-01-02T19:25:00+01:00",
+  "started_at": "2027-01-02T19:26:30.872024+01:00",
+  "completed_at": "2027-01-02T19:26:33.436699+01:00",
+  "delay_seconds": 90,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,20 +10,8 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 101,
+      "total_items": 103,
       "meat_items": [
-        {
-          "product_id": 446322,
-          "title": "AH Excellent Mini cordon bleu",
-          "brand": "AH Excellent",
-          "size": "6 stuks",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "3.29",
-          "price_now": "0.99",
-          "expires": "2027-01-02"
-        },
         {
           "product_id": 619335,
           "title": "AH Scharrel sticky chicken teriyaki",
@@ -73,6 +61,30 @@
           "expires": "2027-01-02"
         },
         {
+          "product_id": 589120,
+          "title": "AH Kipgehakt naturel",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 5.0,
+          "price_was": "6.49",
+          "price_now": "4.87",
+          "expires": "2027-01-03"
+        },
+        {
+          "product_id": 621981,
+          "title": "AH Excellent Wagyu gehakt",
+          "brand": "AH Excellent",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "6.99",
+          "price_now": "5.24",
+          "expires": "2027-01-03"
+        },
+        {
           "product_id": 628329,
           "title": "AH Excellent Hertengebraad",
           "brand": "AH Excellent",
@@ -82,6 +94,18 @@
           "stock": 1.0,
           "price_was": "19.99",
           "price_now": "7.50",
+          "expires": "2027-01-03"
+        },
+        {
+          "product_id": 561331,
+          "title": "AH Gemengd gehakt",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.59",
+          "price_now": "2.69",
           "expires": "2027-01-03"
         },
         {
@@ -110,18 +134,6 @@
         }
       ],
       "meat70": [
-        {
-          "product_id": 446322,
-          "title": "AH Excellent Mini cordon bleu",
-          "brand": "AH Excellent",
-          "size": "6 stuks",
-          "category": "Vlees",
-          "discount_pct": 70.0,
-          "stock": 2.0,
-          "price_was": "3.29",
-          "price_now": "0.99",
-          "expires": "2027-01-02"
-        },
         {
           "product_id": 619335,
           "title": "AH Scharrel sticky chicken teriyaki",
@@ -1207,7 +1219,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 219,
+      "total_items": 218,
       "meat_items": [
         {
           "product_id": 589124,
@@ -1324,7 +1336,7 @@
           "size": "420 g",
           "category": "Vlees",
           "discount_pct": 40.0,
-          "stock": 2.0,
+          "stock": 1.0,
           "price_was": "6.99",
           "price_now": "4.19",
           "expires": "2027-01-02"
@@ -1974,7 +1986,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 138,
+      "total_items": 137,
       "meat_items": [
         {
           "product_id": 589124,
@@ -2145,18 +2157,6 @@
           "expires": "2027-01-03"
         },
         {
-          "product_id": 533080,
-          "title": "AH Scharrel kipfilet blokjes",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 4.0,
-          "price_was": "4.99",
-          "price_now": "3.14",
-          "expires": "2027-01-03"
-        },
-        {
           "product_id": 589120,
           "title": "AH Kipgehakt naturel",
           "brand": "AH",
@@ -2190,6 +2190,18 @@
           "stock": 2.0,
           "price_was": "9.99",
           "price_now": "7.49",
+          "expires": "2027-01-03"
+        },
+        {
+          "product_id": 533080,
+          "title": "AH Scharrel kipfilet blokjes",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "4.99",
+          "price_now": "3.14",
           "expires": "2027-01-03"
         },
         {
