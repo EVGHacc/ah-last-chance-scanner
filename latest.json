@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2027-01-02T20:15:00+01:00",
-  "started_at": "2027-01-02T20:16:13.224039+01:00",
-  "completed_at": "2027-01-02T20:16:16.117438+01:00",
-  "delay_seconds": 73,
+  "scheduled_at": "2027-01-02T20:20:00+01:00",
+  "started_at": "2027-01-02T20:21:36.536696+01:00",
+  "completed_at": "2027-01-02T20:21:39.479897+01:00",
+  "delay_seconds": 96,
   "late": false,
   "status": "OK",
   "stores": [
@@ -201,7 +201,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 201,
+      "total_items": 199,
       "meat_items": [
         {
           "product_id": 533080,
@@ -550,18 +550,6 @@
           "price_was": "3.19",
           "price_now": "2.39",
           "expires": "2027-01-09"
-        },
-        {
-          "product_id": 606103,
-          "title": "AH Kip grillworst snack",
-          "brand": "AH",
-          "size": "per stuk",
-          "category": "Bakkerij",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "1.59",
-          "price_now": "0.48",
-          "expires": "2027-01-02"
         }
       ],
       "meat70": [
@@ -815,18 +803,6 @@
           "stock": 1.0,
           "price_was": "4.15",
           "price_now": "1.25",
-          "expires": "2027-01-02"
-        },
-        {
-          "product_id": 606103,
-          "title": "AH Kip grillworst snack",
-          "brand": "AH",
-          "size": "per stuk",
-          "category": "Bakkerij",
-          "discount_pct": 70.0,
-          "stock": 3.0,
-          "price_was": "1.59",
-          "price_now": "0.48",
           "expires": "2027-01-02"
         }
       ],
@@ -1147,7 +1123,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 247,
+      "total_items": 250,
       "meat_items": [
         {
           "product_id": 589124,
