@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2027-01-02T18:15:00+01:00",
-  "started_at": "2027-01-02T18:16:19.989959+01:00",
-  "completed_at": "2027-01-02T18:16:24.379799+01:00",
-  "delay_seconds": 79,
+  "scheduled_at": "2027-01-02T18:20:00+01:00",
+  "started_at": "2027-01-02T18:21:25.458096+01:00",
+  "completed_at": "2027-01-02T18:21:29.348160+01:00",
+  "delay_seconds": 85,
   "late": false,
   "status": "OK",
   "stores": [
@@ -18,10 +18,22 @@
           "brand": "AH Excellent",
           "size": "6 stuks",
           "category": "Vlees",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 2.0,
           "price_was": "3.29",
-          "price_now": "1.97",
+          "price_now": "0.99",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 531864,
+          "title": "AH Scharrel kipfilet plakjes gerookt",
+          "brand": "AH",
+          "size": "ca. 155 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.69",
+          "price_now": "1.11",
           "expires": "2027-01-02"
         },
         {
@@ -46,18 +58,6 @@
           "stock": 1.0,
           "price_was": "3.29",
           "price_now": "1.97",
-          "expires": "2027-01-02"
-        },
-        {
-          "product_id": 531864,
-          "title": "AH Scharrel kipfilet plakjes gerookt",
-          "brand": "AH",
-          "size": "ca. 155 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "3.69",
-          "price_now": "2.21",
           "expires": "2027-01-02"
         },
         {
@@ -90,14 +90,51 @@
           "brand": "AH",
           "size": "ca. 220 g",
           "category": "Vis",
-          "discount_pct": 40.0,
+          "discount_pct": 70.0,
           "stock": 1.0,
           "price_was": "3.45",
-          "price_now": "1.55",
+          "price_now": "0.78",
           "expires": "2027-01-02"
         }
       ],
-      "meat70": [],
+      "meat70": [
+        {
+          "product_id": 446322,
+          "title": "AH Excellent Mini cordon bleu",
+          "brand": "AH Excellent",
+          "size": "6 stuks",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.29",
+          "price_now": "0.99",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 531864,
+          "title": "AH Scharrel kipfilet plakjes gerookt",
+          "brand": "AH",
+          "size": "ca. 155 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.69",
+          "price_now": "1.11",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 613084,
+          "title": "AH Gerookte hele haring",
+          "brand": "AH",
+          "size": "ca. 220 g",
+          "category": "Vis",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "3.45",
+          "price_now": "0.78",
+          "expires": "2027-01-02"
+        }
+      ],
       "error": ""
     },
     {
@@ -679,7 +716,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 144,
+      "total_items": 143,
       "meat_items": [
         {
           "product_id": 189539,
@@ -1014,7 +1051,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 230,
+      "total_items": 229,
       "meat_items": [
         {
           "product_id": 397576,
@@ -1026,6 +1063,18 @@
           "stock": 3.0,
           "price_was": "4.49",
           "price_now": "1.35",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 385506,
+          "title": "AH Biologisch Gerookte kipfilet",
+          "brand": "AH Biologisch",
+          "size": "ca. 125 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "4.72",
+          "price_now": "1.42",
           "expires": "2027-01-02"
         },
         {
@@ -1086,18 +1135,6 @@
           "stock": 2.0,
           "price_was": "4.99",
           "price_now": "2.51",
-          "expires": "2027-01-02"
-        },
-        {
-          "product_id": 385506,
-          "title": "AH Biologisch Gerookte kipfilet",
-          "brand": "AH Biologisch",
-          "size": "ca. 125 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "4.72",
-          "price_now": "2.83",
           "expires": "2027-01-02"
         },
         {
@@ -1449,18 +1486,6 @@
           "expires": "2027-01-04"
         },
         {
-          "product_id": 436758,
-          "title": "AH Biologisch Duitse biefstuk",
-          "brand": "AH Biologisch",
-          "size": "2 stuks",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "5.49",
-          "price_now": "4.12",
-          "expires": "2027-01-04"
-        },
-        {
           "product_id": 436877,
           "title": "AH Biologisch Rundergehakt balletjes",
           "brand": "AH Biologisch",
@@ -1569,6 +1594,18 @@
           "expires": "2027-01-07"
         },
         {
+          "product_id": 620827,
+          "title": "AH Zalmnuggets",
+          "brand": "AH",
+          "size": "ca. 180 g",
+          "category": "Vis",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.49",
+          "price_now": "1.35",
+          "expires": "2027-01-02"
+        },
+        {
           "product_id": 628370,
           "title": "AH Excellent Zeebaarsfilet met zwarte knoflookboter",
           "brand": "AH Excellent",
@@ -1578,18 +1615,6 @@
           "stock": 6.0,
           "price_was": "9.99",
           "price_now": "5.99",
-          "expires": "2027-01-02"
-        },
-        {
-          "product_id": 620827,
-          "title": "AH Zalmnuggets",
-          "brand": "AH",
-          "size": "ca. 180 g",
-          "category": "Vis",
-          "discount_pct": 40.0,
-          "stock": 1.0,
-          "price_was": "4.49",
-          "price_now": "2.69",
           "expires": "2027-01-02"
         },
         {
@@ -1679,6 +1704,18 @@
           "expires": "2027-01-02"
         },
         {
+          "product_id": 385506,
+          "title": "AH Biologisch Gerookte kipfilet",
+          "brand": "AH Biologisch",
+          "size": "ca. 125 g",
+          "category": "Vlees",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "4.72",
+          "price_now": "1.42",
+          "expires": "2027-01-02"
+        },
+        {
           "product_id": 477730,
           "title": "Wahid Kipdij doner",
           "brand": "Wahid",
@@ -1701,6 +1738,18 @@
           "price_was": "4.99",
           "price_now": "1.50",
           "expires": "2027-01-04"
+        },
+        {
+          "product_id": 620827,
+          "title": "AH Zalmnuggets",
+          "brand": "AH",
+          "size": "ca. 180 g",
+          "category": "Vis",
+          "discount_pct": 70.0,
+          "stock": 1.0,
+          "price_was": "4.49",
+          "price_now": "1.35",
+          "expires": "2027-01-02"
         }
       ],
       "error": ""
@@ -1709,7 +1758,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 114,
+      "total_items": 118,
       "meat_items": [
         {
           "product_id": 589124,
@@ -1904,6 +1953,18 @@
           "expires": "2027-01-07"
         },
         {
+          "product_id": 613084,
+          "title": "AH Gerookte hele haring",
+          "brand": "AH",
+          "size": "ca. 220 g",
+          "category": "Vis",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.45",
+          "price_now": "0.78",
+          "expires": "2027-01-02"
+        },
+        {
           "product_id": 213328,
           "title": "AH Haring met uitjes",
           "brand": "AH",
@@ -1913,18 +1974,6 @@
           "stock": 1.0,
           "price_was": "2.89",
           "price_now": "0.87",
-          "expires": "2027-01-02"
-        },
-        {
-          "product_id": 613084,
-          "title": "AH Gerookte hele haring",
-          "brand": "AH",
-          "size": "ca. 220 g",
-          "category": "Vis",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "3.45",
-          "price_now": "1.55",
           "expires": "2027-01-02"
         },
         {
@@ -1941,6 +1990,18 @@
         }
       ],
       "meat70": [
+        {
+          "product_id": 613084,
+          "title": "AH Gerookte hele haring",
+          "brand": "AH",
+          "size": "ca. 220 g",
+          "category": "Vis",
+          "discount_pct": 70.0,
+          "stock": 2.0,
+          "price_was": "3.45",
+          "price_now": "0.78",
+          "expires": "2027-01-02"
+        },
         {
           "product_id": 213328,
           "title": "AH Haring met uitjes",
