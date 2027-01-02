@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2027-01-02T18:45:00+01:00",
-  "started_at": "2027-01-02T18:46:14.263485+01:00",
-  "completed_at": "2027-01-02T18:46:17.267548+01:00",
-  "delay_seconds": 74,
+  "scheduled_at": "2027-01-02T18:50:00+01:00",
+  "started_at": "2027-01-02T18:51:15.953713+01:00",
+  "completed_at": "2027-01-02T18:51:18.548381+01:00",
+  "delay_seconds": 75,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 88,
+      "total_items": 90,
       "meat_items": [
         {
           "product_id": 446322,
@@ -1710,7 +1710,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 129,
+      "total_items": 130,
       "meat_items": [
         {
           "product_id": 589124,
@@ -1855,6 +1855,18 @@
           "price_was": "2.99",
           "price_now": "1.79",
           "expires": "2027-01-02"
+        },
+        {
+          "product_id": 533080,
+          "title": "AH Scharrel kipfilet blokjes",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 4.0,
+          "price_was": "4.99",
+          "price_now": "3.14",
+          "expires": "2027-01-03"
         },
         {
           "product_id": 477885,
