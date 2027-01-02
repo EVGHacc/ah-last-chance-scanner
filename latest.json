@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2027-01-02T18:05:00+01:00",
-  "started_at": "2027-01-02T18:06:37.988555+01:00",
-  "completed_at": "2027-01-02T18:06:40.758191+01:00",
-  "delay_seconds": 97,
+  "scheduled_at": "2027-01-02T18:10:00+01:00",
+  "started_at": "2027-01-02T18:11:32.303851+01:00",
+  "completed_at": "2027-01-02T18:11:34.776523+01:00",
+  "delay_seconds": 92,
   "late": false,
   "status": "OK",
   "stores": [
@@ -104,7 +104,7 @@
       "store_id": 1348,
       "store": "AH Zandvoortselaan",
       "fetched": true,
-      "total_items": 172,
+      "total_items": 171,
       "meat_items": [
         {
           "product_id": 531864,
@@ -155,18 +155,6 @@
           "expires": "2027-01-02"
         },
         {
-          "product_id": 436917,
-          "title": "AH Kipgehakt naturel",
-          "brand": "AH",
-          "size": "300 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 6.0,
-          "price_was": "3.99",
-          "price_now": "2.39",
-          "expires": "2027-01-02"
-        },
-        {
           "product_id": 533081,
           "title": "AH Kipfilethaasjes",
           "brand": "AH",
@@ -188,6 +176,18 @@
           "stock": 5.0,
           "price_was": "3.69",
           "price_now": "2.21",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 436917,
+          "title": "AH Kipgehakt naturel",
+          "brand": "AH",
+          "size": "300 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 5.0,
+          "price_was": "3.99",
+          "price_now": "2.39",
           "expires": "2027-01-02"
         },
         {
@@ -263,18 +263,6 @@
           "expires": "2027-01-02"
         },
         {
-          "product_id": 589120,
-          "title": "AH Kipgehakt naturel",
-          "brand": "AH",
-          "size": "500 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "6.49",
-          "price_now": "3.89",
-          "expires": "2027-01-02"
-        },
-        {
           "product_id": 620815,
           "title": "AH Ovenschotel scharrel kip sate ajam",
           "brand": "AH",
@@ -296,6 +284,18 @@
           "stock": 2.0,
           "price_was": "3.89",
           "price_now": "1.73",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 589120,
+          "title": "AH Kipgehakt naturel",
+          "brand": "AH",
+          "size": "500 g",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 1.0,
+          "price_was": "6.49",
+          "price_now": "3.89",
           "expires": "2027-01-02"
         },
         {
@@ -834,7 +834,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 231,
+      "total_items": 230,
       "meat_items": [
         {
           "product_id": 397576,
@@ -1221,18 +1221,6 @@
           "expires": "2027-01-04"
         },
         {
-          "product_id": 620808,
-          "title": "AH Ovenschotel kipfilet tomaat mozzarella",
-          "brand": "AH",
-          "size": "470 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 2.0,
-          "price_was": "6.99",
-          "price_now": "5.24",
-          "expires": "2027-01-04"
-        },
-        {
           "product_id": 483908,
           "title": "AH Rundervink",
           "brand": "AH",
@@ -1302,6 +1290,18 @@
           "stock": 1.0,
           "price_was": "6.49",
           "price_now": "4.87",
+          "expires": "2027-01-04"
+        },
+        {
+          "product_id": 620808,
+          "title": "AH Ovenschotel kipfilet tomaat mozzarella",
+          "brand": "AH",
+          "size": "470 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "5.24",
           "expires": "2027-01-04"
         },
         {
@@ -1410,18 +1410,6 @@
           "stock": 1.0,
           "price_was": "4.49",
           "price_now": "2.69",
-          "expires": "2027-01-02"
-        },
-        {
-          "product_id": 67740,
-          "title": "AH Garnalen",
-          "brand": "AH",
-          "size": "150 g",
-          "category": "Vis",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "4.49",
-          "price_now": "3.37",
           "expires": "2027-01-02"
         },
         {
@@ -1541,7 +1529,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 114,
+      "total_items": 113,
       "meat_items": [
         {
           "product_id": 589124,
@@ -1589,18 +1577,6 @@
           "stock": 3.0,
           "price_was": "4.89",
           "price_now": "2.93",
-          "expires": "2027-01-02"
-        },
-        {
-          "product_id": 561365,
-          "title": "AH Magere hamlap",
-          "brand": "AH",
-          "size": "ca. 500 g",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 2.0,
-          "price_was": "4.99",
-          "price_now": "2.99",
           "expires": "2027-01-02"
         },
         {
@@ -1652,15 +1628,15 @@
           "expires": "2027-01-02"
         },
         {
-          "product_id": 483908,
-          "title": "AH Rundervink",
+          "product_id": 561365,
+          "title": "AH Magere hamlap",
           "brand": "AH",
-          "size": "4 stuks",
+          "size": "ca. 500 g",
           "category": "Vlees",
           "discount_pct": 40.0,
           "stock": 1.0,
-          "price_was": "5.99",
-          "price_now": "3.59",
+          "price_was": "4.99",
+          "price_now": "2.99",
           "expires": "2027-01-02"
         },
         {
