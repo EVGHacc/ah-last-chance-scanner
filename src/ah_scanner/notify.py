@@ -9,7 +9,7 @@ from collections.abc import Callable
 from datetime import date
 from pathlib import Path
 
-from ah_scanner import bakery, offers, render
+from ah_scanner import bakery, excluded, offers, render
 from ah_scanner.enrich import Enrichment
 from ah_scanner.models import Item, ScanResult
 
@@ -146,7 +146,9 @@ def notify(
         return "none"  # niets gelezen: geen basis om te vergelijken
     state = load_state(root)
     previous = state.get("items", {}) if state.get("day") == day.isoformat() else {}
+    previous = excluded.snapshot_without_excluded(previous)
     current, unread = offers.build_current(scan, previous)
+    current = excluded.without_excluded(current)
     decisions = bakery.load_decisions(root)
     current, review = bakery.classify(current, decisions)
     previous = _decided(previous, decisions)

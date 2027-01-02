@@ -47,6 +47,11 @@ een aanbieding erbij of eraf. Een ongewijzigde stand geeft geen mail.
   van ontdooid product tellen niet mee. De ruwe tekst blijft zichtbaar zodat je de regel kunt toetsen.
 
 
+## Producten uitsluiten
+
+- Producten in `src/ah_scanner/excluded.py` (AH-productnummer) komen nooit in de mail. Ze blijven wel
+  in de opgeslagen scans staan. Voor Bakkerij gebruik je de knoppen in de mail, zie hieronder.
+
 ## Bakkerij: per product ja of nee
 
 - `bakkerij.json` op de branch `data` bevat per AH-productnummer `ja` of `nee`; de eerste

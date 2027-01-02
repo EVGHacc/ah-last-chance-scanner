@@ -372,3 +372,32 @@ def test_knoppen_met_ondertekende_links(tmp_path, monkeypatch):
     html = m.sent[0]["html"]
     assert html.count("https://w.example/bakkerij?") == 2 and "d=ja" in html and "d=nee" in html
     assert ">Ja<" in html and ">Nee<" in html
+
+
+ZALMSALADE = 197614  # uitgesloten door de gebruiker
+
+
+def fish(pid, title):
+    return Item(pid, title, "Johma", "175 g", "Vis", 70.0, 1, "4.15", "1.25", "2026-11-16")
+
+
+def test_uitgesloten_product_geeft_geen_mail_en_andere_vis_wel(tmp_path):
+    m = Mailer()
+    salad = fish(ZALMSALADE, "Johma Zalm salade")
+    assert run(scan({1348: [salad]}), tmp_path, m) == "none"
+    assert run(scan({1348: [salad, fish(5, "AH Zalmfilet")]}), tmp_path, m) == "sent"
+    assert "AH Zalmfilet" in m.sent[0]["text"]
+    assert "Zalm salade" not in m.sent[0]["text"] + m.sent[0]["html"]
+    assert "(+1 / -0)" in m.sent[0]["subject"]
+
+
+def test_uitgesloten_product_uit_vorige_mail_wordt_niet_als_verdwenen_gemeld(tmp_path, monkeypatch):
+    from ah_scanner import excluded
+
+    m = Mailer()
+    sc = scan({1348: [item(1, "Kip"), fish(ZALMSALADE, "Johma Zalm salade")]})
+    with monkeypatch.context() as patch:
+        patch.setattr(excluded, "EXCLUDED", {})
+        run(sc, tmp_path, m)
+    assert "Zalm salade" in m.sent[0]["text"]
+    assert run(sc, tmp_path, m) == "none"
