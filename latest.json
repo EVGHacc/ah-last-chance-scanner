@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2027-01-02T20:45:00+01:00",
-  "started_at": "2027-01-02T20:46:16.809136+01:00",
-  "completed_at": "2027-01-02T20:46:20.074235+01:00",
-  "delay_seconds": 76,
+  "scheduled_at": "2027-01-02T20:50:00+01:00",
+  "started_at": "2027-01-02T20:51:36.900748+01:00",
+  "completed_at": "2027-01-02T20:51:40.441762+01:00",
+  "delay_seconds": 96,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 164,
+      "total_items": 163,
       "meat_items": [
         {
           "product_id": 531864,
@@ -1135,7 +1135,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 244,
+      "total_items": 242,
       "meat_items": [
         {
           "product_id": 589124,
@@ -1600,21 +1600,9 @@
           "size": "ca. 260 g",
           "category": "Vis",
           "discount_pct": 70.0,
-          "stock": 4.0,
+          "stock": 2.0,
           "price_was": "9.99",
           "price_now": "3.00",
-          "expires": "2027-01-02"
-        },
-        {
-          "product_id": 620827,
-          "title": "AH Zalmnuggets",
-          "brand": "AH",
-          "size": "ca. 180 g",
-          "category": "Vis",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "4.49",
-          "price_now": "1.35",
           "expires": "2027-01-02"
         },
         {
@@ -1664,18 +1652,6 @@
           "price_was": "5.69",
           "price_now": "4.27",
           "expires": "2027-01-03"
-        },
-        {
-          "product_id": 620801,
-          "title": "AH Ovenschotel zalm in teriyakisaus",
-          "brand": "AH",
-          "size": "310 g",
-          "category": "Vis",
-          "discount_pct": 25.0,
-          "stock": 1.0,
-          "price_was": "6.99",
-          "price_now": "5.24",
-          "expires": "2027-01-04"
         },
         {
           "product_id": 621423,
@@ -1830,21 +1806,9 @@
           "size": "ca. 260 g",
           "category": "Vis",
           "discount_pct": 70.0,
-          "stock": 4.0,
+          "stock": 2.0,
           "price_was": "9.99",
           "price_now": "3.00",
-          "expires": "2027-01-02"
-        },
-        {
-          "product_id": 620827,
-          "title": "AH Zalmnuggets",
-          "brand": "AH",
-          "size": "ca. 180 g",
-          "category": "Vis",
-          "discount_pct": 70.0,
-          "stock": 1.0,
-          "price_was": "4.49",
-          "price_now": "1.35",
           "expires": "2027-01-02"
         },
         {
@@ -1878,7 +1842,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 190,
+      "total_items": 192,
       "meat_items": [
         {
           "product_id": 589124,
@@ -2037,6 +2001,18 @@
           "expires": "2027-01-03"
         },
         {
+          "product_id": 531835,
+          "title": "AH Scharrel kipfilet blokjes",
+          "brand": "AH",
+          "size": "600 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 7.0,
+          "price_was": "7.85",
+          "price_now": "5.89",
+          "expires": "2027-01-03"
+        },
+        {
           "product_id": 531887,
           "title": "AH Kalkoenfilet schnitzel",
           "brand": "AH",
@@ -2046,18 +2022,6 @@
           "stock": 5.0,
           "price_was": "4.99",
           "price_now": "3.74",
-          "expires": "2027-01-03"
-        },
-        {
-          "product_id": 531835,
-          "title": "AH Scharrel kipfilet blokjes",
-          "brand": "AH",
-          "size": "600 g",
-          "category": "Vlees",
-          "discount_pct": 25.0,
-          "stock": 4.0,
-          "price_was": "7.85",
-          "price_now": "5.89",
           "expires": "2027-01-03"
         },
         {
@@ -2094,6 +2058,18 @@
           "stock": 2.0,
           "price_was": "6.49",
           "price_now": "4.87",
+          "expires": "2027-01-03"
+        },
+        {
+          "product_id": 619336,
+          "title": "AH Scharrel sticky chicken sweet en spicy",
+          "brand": "AH",
+          "size": "ca. 370 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 2.0,
+          "price_was": "3.29",
+          "price_now": "2.47",
           "expires": "2027-01-03"
         },
         {
@@ -2142,6 +2118,18 @@
           "stock": 1.0,
           "price_was": "3.99",
           "price_now": "2.99",
+          "expires": "2027-01-03"
+        },
+        {
+          "product_id": 620810,
+          "title": "AH Ovenschotel scharrel kipfilet pesto",
+          "brand": "AH",
+          "size": "350 g",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "6.99",
+          "price_now": "5.24",
           "expires": "2027-01-03"
         },
         {
