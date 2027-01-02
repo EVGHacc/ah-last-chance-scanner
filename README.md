@@ -47,6 +47,13 @@ een aanbieding erbij of eraf. Een ongewijzigde stand geeft geen mail.
   van ontdooid product tellen niet mee. De ruwe tekst blijft zichtbaar zodat je de regel kunt toetsen.
 
 
+## Producten niet meer laten zien
+
+- Elk product in de mail heeft de knop **Niet meer laten zien**. Die legt `nee` vast in
+  `bakkerij.json`, via dezelfde Worker en workflow als de Ja/Nee-knoppen hieronder. Het product komt
+  dan in geen enkele winkel meer in de mail; in de opgeslagen scans blijft het staan.
+- Terugdraaien: start de workflow *Bakkerij-beslissing* met het productnummer en `ja`.
+
 ## Bakkerij: per product ja of nee
 
 - `bakkerij.json` op de branch `data` bevat per AH-productnummer `ja` of `nee`; de eerste

@@ -1,7 +1,8 @@
-"""Bakkerij: per product beslist de gebruiker of het in de scanner hoort (ja/nee).
+"""Per product beslist de gebruiker of het in de mail hoort (ja/nee).
 
 - ``SEED`` (in de code) bevat de eerste antwoorden; ``bakkerij.json`` op de data-branch gaat voor.
 - Een onbekend Bakkerij-product komt apart in de mail met Ja/Nee-knoppen ("te beoordelen").
+- Elk ander product heeft de knop "Niet meer laten zien"; die legt ``nee`` vast, ook voor Vlees/Vis.
 - Een knop opent de Worker (``BAKERY_URL``); die controleert de HMAC-handtekening en start de
   workflow ``bakkerij.yml``, die ``record`` aanroept. Het antwoord geldt vanaf de volgende scan.
 """
@@ -66,12 +67,11 @@ def classify(offers: list[Offer], decisions: dict[int, str]) -> tuple[list[Offer
     kept: list[Offer] = []
     review: set[int] = set()
     for offer in offers:
-        if is_bakery(offer.item.category):
-            decision = decisions.get(offer.item.product_id)
-            if decision == "nee":
-                continue
-            if decision is None:
-                review.add(offer.item.product_id)
+        decision = decisions.get(offer.item.product_id)
+        if decision == "nee":
+            continue
+        if decision is None and is_bakery(offer.item.category):
+            review.add(offer.item.product_id)
         kept.append(offer)
     return kept, review
 

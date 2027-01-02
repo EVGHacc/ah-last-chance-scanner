@@ -16,9 +16,9 @@ def offer(pid, cat="Bakkerij", store_id=1348):
     return Offer(store_id, "AH Zandvoortselaan", i, f"{store_id}|{pid}|{i.expires}")
 
 
-def test_seed_bevat_de_twintig_antwoorden(tmp_path):
+def test_seed_bevat_de_eerste_antwoorden(tmp_path):
     decisions = bakery.load_decisions(tmp_path)
-    assert len(decisions) == 20
+    assert len(decisions) == 21
     assert decisions[bakery.SEED_ID_KAISER] == "ja"  # AH Kaiserbroodjes
     assert sum(d == "ja" for d in decisions.values()) == 5  # rond volkoren telt 2 producten
 
@@ -33,7 +33,7 @@ def test_bestand_op_data_branch_gaat_voor_seed(tmp_path):
 
 def test_kapot_bestand_valt_terug_op_seed(tmp_path):
     (tmp_path / bakery.FILE).write_text("{kapot", encoding="utf-8")
-    assert len(bakery.load_decisions(tmp_path)) == 20
+    assert len(bakery.load_decisions(tmp_path)) == 21
 
 
 def test_classify_ja_blijft_nee_verdwijnt_onbekend_ter_beoordeling():
@@ -42,6 +42,11 @@ def test_classify_ja_blijft_nee_verdwijnt_onbekend_ter_beoordeling():
     kept, review = bakery.classify(current, decisions)
     assert [o.item.product_id for o in kept] == [1, 3, 3, 9]  # nee eruit
     assert review == {3}  # alleen onbekende Bakkerij-producten
+
+
+def test_classify_nee_geldt_ook_buiten_bakkerij():
+    kept, review = bakery.classify([offer(7, cat="Vis"), offer(8, cat="Vlees")], {7: "nee"})
+    assert [o.item.product_id for o in kept] == [8] and review == set()
 
 
 def test_record_schrijft_beslissing_en_valideert(tmp_path):

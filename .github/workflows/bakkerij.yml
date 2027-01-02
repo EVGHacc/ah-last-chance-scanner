@@ -1,6 +1,7 @@
 name: Bakkerij-beslissing
 
-# Gestart door de Worker na een klik op Ja/Nee in de mail (handtekening al gecontroleerd).
+# Gestart door de Worker na een klik op Ja, Nee of "Niet meer laten zien" in de mail
+# (handtekening al gecontroleerd). Geldt voor elk product, niet alleen Bakkerij.
 # Legt de beslissing vast in bakkerij.json op de data-branch; geldt vanaf de volgende scan.
 on:
   workflow_dispatch:
@@ -23,8 +24,10 @@ permissions:
   contents: write
 
 concurrency:
-  group: ah-state  # zelfde groep als scan.yml: nooit tegelijk naar de data-branch schrijven
-  cancel-in-progress: false
+  # Eigen groep met wachtrij, zodat snel achter elkaar klikken geen keuze verliest. Scans schrijven
+  # andere bestanden; een gelijktijdige push wordt hieronder opgelost met pull --rebase.
+  group: ah-bakkerij
+  queue: max
 
 jobs:
   record:

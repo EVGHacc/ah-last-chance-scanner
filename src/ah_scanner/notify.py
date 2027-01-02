@@ -103,17 +103,14 @@ REVIEW_KEY = "review"  # entry stond in de vorige mail nog ter beoordeling
 
 
 def _decided(previous: offers.Snapshot, decisions: dict[int, str]) -> offers.Snapshot:
-    """Vorige stand zonder Bakkerij-producten waarover inmiddels is beslist.
+    """Vorige stand zonder producten waarover inmiddels is beslist.
 
     ``nee``: niet als 'verdwenen' melden. ``ja`` na een beoordeling: telt nu als nieuwe aanbieding,
     zodat de eerstvolgende scan er een mail over stuurt.
     """
 
     def drop(entry: dict) -> bool:
-        item = entry.get("item") or {}
-        if not bakery.is_bakery(str(item.get("category") or "")):
-            return False
-        decision = decisions.get(item.get("product_id"))
+        decision = decisions.get((entry.get("item") or {}).get("product_id"))
         return decision == "nee" or (decision == "ja" and bool(entry.get(REVIEW_KEY)))
 
     return {key: entry for key, entry in previous.items() if not drop(entry)}

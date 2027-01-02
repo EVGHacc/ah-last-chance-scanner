@@ -16,9 +16,13 @@ class BakeryWorkflowContractTests(unittest.TestCase):
         for forbidden in ("schedule:", "pull_request", "push:"):
             self.assertNotIn(forbidden, self.source)
 
-    def test_serialized_with_scans_and_writes_only_bakkerij_json_on_data(self):
-        self.assertIn("group: ah-state", self.source)
-        self.assertIn("cancel-in-progress: false", self.source)
+    def test_every_click_is_queued_and_writes_only_bakkerij_json_on_data(self):
+        # Eigen groep met wachtrij: in ah-state vervangt een scan of volgende klik een wachtende klik.
+        self.assertIn("group: ah-bakkerij", self.source)
+        self.assertNotIn("group: ah-state", self.source)
+        self.assertIn("queue: max", self.source)
+        self.assertNotIn("cancel-in-progress", self.source)
+        self.assertIn("git pull --rebase origin data", self.source)
         self.assertIn("HEAD:data", self.source)
         self.assertIn("git add bakkerij.json", self.source)
         self.assertNotIn("git add -A", self.source)

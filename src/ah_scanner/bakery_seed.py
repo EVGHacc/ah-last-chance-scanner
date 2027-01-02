@@ -1,4 +1,4 @@
-"""Beslissingen van de gebruiker (27-12-2026) over Bakkerij-producten uit okt-nov 2026.
+"""Eerste beslissingen van de gebruiker: Bakkerij (27-12-2026) en losse producten daarna.
 
 Sleutel = AH-productnummer. Beslissingen in ``bakkerij.json`` op de data-branch gaan hiervoor.
 """
@@ -6,6 +6,7 @@ Sleutel = AH-productnummer. Beslissingen in ``bakkerij.json`` op de data-branch 
 SEED: dict[int, tuple[str, str]] = {
     168249: ("AH Roze koeken", "nee"),
     170056: ("AH Bitterkoeken", "nee"),
+    197614: ("Johma Zalm salade", "nee"),
     199399: ("AH Pensee koek", "nee"),
     234736: ("Abdij Speltbroodmix meergranen met gist", "nee"),
     407561: ("Dr. Oetker Basismix biscuittaart", "nee"),
