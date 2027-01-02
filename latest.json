@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2027-01-02T19:05:00+01:00",
-  "started_at": "2027-01-02T19:06:21.544769+01:00",
-  "completed_at": "2027-01-02T19:06:24.466354+01:00",
-  "delay_seconds": 81,
+  "scheduled_at": "2027-01-02T19:10:00+01:00",
+  "started_at": "2027-01-02T19:11:16.555227+01:00",
+  "completed_at": "2027-01-02T19:11:18.771955+01:00",
+  "delay_seconds": 76,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 98,
+      "total_items": 100,
       "meat_items": [
         {
           "product_id": 446322,
@@ -510,7 +510,7 @@
           "size": "100 g",
           "category": "Vlees",
           "discount_pct": 25.0,
-          "stock": 5.0,
+          "stock": 4.0,
           "price_was": "1.99",
           "price_now": "1.49",
           "expires": "2027-01-07"
@@ -2046,7 +2046,7 @@
       "store_id": 8728,
       "store": "AH Westergracht",
       "fetched": true,
-      "total_items": 136,
+      "total_items": 135,
       "meat_items": [
         {
           "product_id": 589124,
@@ -2250,6 +2250,18 @@
           "stock": 2.0,
           "price_was": "9.99",
           "price_now": "7.49",
+          "expires": "2027-01-03"
+        },
+        {
+          "product_id": 571289,
+          "title": "AH Chorizo braadworstjes",
+          "brand": "AH",
+          "size": "6 stuks",
+          "category": "Vlees",
+          "discount_pct": 25.0,
+          "stock": 1.0,
+          "price_was": "3.49",
+          "price_now": "2.62",
           "expires": "2027-01-03"
         },
         {
