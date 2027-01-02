@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2027-01-02T17:50:00+01:00",
-  "started_at": "2027-01-02T17:51:49.538972+01:00",
-  "completed_at": "2027-01-02T17:51:52.037628+01:00",
-  "delay_seconds": 109,
+  "scheduled_at": "2027-01-02T17:55:00+01:00",
+  "started_at": "2027-01-02T17:56:17.610005+01:00",
+  "completed_at": "2027-01-02T17:56:21.367541+01:00",
+  "delay_seconds": 77,
   "late": false,
   "status": "OK",
   "stores": [
@@ -10,7 +10,7 @@
       "store_id": 1463,
       "store": "AH Blekersvaartweg",
       "fetched": true,
-      "total_items": 85,
+      "total_items": 84,
       "meat_items": [
         {
           "product_id": 446322,
@@ -179,18 +179,6 @@
           "expires": "2027-01-02"
         },
         {
-          "product_id": 446322,
-          "title": "AH Excellent Mini cordon bleu",
-          "brand": "AH Excellent",
-          "size": "6 stuks",
-          "category": "Vlees",
-          "discount_pct": 40.0,
-          "stock": 5.0,
-          "price_was": "3.29",
-          "price_now": "1.97",
-          "expires": "2027-01-02"
-        },
-        {
           "product_id": 619348,
           "title": "AH Scharrel kipblokjes paprika",
           "brand": "AH",
@@ -248,6 +236,18 @@
           "stock": 4.0,
           "price_was": "5.49",
           "price_now": "3.29",
+          "expires": "2027-01-02"
+        },
+        {
+          "product_id": 446322,
+          "title": "AH Excellent Mini cordon bleu",
+          "brand": "AH Excellent",
+          "size": "6 stuks",
+          "category": "Vlees",
+          "discount_pct": 40.0,
+          "stock": 3.0,
+          "price_was": "3.29",
+          "price_now": "1.97",
           "expires": "2027-01-02"
         },
         {
@@ -547,7 +547,7 @@
       "store_id": 1135,
       "store": "AH Casablancastraat",
       "fetched": true,
-      "total_items": 145,
+      "total_items": 144,
       "meat_items": [
         {
           "product_id": 531893,
@@ -834,7 +834,7 @@
       "store_id": 4046,
       "store": "AH Schipholweg",
       "fetched": true,
-      "total_items": 240,
+      "total_items": 236,
       "meat_items": [
         {
           "product_id": 397576,
